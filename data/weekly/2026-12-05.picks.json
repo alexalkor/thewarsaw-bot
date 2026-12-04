@@ -1,0 +1,679 @@
+{
+  "feed": "picks",
+  "weekend": "2026-12-05",
+  "date_range": {
+    "ru": "4–6 декабря",
+    "en": "December 4–6",
+    "pl": "4–6 grudnia",
+    "be": "4–6 снежня",
+    "uk": "4–6 грудня",
+    "de": "4.–6. Dezember"
+  },
+  "sources": [
+    "https://www.waw4free.pl/wydarzenia-w-warszawie-w-weekend",
+    "https://www.waw4free.pl/warszawa-wydarzenia-2026-12-04",
+    "https://www.waw4free.pl/warszawa-wydarzenia-2026-12-05",
+    "https://www.waw4free.pl/warszawa-wydarzenia-2026-12-06",
+    "https://warsawinsider.pl/events/"
+  ],
+  "events": [
+    {
+      "emoji": "✨",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162814-uroczyste-rozswietlenie-warszawskiej-iluminacji-swiatecznej-2026",
+      "ru": {
+        "title": "Зажжение новой праздничной иллюминации",
+        "desc": "Впервые за несколько лет у Варшавы совсем новые огни: около трёх миллионов светодиодов и фигуры по мотивам городских легенд — Василиск, Золотая утка, Каменный медведь.",
+        "when": "4 декабря, 18:00; огни горят до 14 февраля",
+        "where": "Замковая площадь, Королевский тракт и центр",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Switch-on of the new Christmas lights",
+        "desc": "Warsaw gets a brand-new set of lights: about three million LEDs and figures from city legends such as the Basilisk, the Golden Duck and the Stone Bear.",
+        "when": "December 4, 18:00; lights stay on until February 14",
+        "where": "Castle Square, Royal Route and city centre",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Rozświetlenie nowej iluminacji świątecznej",
+        "desc": "Warszawa ma zupełnie nowe ozdoby: blisko trzy miliony diod LED i figury z miejskich legend, m.in. Bazyliszek, Złota Kaczka i Kamienny Niedźwiedź.",
+        "when": "4 grudnia, 18:00; iluminacja do 14 lutego",
+        "where": "plac Zamkowy, Trakt Królewski i centrum",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Запальванне новай святочнай ілюмінацыі",
+        "desc": "У Варшавы зусім новыя агні: каля трох мільёнаў святлодыёдаў і фігуры з гарадскіх легенд — Васіліск, Залатая качка, Каменны мядзведзь.",
+        "when": "4 снежня, 18:00; агні гараць да 14 лютага",
+        "where": "Замкавая плошча, Каралеўскі тракт і цэнтр",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Запалення нової святкової ілюмінації",
+        "desc": "Варшава отримує зовсім нові вогні: близько трьох мільйонів світлодіодів і фігури з міських легенд — Василіск, Золота качка, Кам’яний ведмідь.",
+        "when": "4 грудня, 18:00; вогні світитимуть до 14 лютого",
+        "where": "Замкова площа, Королівський тракт і центр",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Einschalten der neuen Weihnachtsbeleuchtung",
+        "desc": "Warschau bekommt eine ganz neue Beleuchtung: rund drei Millionen LEDs und Figuren aus Stadtlegenden wie Basilisk, Goldene Ente und Steinbär.",
+        "when": "Fr., 4. Dezember, 18:00; Beleuchtung bis 14. Februar",
+        "where": "Schlossplatz, Königsweg und Innenstadt",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🎤",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162322-koncert-golec-uorkiestra",
+      "ru": {
+        "title": "Golec uOrkiestra в базилике на Праге",
+        "desc": "Горская группа братьев Голец даёт предрождественский концерт в базилике Святейшего Сердца Иисуса.",
+        "when": "5 декабря, 19:30",
+        "where": "базилика Najświętszego Serca Jezusowego, ul. Kawęczyńska 53",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Golec uOrkiestra at the Praga basilica",
+        "desc": "The highland band of the Golec brothers plays a pre-Christmas concert in the Basilica of the Sacred Heart.",
+        "when": "December 5, 19:30",
+        "where": "Basilica of the Sacred Heart, ul. Kawęczyńska 53",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Golec uOrkiestra w praskiej bazylice",
+        "desc": "Góralski zespół braci Golców gra przedświąteczny koncert w Bazylice Najświętszego Serca Jezusowego.",
+        "when": "5 grudnia, 19:30",
+        "where": "Bazylika Najświętszego Serca Jezusowego, ul. Kawęczyńska 53",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Golec uOrkiestra ў базыліцы на Празе",
+        "desc": "Горскі гурт братоў Голец дае перадкалядны канцэрт у базыліцы Найсвяцейшага Сэрца Ісуса.",
+        "when": "5 снежня, 19:30",
+        "where": "базыліка Najświętszego Serca Jezusowego, ul. Kawęczyńska 53",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Golec uOrkiestra в базиліці на Празі",
+        "desc": "Гуральський гурт братів Голець дає передріздвяний концерт у базиліці Найсвятішого Серця Ісуса.",
+        "when": "5 грудня, 19:30",
+        "where": "базиліка Najświętszego Serca Jezusowego, ul. Kawęczyńska 53",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Golec uOrkiestra in der Basilika in Praga",
+        "desc": "Die Highlander-Band der Brüder Golec spielt ein vorweihnachtliches Konzert in der Herz-Jesu-Basilika.",
+        "when": "Sa., 5. Dezember, 19:30",
+        "where": "Herz-Jesu-Basilika, ul. Kawęczyńska 53",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🎬",
+      "paid": true,
+      "link": "https://warsawinsider.pl/a-world-beyond-the-screen/",
+      "ru": {
+        "title": "Кинофестиваль WATCH DOCS",
+        "desc": "Двадцать шестой фестиваль документального кино о правах человека: фильмы из Канн и Берлина, ретроспектива Саломе Джаши, дискуссии; почти все показы с английскими субтитрами.",
+        "when": "4–13 декабря",
+        "where": "Kino Muranów, Kinoteka, Kinomuzeum",
+        "price": "билеты на сайте watchdocs.pl"
+      },
+      "en": {
+        "title": "WATCH DOCS film festival",
+        "desc": "The 26th human-rights documentary festival: films from Cannes and Berlin, a Salomé Jashi retrospective and talks; nearly all screenings have English subtitles.",
+        "when": "December 4–13",
+        "where": "Kino Muranów, Kinoteka, Kinomuzeum",
+        "price": "tickets at watchdocs.pl"
+      },
+      "pl": {
+        "title": "Festiwal filmowy WATCH DOCS",
+        "desc": "Dwudziesta szósta edycja festiwalu dokumentów o prawach człowieka: filmy z Cannes i Berlina, retrospektywa Salomé Jashi, debaty; prawie wszystkie seanse z angielskimi napisami.",
+        "when": "4–13 grudnia",
+        "where": "Kino Muranów, Kinoteka, Kinomuzeum",
+        "price": "bilety na watchdocs.pl"
+      },
+      "be": {
+        "title": "Кінафестываль WATCH DOCS",
+        "desc": "Дваццаць шосты фестываль дакументальнага кіно пра правы чалавека: фільмы з Канаў і Берліна, рэтраспектыва Саламэ Джашы, дыскусіі; амаль усе паказы з англійскімі субтытрамі.",
+        "when": "4–13 снежня",
+        "where": "Kino Muranów, Kinoteka, Kinomuzeum",
+        "price": "квіткі на watchdocs.pl"
+      },
+      "uk": {
+        "title": "Кінофестиваль WATCH DOCS",
+        "desc": "Двадцять шостий фестиваль документального кіно про права людини: фільми з Канн і Берліна, ретроспектива Саломе Джаші, дискусії; майже всі покази з англійськими субтитрами.",
+        "when": "4–13 грудня",
+        "where": "Kino Muranów, Kinoteka, Kinomuzeum",
+        "price": "квитки на watchdocs.pl"
+      },
+      "de": {
+        "title": "Filmfestival WATCH DOCS",
+        "desc": "Die 26. Ausgabe des Menschenrechts-Dokumentarfilmfestivals: Filme aus Cannes und Berlin, eine Salomé-Jashi-Retrospektive und Gespräche; fast alle Vorführungen mit englischen Untertiteln.",
+        "when": "4.–13. Dezember",
+        "where": "Kino Muranów, Kinoteka, Kinomuzeum",
+        "price": "Tickets auf watchdocs.pl"
+      }
+    },
+    {
+      "emoji": "🎡",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162837-warszawski-festiwal-swiateczny-koncerty-na-placu-centralnym",
+      "ru": {
+        "title": "Рождественский фестиваль у Дворца культуры",
+        "desc": "Под открытым небом выступают хоры, свинг-коллектив Rebel Babel Ensemble с рождественскими хитами, а между концертами — огненное шоу.",
+        "when": "5–6 декабря, 16:00–18:45",
+        "where": "Plac Centralny, у Дворца культуры и науки",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Christmas festival by the Palace of Culture",
+        "desc": "Open-air stage with choirs, the Rebel Babel Ensemble playing Christmas swing hits, and fire shows between the sets.",
+        "when": "December 5–6, 16:00–18:45",
+        "where": "Plac Centralny, by the Palace of Culture and Science",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Warszawski Festiwal Świąteczny przy PKiN",
+        "desc": "Plenerowa scena z chórami, Rebel Babel Ensemble w świątecznym swingu i pokazami ognia między koncertami.",
+        "when": "5–6 grudnia, 16:00–18:45",
+        "where": "Plac Centralny, przed Pałacem Kultury i Nauki",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Калядны фестываль каля Палаца культуры",
+        "desc": "Пад адкрытым небам выступаюць хоры, свінг-калектыў Rebel Babel Ensemble з калляднымі хітамі, а паміж канцэртамі — вогненнае шоу.",
+        "when": "5–6 снежня, 16:00–18:45",
+        "where": "Plac Centralny, каля Палаца культуры і навукі",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Різдвяний фестиваль біля Палацу культури",
+        "desc": "Просто неба виступають хори, свінг-колектив Rebel Babel Ensemble з різдвяними хітами, а між концертами — вогняне шоу.",
+        "when": "5–6 грудня, 16:00–18:45",
+        "where": "Plac Centralny, біля Палацу культури і науки",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Weihnachtsfestival am Kulturpalast",
+        "desc": "Open-Air-Bühne mit Chören, dem Rebel Babel Ensemble mit Weihnachts-Swing und Feuershows zwischen den Auftritten.",
+        "when": "5.–6. Dezember, 16:00–18:45",
+        "where": "Plac Centralny, vor dem Kultur- und Wissenschaftspalast",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🕺",
+      "paid": false,
+      "link": "https://warsawinsider.pl/dancing-through-the-prl/",
+      "ru": {
+        "title": "Танцы под эстраду ПНР в Музее истории Польши",
+        "desc": "Прощание с выставкой о музыке времён ПНР: диджей Михал Фогг, правнук певца Мечислава Фогга, ставит старые польские хиты; приветствуются ретро-наряды.",
+        "when": "5 декабря, 16:00–19:00",
+        "where": "Музей истории Польши, Цитадель, ul. Gwardii 1",
+        "price": "вечеринка бесплатно, билет на выставку отдельно"
+      },
+      "en": {
+        "title": "Communist-era pop dance party at the Polish History Museum",
+        "desc": "A farewell to the exhibition on music under communism: DJ Michał Fogg, great-grandson of singer Mieczysław Fogg, spins old Polish hits; retro outfits welcome.",
+        "when": "December 5, 16:00–19:00",
+        "where": "Polish History Museum, Citadel, ul. Gwardii 1",
+        "price": "party free, exhibition ticket extra"
+      },
+      "pl": {
+        "title": "Potańcówka z przebojami PRL w Muzeum Historii Polski",
+        "desc": "Pożegnanie wystawy o muzyce w PRL: DJ Michał Fogg, prawnuk Mieczysława Fogga, gra dawne polskie przeboje; mile widziane stroje retro.",
+        "when": "5 grudnia, 16:00–19:00",
+        "where": "Muzeum Historii Polski, Cytadela, ul. Gwardii 1",
+        "price": "potańcówka bezpłatna, bilet na wystawę osobno"
+      },
+      "be": {
+        "title": "Танцы пад эстраду ПНР у Музеі гісторыі Польшчы",
+        "desc": "Развітанне з выставай пра музыку часоў ПНР: дыджэй Міхал Фог, праўнук спевака Мечыслава Фога, ставіць старыя польскія хіты; вітаюцца рэтра-строі.",
+        "when": "5 снежня, 16:00–19:00",
+        "where": "Музей гісторыі Польшчы, Цытадэль, ul. Gwardii 1",
+        "price": "вечарынка бясплатна, квіток на выставу асобна"
+      },
+      "uk": {
+        "title": "Танці під естраду ПНР у Музеї історії Польщі",
+        "desc": "Прощання з виставкою про музику часів ПНР: діджей Міхал Фогг, правнук співака Мечислава Фогга, ставить старі польські хіти; ретро-вбрання вітається.",
+        "when": "5 грудня, 16:00–19:00",
+        "where": "Музей історії Польщі, Цитадель, ul. Gwardii 1",
+        "price": "вечірка безкоштовно, квиток на виставку окремо"
+      },
+      "de": {
+        "title": "Tanzparty mit Schlagern der Volksrepublik im Museum der Polnischen Geschichte",
+        "desc": "Abschied von der Ausstellung über Musik im Kommunismus: DJ Michał Fogg, Urenkel des Sängers Mieczysław Fogg, legt alte polnische Hits auf; Retro-Outfits willkommen.",
+        "when": "Sa., 5. Dezember, 16:00–19:00",
+        "where": "Museum der Polnischen Geschichte, Zitadelle, ul. Gwardii 1",
+        "price": "Party kostenlos, Ausstellungsticket extra"
+      }
+    },
+    {
+      "emoji": "⛵",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162699-uroczyste-otwarcie-lodowiska-na-rynku-starego-miasta",
+      "ru": {
+        "title": "Открытие катка на Рыночной площади Старого города",
+        "desc": "Сезон на самом живописном катке Варшавы открывается световым шоу на льду, с горячим чаем и шоколадом для гостей.",
+        "when": "4 декабря, 16:00",
+        "where": "Rynek Starego Miasta",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Opening of the Old Town Market Square ice rink",
+        "desc": "Warsaw’s most picturesque rink opens its season with a light show on the ice, plus hot tea and chocolate for guests.",
+        "when": "December 4, 16:00",
+        "where": "Old Town Market Square",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Otwarcie lodowiska na Rynku Starego Miasta",
+        "desc": "Najbardziej malownicze lodowisko Warszawy rusza ze świetlnym show na lodzie, gorącą herbatą i czekoladą dla gości.",
+        "when": "4 grudnia, 16:00",
+        "where": "Rynek Starego Miasta",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Адкрыццё катка на Рынкавай плошчы Старога горада",
+        "desc": "Самы маляўнічы каток Варшавы адкрывае сезон светлавым шоу на лёдзе, з гарачай гарбатай і шакаладам для гасцей.",
+        "when": "4 снежня, 16:00",
+        "where": "Rynek Starego Miasta",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Відкриття ковзанки на Ринковій площі Старого міста",
+        "desc": "Наймальовничіша ковзанка Варшави відкриває сезон світловим шоу на льоду, з гарячим чаєм і шоколадом для гостей.",
+        "when": "4 грудня, 16:00",
+        "where": "Rynek Starego Miasta",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Eröffnung der Eisbahn am Altstädter Markt",
+        "desc": "Warschaus malerischste Eisbahn startet in die Saison mit einer Lichtshow auf dem Eis, heißem Tee und Schokolade.",
+        "when": "Fr., 4. Dezember, 16:00",
+        "where": "Altstädter Markt (Rynek Starego Miasta)",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "✨",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162701-zimowa-iluminacja-w-multimedialnym-parku-fontann-w-warszawie-pokazy-swiatel-z-muzyka",
+      "ru": {
+        "title": "Зимние световые шоу в Парке фонтанов",
+        "desc": "Парк фонтанов на Подзамче украшен зимней инсталляцией, а по выходным каждый час идут 15-минутные шоу света под рождественскую музыку.",
+        "when": "4–6 декабря, шоу каждый час с 16:00 до 20:00",
+        "where": "Мультимедийный парк фонтанов, Podzamcze",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Winter light shows at the Fountain Park",
+        "desc": "The Multimedia Fountain Park gets a winter light installation, and on weekends there are 15-minute light shows to Christmas music every hour.",
+        "when": "December 4–6, shows on the hour 16:00–20:00",
+        "where": "Multimedia Fountain Park, Podzamcze",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Zimowe pokazy świateł w Parku Fontann",
+        "desc": "Multimedialny Park Fontann zdobi zimowa instalacja, a w weekendy co godzinę trwają 15-minutowe pokazy świateł ze świąteczną muzyką.",
+        "when": "4–6 grudnia, pokazy o pełnych godzinach 16:00–20:00",
+        "where": "Multimedialny Park Fontann, Podzamcze",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Зімовыя светлавыя шоу ў Парку фантанаў",
+        "desc": "Парк фантанаў на Падзамчы ўпрыгожаны зімовай інсталяцыяй, а ў выхадныя кожную гадзіну ідуць 15-хвілінныя шоу святла пад калядную музыку.",
+        "when": "4–6 снежня, шоу кожную гадзіну з 16:00 да 20:00",
+        "where": "Мультымедыйны парк фантанаў, Podzamcze",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Зимові світлові шоу в Парку фонтанів",
+        "desc": "Парк фонтанів на Подзамчі прикрашений зимовою інсталяцією, а на вихідних щогодини тривають 15-хвилинні шоу світла під різдвяну музику.",
+        "when": "4–6 грудня, шоу щогодини з 16:00 до 20:00",
+        "where": "Мультимедійний парк фонтанів, Podzamcze",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Winterliche Lichtshows im Fontänenpark",
+        "desc": "Der Multimedia-Fontänenpark erhält eine Winter-Lichtinstallation; am Wochenende gibt es stündlich 15-minütige Lichtshows mit Weihnachtsmusik.",
+        "when": "4.–6. Dezember, Shows zur vollen Stunde 16:00–20:00",
+        "where": "Multimedia-Fontänenpark, Podzamcze",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🎠",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162760-bezplatna-mikolajkowa-linia-tramwajowa-mm",
+      "ru": {
+        "title": "Бесплатный николаевский трамвай MM",
+        "desc": "Праздничная линия делает часовой круг по центру мимо ярмарки у Дворца культуры, детей в вагоне ждут эльфы с сюрпризами; в эти же дни по городу ездят исторические трамваи.",
+        "when": "6 декабря, отправления в 10:00, 11:30, 13:00, 14:30",
+        "where": "от остановки Metro Marymont",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Free St Nicholas tram line MM",
+        "desc": "A festive line makes an hour-long loop through the centre past the Christmas market at the Palace of Culture, with elves handing out surprises to kids; vintage trams also run this weekend.",
+        "when": "December 6, departures 10:00, 11:30, 13:00, 14:30",
+        "where": "from the Metro Marymont stop",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Bezpłatna mikołajkowa linia tramwajowa MM",
+        "desc": "Świąteczna linia robi godzinną pętlę przez centrum obok jarmarku przy PKiN, a na dzieci czekają elfy z niespodziankami; w weekend kursują też zabytkowe tramwaje.",
+        "when": "6 grudnia, odjazdy 10:00, 11:30, 13:00, 14:30",
+        "where": "z przystanku Metro Marymont",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Бясплатны мікалаеўскі трамвай MM",
+        "desc": "Святочная лінія робіць гадзінны круг па цэнтры міма кірмашу каля Палаца культуры, дзяцей чакаюць эльфы з сюрпрызамі; у гэтыя дні па горадзе ездзяць і гістарычныя трамваі.",
+        "when": "6 снежня, адпраўленні ў 10:00, 11:30, 13:00, 14:30",
+        "where": "ад прыпынку Metro Marymont",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Безкоштовний миколаївський трамвай MM",
+        "desc": "Святкова лінія робить годинне коло центром повз ярмарок біля Палацу культури, дітей чекають ельфи з сюрпризами; цими днями містом їздять і історичні трамваї.",
+        "when": "6 грудня, відправлення о 10:00, 11:30, 13:00, 14:30",
+        "where": "від зупинки Metro Marymont",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Kostenlose Nikolaus-Straßenbahn MM",
+        "desc": "Eine festliche Linie fährt eine Stunde lang durch die Innenstadt am Weihnachtsmarkt beim Kulturpalast vorbei, Elfen verteilen Überraschungen an Kinder; am Wochenende fahren auch historische Bahnen.",
+        "when": "So., 6. Dezember, Abfahrten 10:00, 11:30, 13:00, 14:30",
+        "where": "ab Haltestelle Metro Marymont",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🛍",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162156-targi-glam-vintage-23",
+      "ru": {
+        "title": "Ярмарка Glam Vintage в Hala Koszyki",
+        "desc": "Последняя в этом году винтажная ярмарка: продавцы со всей Польши привозят одежду из второго круга, от архивных находок до люксовой классики; можно с питомцами.",
+        "when": "5–6 декабря, 11:00–19:00",
+        "where": "Hala Koszyki, ul. Koszykowa 63",
+        "price": "вход бесплатный"
+      },
+      "en": {
+        "title": "Glam Vintage fair at Hala Koszyki",
+        "desc": "The year’s last vintage fair: sellers from all over Poland bring second-hand clothes, from archive finds to luxury classics; pets welcome.",
+        "when": "December 5–6, 11:00–19:00",
+        "where": "Hala Koszyki, ul. Koszykowa 63",
+        "price": "free entry"
+      },
+      "pl": {
+        "title": "Targi Glam Vintage w Hali Koszyki",
+        "desc": "Ostatnie w tym roku targi vintage: wystawcy z całej Polski przywożą ubrania z drugiego obiegu, od archiwalnych perełek po luksusową klasykę; zwierzaki mile widziane.",
+        "when": "5–6 grudnia, 11:00–19:00",
+        "where": "Hala Koszyki, ul. Koszykowa 63",
+        "price": "wstęp wolny"
+      },
+      "be": {
+        "title": "Кірмаш Glam Vintage у Hala Koszyki",
+        "desc": "Апошні ў гэтым годзе вінтажны кірмаш: прадаўцы з усёй Польшчы прывозяць адзенне з другіх рук, ад архіўных знаходак да люксовай класікі; можна з гадаванцамі.",
+        "when": "5–6 снежня, 11:00–19:00",
+        "where": "Hala Koszyki, ul. Koszykowa 63",
+        "price": "уваход бясплатны"
+      },
+      "uk": {
+        "title": "Ярмарок Glam Vintage у Hala Koszyki",
+        "desc": "Останній цього року вінтажний ярмарок: продавці з усієї Польщі привозять одяг із секонд-хенду, від архівних знахідок до люксової класики; можна з улюбленцями.",
+        "when": "5–6 грудня, 11:00–19:00",
+        "where": "Hala Koszyki, ul. Koszykowa 63",
+        "price": "вхід безкоштовний"
+      },
+      "de": {
+        "title": "Glam-Vintage-Markt in der Hala Koszyki",
+        "desc": "Der letzte Vintage-Markt des Jahres: Händler aus ganz Polen bringen Secondhand-Mode, von Archivfunden bis zu Luxusklassikern; Haustiere willkommen.",
+        "when": "5.–6. Dezember, 11:00–19:00",
+        "where": "Hala Koszyki, ul. Koszykowa 63",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🏃",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-161580-bieg-z-mikolajem",
+      "ru": {
+        "title": "Забег с Николаем в Кабацком лесу",
+        "desc": "Последний лесной забег года: 5 км бегом или с палками для нордик-уокинга, детские дистанции, анимации и природные занятия для всей семьи.",
+        "when": "5 декабря, с 9:00 (основной забег в 11:00)",
+        "where": "Кабацкий лес, ul. Rydzowa 1A",
+        "price": "бесплатно, нужна регистрация"
+      },
+      "en": {
+        "title": "Santa Run in Kabaty Forest",
+        "desc": "The year’s last forest run: 5 km running or Nordic walking, kids’ races, games and nature activities for the whole family.",
+        "when": "December 5, from 9:00 (main run at 11:00)",
+        "where": "Kabaty Forest, ul. Rydzowa 1A",
+        "price": "free, registration required"
+      },
+      "pl": {
+        "title": "Bieg z Mikołajem w Lesie Kabackim",
+        "desc": "Ostatni leśny bieg roku: 5 km biegiem lub z kijkami nordic walking, biegi dzieci, animacje i zajęcia przyrodnicze dla całych rodzin.",
+        "when": "5 grudnia, od 9:00 (bieg główny o 11:00)",
+        "where": "Las Kabacki, ul. Rydzowa 1A",
+        "price": "bezpłatnie, wymagane zapisy"
+      },
+      "be": {
+        "title": "Забег з Мікалаем у Кабацкім лесе",
+        "desc": "Апошні лясны забег года: 5 км бегам або з палкамі для нордзік-уокінгу, дзіцячыя дыстанцыі, анімацыі і прыродныя заняткі для ўсёй сям’і.",
+        "when": "5 снежня, з 9:00 (асноўны забег у 11:00)",
+        "where": "Кабацкі лес, ul. Rydzowa 1A",
+        "price": "бясплатна, патрэбна рэгістрацыя"
+      },
+      "uk": {
+        "title": "Забіг із Миколаєм у Кабацькому лісі",
+        "desc": "Останній лісовий забіг року: 5 км бігом або з палицями для нордік-волкінгу, дитячі дистанції, анімації та природничі заняття для всієї родини.",
+        "when": "5 грудня, з 9:00 (основний забіг об 11:00)",
+        "where": "Кабацький ліс, ul. Rydzowa 1A",
+        "price": "безкоштовно, потрібна реєстрація"
+      },
+      "de": {
+        "title": "Nikolauslauf im Kabaty-Wald",
+        "desc": "Der letzte Waldlauf des Jahres: 5 km laufend oder mit Nordic-Walking-Stöcken, Kinderläufe, Animation und Naturaktivitäten für die ganze Familie.",
+        "when": "Sa., 5. Dezember, ab 9:00 (Hauptlauf um 11:00)",
+        "where": "Kabaty-Wald, ul. Rydzowa 1A",
+        "price": "kostenlos, Anmeldung erforderlich"
+      }
+    },
+    {
+      "emoji": "🎠",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162853-bezplatny-weekend-mikolajkowy-na-narodowym",
+      "ru": {
+        "title": "Николаевские выходные на Национальном стадионе",
+        "desc": "Фото со Святым Николаем, мастер-классы по снежным бомбочкам для ванны и росписи сумок, почта Николая, глиттер-бар и гигантские игры.",
+        "when": "5–6 декабря, 12:00–17:00",
+        "where": "Стадион Narodowy, вход через ворота 1 с al. Zieleniecka",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "St Nicholas weekend at the National Stadium",
+        "desc": "Photos with St Nicholas, workshops making bath bombs and decorating bags, a letters-to-Santa post office, a glitter bar and giant games.",
+        "when": "December 5–6, 12:00–17:00",
+        "where": "National Stadium, gate 1 from al. Zieleniecka",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Weekend Mikołajkowy na Narodowym",
+        "desc": "Zdjęcia ze Świętym Mikołajem, warsztaty robienia kul do kąpieli i ozdabiania toreb, Poczta Mikołaja, glitter bar i gry XXL.",
+        "when": "5–6 grudnia, 12:00–17:00",
+        "where": "Stadion Narodowy, wejście bramą nr 1 od al. Zielenieckiej",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Мікалаеўскія выхадныя на Нацыянальным стадыёне",
+        "desc": "Фота са Святым Мікалаем, майстар-класы па бомбачках для ванны і роспісе торбаў, пошта Мікалая, гліцер-бар і гіганцкія гульні.",
+        "when": "5–6 снежня, 12:00–17:00",
+        "where": "Стадыён Narodowy, уваход праз браму 1 з al. Zieleniecka",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Миколаївські вихідні на Національному стадіоні",
+        "desc": "Фото зі Святим Миколаєм, майстер-класи з бомбочок для ванни та розпису сумок, пошта Миколая, гліттер-бар і гігантські ігри.",
+        "when": "5–6 грудня, 12:00–17:00",
+        "where": "Стадіон Narodowy, вхід через браму 1 з al. Zieleniecka",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Nikolauswochenende im Nationalstadion",
+        "desc": "Fotos mit dem Nikolaus, Workshops für Badekugeln und Taschenbemalung, ein Nikolaus-Postamt, eine Glitzerbar und Riesenspiele.",
+        "when": "5.–6. Dezember, 12:00–17:00",
+        "where": "Nationalstadion, Tor 1 von der al. Zieleniecka",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "⚽",
+      "paid": true,
+      "link": "https://www.waw4free.pl/wydarzenie-162661-mecz-polonia-warszawa-podbeskidzie-bielsko-biala",
+      "ru": {
+        "title": "Футбол: «Полония» — «Подбескидзе»",
+        "desc": "Лидер Первой лиги «Полония» защищает своё место в матче против новичка из Бельско-Бялой; на стадионе николаевские развлечения для детей.",
+        "when": "6 декабря, 12:00",
+        "where": "стадион «Полонии», ul. Konwiktorska 6",
+        "price": "до 30 zł"
+      },
+      "en": {
+        "title": "Football: Polonia Warsaw vs Podbeskidzie",
+        "desc": "First League leaders Polonia defend top spot against the newly promoted side from Bielsko-Biała, with St Nicholas activities for kids at the stadium.",
+        "when": "December 6, 12:00",
+        "where": "Polonia Stadium, ul. Konwiktorska 6",
+        "price": "up to 30 zł"
+      },
+      "pl": {
+        "title": "Mecz Polonia Warszawa – Podbeskidzie",
+        "desc": "Lider 1 Ligi Polonia broni pozycji w meczu z beniaminkiem z Bielska-Białej; na stadionie mikołajkowe atrakcje dla dzieci.",
+        "when": "6 grudnia, 12:00",
+        "where": "stadion Polonii, ul. Konwiktorska 6",
+        "price": "do 30 zł"
+      },
+      "be": {
+        "title": "Футбол: «Палонія» — «Падбескідзе»",
+        "desc": "Лідар Першай лігі «Палонія» абараняе сваё месца ў матчы з навічком з Бельска-Бялай; на стадыёне мікалаеўскія забавы для дзяцей.",
+        "when": "6 снежня, 12:00",
+        "where": "стадыён «Палоніі», ul. Konwiktorska 6",
+        "price": "да 30 zł"
+      },
+      "uk": {
+        "title": "Футбол: «Полонія» — «Подбескідзе»",
+        "desc": "Лідер Першої ліги «Полонія» захищає своє місце в матчі проти новачка з Бельсько-Бялої; на стадіоні миколаївські розваги для дітей.",
+        "when": "6 грудня, 12:00",
+        "where": "стадіон «Полонії», ul. Konwiktorska 6",
+        "price": "до 30 zł"
+      },
+      "de": {
+        "title": "Fußball: Polonia Warschau – Podbeskidzie",
+        "desc": "Tabellenführer Polonia verteidigt die Spitze der 1. Liga gegen den Aufsteiger aus Bielsko-Biała; im Stadion gibt es Nikolaus-Aktionen für Kinder.",
+        "when": "So., 6. Dezember, 12:00",
+        "where": "Polonia-Stadion, ul. Konwiktorska 6",
+        "price": "bis 30 zł"
+      }
+    },
+    {
+      "emoji": "🧠",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162429-astronomy-on-tap-warsaw-anniversary",
+      "ru": {
+        "title": "Astronomy on Tap: астрономия за пивом",
+        "desc": "Юбилейный вечер научно-популярных лекций на английском: астрономы рассказывают о нейтрино и о том, где прячется «недостающая» часть Вселенной.",
+        "when": "6 декабря, 19:00",
+        "where": "Pardon, To Tu, Al. Armii Ludowej 14",
+        "price": "вход свободный, заказ в баре"
+      },
+      "en": {
+        "title": "Astronomy on Tap: science over beers",
+        "desc": "An anniversary evening of popular-science talks in English: astronomers on neutrinos and where the “missing” part of the Universe is hiding.",
+        "when": "December 6, 19:00",
+        "where": "Pardon, To Tu, Al. Armii Ludowej 14",
+        "price": "free entry, order at the bar"
+      },
+      "pl": {
+        "title": "Astronomy on Tap: astronomia przy piwie",
+        "desc": "Jubileuszowy wieczór popularnonaukowych wykładów po angielsku: astronomowie o neutrinach i o tym, gdzie ukrywa się „brakująca” część Wszechświata.",
+        "when": "6 grudnia, 19:00",
+        "where": "Pardon, To Tu, Al. Armii Ludowej 14",
+        "price": "wstęp wolny, zamówienie w barze"
+      },
+      "be": {
+        "title": "Astronomy on Tap: астраномія за півам",
+        "desc": "Юбілейны вечар навукова-папулярных лекцый на англійскай: астраномы распавядаюць пра нейтрына і пра тое, дзе хаваецца «зніклая» частка Сусвету.",
+        "when": "6 снежня, 19:00",
+        "where": "Pardon, To Tu, Al. Armii Ludowej 14",
+        "price": "уваход вольны, заказ у бары"
+      },
+      "uk": {
+        "title": "Astronomy on Tap: астрономія за пивом",
+        "desc": "Ювілейний вечір науково-популярних лекцій англійською: астрономи розповідають про нейтрино і про те, де ховається «зникла» частина Всесвіту.",
+        "when": "6 грудня, 19:00",
+        "where": "Pardon, To Tu, Al. Armii Ludowej 14",
+        "price": "вхід вільний, замовлення в барі"
+      },
+      "de": {
+        "title": "Astronomy on Tap: Astronomie beim Bier",
+        "desc": "Ein Jubiläumsabend mit populärwissenschaftlichen Vorträgen auf Englisch: Astronomen über Neutrinos und den „fehlenden“ Teil des Universums.",
+        "when": "So., 6. Dezember, 19:00",
+        "where": "Pardon, To Tu, Al. Armii Ludowej 14",
+        "price": "Eintritt frei, Bestellung an der Bar"
+      }
+    },
+    {
+      "emoji": "🎤",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162151-koncert-mikromusic-godz-17-00-i-19-00",
+      "ru": {
+        "title": "Mikromusic: The Best Of",
+        "desc": "Одна из самых любимых групп польской альтернативы играет главные хиты, смешивая фолк, джаз, рок и электронику; два концерта подряд.",
+        "when": "4 декабря, 17:00 и 19:00",
+        "where": "управа района Таргувек, ul. Kondratowicza 20",
+        "price": "бесплатно, по записи (мест мало)"
+      },
+      "en": {
+        "title": "Mikromusic: The Best Of",
+        "desc": "One of Polish alternative music’s best-loved bands plays its biggest hits, blending folk, jazz, rock and electronics; two shows back to back.",
+        "when": "December 4, 17:00 and 19:00",
+        "where": "Targówek District Office, ul. Kondratowicza 20",
+        "price": "free, registration required (limited seats)"
+      },
+      "pl": {
+        "title": "Mikromusic: The Best Of",
+        "desc": "Jeden z najbardziej cenionych zespołów polskiej alternatywy gra największe przeboje, łącząc folk, jazz, rock i elektronikę; dwa koncerty jeden po drugim.",
+        "when": "4 grudnia, 17:00 i 19:00",
+        "where": "Urząd Dzielnicy Targówek, ul. Kondratowicza 20",
+        "price": "bezpłatnie, zapisy (mało miejsc)"
+      },
+      "be": {
+        "title": "Mikromusic: The Best Of",
+        "desc": "Адзін з самых любімых гуртоў польскай альтэрнатывы грае галоўныя хіты, змешваючы фолк, джаз, рок і электроніку; два канцэрты запар.",
+        "when": "4 снежня, 17:00 і 19:00",
+        "where": "управа раёна Таргувек, ul. Kondratowicza 20",
+        "price": "бясплатна, па запісе (месцаў мала)"
+      },
+      "uk": {
+        "title": "Mikromusic: The Best Of",
+        "desc": "Один із найулюбленіших гуртів польської альтернативи грає головні хіти, поєднуючи фолк, джаз, рок і електроніку; два концерти поспіль.",
+        "when": "4 грудня, 17:00 і 19:00",
+        "where": "управа району Таргувек, ul. Kondratowicza 20",
+        "price": "безкоштовно, за записом (місць мало)"
+      },
+      "de": {
+        "title": "Mikromusic: The Best Of",
+        "desc": "Eine der beliebtesten Bands der polnischen Alternativszene spielt ihre größten Hits zwischen Folk, Jazz, Rock und Elektronik; zwei Konzerte hintereinander.",
+        "when": "Fr., 4. Dezember, 17:00 und 19:00",
+        "where": "Bezirksamt Targówek, ul. Kondratowicza 20",
+        "price": "kostenlos, Anmeldung nötig (wenige Plätze)"
+      }
+    }
+  ]
+}
