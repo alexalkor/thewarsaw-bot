@@ -675,5 +675,12 @@
         "price": "kostenlos, Anmeldung nötig (wenige Plätze)"
       }
     }
-  ]
+  ],
+  "published": {
+    "at": "2026-12-04T12:53:01.674Z",
+    "event_id": 5,
+    "ru_count": 14,
+    "verified": true,
+    "still_bad": []
+  }
 }
