@@ -721,5 +721,12 @@
         "price": "Eintritt frei, Speisen und Getränke bestellen"
       }
     }
-  ]
+  ],
+  "published": {
+    "at": "2026-12-11T12:51:38.571Z",
+    "event_id": 6,
+    "ru_count": 15,
+    "verified": true,
+    "still_bad": []
+  }
 }
