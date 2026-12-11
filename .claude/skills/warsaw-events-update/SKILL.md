@@ -27,8 +27,7 @@ The site pages (`/`, `/feed/`, category pages) sit behind a Cloudflare bot check
 that the cloud can't pass. Do NOT try to get past it (no fake user agents,
 stealth browsers or proxy services). The public WordPress REST API on the
 `www` host is served normally to a plain `curl` (checked 11 Dec 2026), so use
-that. If it ever shows "Just a moment…" / 403, stop and report it; the
-fallback is Alex's own Chrome.
+that. If it ever shows "Just a moment…" / 403, stop and report it, and do not work around it.
 
 1. Find the article by DATES, not title wording (titles change: "Чем заняться на
    этих выходных…" became "Куда пойти в Варшаве 11–13 декабря…"). Work out the
@@ -58,10 +57,7 @@ fallback is Alex's own Chrome.
 5. `date_range.ru` = the weekend's dates (e.g. "13–15 ноября").
 6. `node tools/weekly.mjs validate <file> --ru-only` until OK, commit
    "Collect weekend events <date_range.ru>", push to main.
-7. If the Claude_Code_Remote tools are available, start the publish task now
-   (fire_trigger for the scheduled task named "The-Warsaw Weekly Publish (cloud)",
-   which publishes this list and then builds and publishes the top picks).
-   It also runs on its own schedule (Fridays 13:47 Warsaw) as a fallback.
+7. Go straight on to Phase 2 for this file (no hand-off between tasks any more).
 
 ## Phase P: picks from open sources (fully cloud)
 
