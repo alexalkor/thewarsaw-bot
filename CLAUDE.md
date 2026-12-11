@@ -13,7 +13,7 @@ bot.
    — either a channel post (auto-ingested) or pasted directly by the admin.
 2. **Ingestion** happens at a `POST /events` endpoint (plus `POST /translate`
    per language), protected by an `X-Secret` header. One Friday scheduled
-   task does all of it: "The-Warsaw Weekly Publish (cloud)" (11:00 Warsaw, one
+   task does all of it: "The-Warsaw Weekly Publish (cloud)" (12:00 Warsaw, one
    retry 15 min later if the article isn't out yet): collects the the-warsaw
    list from the WP API, publishes it, then builds and publishes the top picks.
    No PC or Chrome is needed; anyone with the repo and the cloud environment can
