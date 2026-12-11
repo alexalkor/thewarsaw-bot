@@ -115,7 +115,7 @@ namespace id.)
 ## Two lists (v3.1)
 
 After choosing a language, users get two buttons: **📋 The-Warsaw weekend list**
-(feed `warsaw`: channel posts, admin posts, the Friday the-warsaw.pl task) and
+(feed `warsaw`: channel posts, admin posts, the Friday cloud task) and
 **⭐ Top picks this weekend** (feed `picks`: built by a cloud task from open
 event sources). The API takes an optional `"feed"` field; leaving it out means
 `warsaw`, so older callers keep working:
@@ -134,15 +134,22 @@ were kept, and the earlier v3.0 code is still in Cloudflare's deployment history
 for a one-click rollback (dashboard → the worker → Deployments). Any future
 deploy needs an explicit go-ahead (CLAUDE.md rule 3).
 
-v3.3 (in the repo, not deployed yet): the GitHub backup no longer loses
-translations when several saves overlap. A publish posts five translations
-back to back; GitHub accepted only the first save and refused the rest (409).
-Each save now re-reads the file, writes the newest data from KV, and retries
-a few times if GitHub says the file just changed.
+Later versions (all live; `/health` shows `v3.3-cloudflare`, checked 11 Dec 2026):
 
-v3.2 (in the repo, not deployed yet): every message is sent with link previews
-off, so a link in a list never makes Telegram add a preview card at the end of
-the message. (The lists themselves are published without links.)
+- v3.2: every message is sent with link previews off, so a link never makes
+  Telegram add a preview card at the end of a message. (The lists themselves
+  are published without links.)
+- v3.3: the GitHub backup no longer loses translations when several saves
+  overlap. A publish posts five translations back to back; GitHub used to accept
+  only the first save and refuse the rest (409). Each save now re-reads the
+  file, writes the newest data from KV, and retries a few times if GitHub says
+  the file just changed. Since then every backup holds all 5 translations.
+
+Who calls the API: the Friday cloud scheduled task "The-Warsaw Weekly Publish
+(cloud)" (collects the-warsaw list via the site's WordPress API, publishes it,
+then builds and publishes the top picks) through `tools/weekly.mjs`; see
+`.claude/skills/warsaw-events-update/SKILL.md`. The channel post and admin paths
+still work too.
 
 ## Files here
 
