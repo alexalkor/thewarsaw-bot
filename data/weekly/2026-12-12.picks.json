@@ -1,0 +1,725 @@
+{
+  "feed": "picks",
+  "weekend": "2026-12-12",
+  "date_range": {
+    "ru": "11–13 декабря",
+    "en": "December 11–13",
+    "pl": "11–13 grudnia",
+    "be": "11–13 снежня",
+    "uk": "11–13 грудня",
+    "de": "11.–13. Dezember"
+  },
+  "sources": [
+    "https://www.waw4free.pl/wydarzenia-w-warszawie-w-weekend",
+    "https://www.waw4free.pl/warszawa-wydarzenia-2026-12-11",
+    "https://www.waw4free.pl/warszawa-wydarzenia-2026-12-12",
+    "https://www.waw4free.pl/warszawa-wydarzenia-2026-12-13"
+  ],
+  "events": [
+    {
+      "emoji": "🚋",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162811-wielka-parada-z-okazji-160-lecia-tramwajow-w-warszawie",
+      "ru": {
+        "title": "Большой парад трамваев к 160-летию",
+        "desc": "Ровно 160 лет назад по Варшаве поехал первый конный трамвай. На юбилей по городу проедут 19 исторических и современных вагонов, включая гостей из Гданьска, Познани и Кракова; с утра открыто депо.",
+        "when": "12 декабря: депо с 10:00, парад стартует в 12:00",
+        "where": "трамвайное депо Мокотув, маршрут через центр и Прагу",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Grand tram parade for the 160th anniversary",
+        "desc": "Exactly 160 years ago Warsaw's first horse tram took to the streets. For the jubilee 19 historic and modern trams, including guests from Gdańsk, Poznań and Kraków, ride through the city; the depot opens in the morning.",
+        "when": "December 12: depot from 10:00, parade starts at 12:00",
+        "where": "Mokotów tram depot, route through the centre and Praga",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Wielka parada na 160-lecie tramwajów",
+        "desc": "Równo 160 lat temu na ulice Warszawy wyjechał pierwszy tramwaj konny. Na jubileusz przez miasto przejedzie 19 zabytkowych i współczesnych wagonów, w tym goście z Gdańska, Poznania i Krakowa; rano otwarta zajezdnia.",
+        "when": "12 grudnia: zajezdnia od 10:00, parada rusza o 12:00",
+        "where": "zajezdnia tramwajowa Mokotów, trasa przez centrum i Pragę",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Вялікі парад трамваяў да 160-годдзя",
+        "desc": "Роўна 160 гадоў таму па Варшаве паехаў першы конны трамвай. На юбілей па горадзе праедуць 19 гістарычных і сучасных вагонаў, у тым ліку госці з Гданьска, Познані і Кракава; з раніцы адкрыта дэпо.",
+        "when": "12 снежня: дэпо з 10:00, парад стартуе ў 12:00",
+        "where": "трамвайнае дэпо Макотаў, маршрут праз цэнтр і Прагу",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Великий парад трамваїв до 160-річчя",
+        "desc": "Рівно 160 років тому Варшавою поїхав перший кінний трамвай. На ювілей містом проїдуть 19 історичних і сучасних вагонів, зокрема гості з Гданська, Познані та Кракова; зранку відкрите депо.",
+        "when": "12 грудня: депо з 10:00, парад стартує о 12:00",
+        "where": "трамвайне депо Мокотув, маршрут через центр і Прагу",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Große Straßenbahnparade zum 160. Jubiläum",
+        "desc": "Vor genau 160 Jahren fuhr Warschaus erste Pferdebahn. Zum Jubiläum rollen 19 historische und moderne Wagen durch die Stadt, darunter Gäste aus Danzig, Posen und Krakau; vormittags ist das Depot offen.",
+        "when": "Sa. 12. Dezember: Depot ab 10:00, Parade ab 12:00",
+        "where": "Straßenbahndepot Mokotów, Strecke durch Zentrum und Praga",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🎤",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-163074-swiateczny-koncert-gospel-souladies-godz-16-15-17-15-i-18-15",
+      "ru": {
+        "title": "Рождественский госпел в Фабрике Норблина",
+        "desc": "Короткие праздничные концерты госпел: в субботу поёт хор SouLadies (более 20 вокалисток), в воскресенье — проект детройтского дирижёра Брайана Фентресса. Рядом работает ярмарка дизайна Sploty.",
+        "when": "12–13 декабря, 16:15, 17:15 и 18:15",
+        "where": "Фабрика Норблина, пассаж Теодора Вернера, ул. Желязна 51/53",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Christmas gospel at Fabryka Norblina",
+        "desc": "Short festive gospel sets: on Saturday the SouLadies choir (20+ singers), on Sunday the project of Detroit conductor Brian Fentress. The Sploty design market runs next door.",
+        "when": "December 12–13, 16:15, 17:15 and 18:15",
+        "where": "Fabryka Norblina, Teodor Werner passage, ul. Żelazna 51/53",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Świąteczny gospel w Fabryce Norblina",
+        "desc": "Krótkie świąteczne koncerty gospel: w sobotę chór SouLadies (ponad 20 wokalistek), w niedzielę projekt dyrygenta z Detroit Briana Fentressa. Obok trwają targi designu Sploty.",
+        "when": "12–13 grudnia, 16:15, 17:15 i 18:15",
+        "where": "Fabryka Norblina, Pasaż Teodora Wernera, ul. Żelazna 51/53",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Калядны госпел у Фабрыцы Норбліна",
+        "desc": "Кароткія святочныя канцэрты госпел: у суботу спявае хор SouLadies (больш за 20 вакалістак), у нядзелю — праект дырыжора з Дэтройта Браяна Фентрэса. Побач працуе кірмаш дызайну Sploty.",
+        "when": "12–13 снежня, 16:15, 17:15 і 18:15",
+        "where": "Фабрыка Норбліна, пасаж Тэадора Вернера, вул. Жэлязна 51/53",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Різдвяний госпел у Фабриці Норбліна",
+        "desc": "Короткі святкові концерти госпел: у суботу співає хор SouLadies (понад 20 вокалісток), у неділю — проєкт детройтського диригента Браяна Фентресса. Поруч працює ярмарок дизайну Sploty.",
+        "when": "12–13 грудня, 16:15, 17:15 і 18:15",
+        "where": "Фабрика Норбліна, пасаж Теодора Вернера, вул. Желязна 51/53",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Weihnachtlicher Gospel in der Fabryka Norblina",
+        "desc": "Kurze festliche Gospel-Konzerte: samstags der Chor SouLadies (über 20 Sängerinnen), sonntags das Projekt des Dirigenten Brian Fentress aus Detroit. Nebenan läuft der Designmarkt Sploty.",
+        "when": "12.–13. Dezember, 16:15, 17:15 und 18:15",
+        "where": "Fabryka Norblina, Teodor-Werner-Passage, ul. Żelazna 51/53",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🎬",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-163048-35-edycja-festiwalu-euroshorts-w-warszawie",
+      "ru": {
+        "title": "Кинофестиваль короткого метра EUROSHORTS",
+        "desc": "Юбилейный, 35-й выпуск фестиваля: лекция о том, как смотреть кино, показы европейских короткометражек и американской рекламы, итальянские мастер-классы по сценарию и работе с актёром.",
+        "when": "11–13 декабря, с 15:00 в пятницу",
+        "where": "Дворец культуры (Civitas, 12-й этаж), Kinoteka, MediaLAB на ул. Нарбутта",
+        "price": "бесплатно, по регистрации"
+      },
+      "en": {
+        "title": "EUROSHORTS short film festival",
+        "desc": "The festival's 35th edition: a talk on how we watch films, screenings of European shorts and American commercials, and Italian workshops on screenwriting and working with actors.",
+        "when": "December 11–13, from 15:00 on Friday",
+        "where": "Palace of Culture (Civitas, 12th floor), Kinoteka, MediaLAB on ul. Narbutta",
+        "price": "free, registration required"
+      },
+      "pl": {
+        "title": "Festiwal krótkiego metrażu EUROSHORTS",
+        "desc": "Jubileuszowa, trzydziesta piąta edycja: wykład o tym, jak patrzymy na film, pokazy europejskich krótkich metraży i amerykańskich reklam, włoskie warsztaty scenariuszowe i aktorskie.",
+        "when": "11–13 grudnia, od 15:00 w piątek",
+        "where": "PKiN (Civitas, XII piętro), Kinoteka, MediaLAB przy ul. Narbutta",
+        "price": "bezpłatnie, zapisy"
+      },
+      "be": {
+        "title": "Кінафестываль кароткага метра EUROSHORTS",
+        "desc": "Юбілейны, 35-ы выпуск фестывалю: лекцыя пра тое, як глядзець кіно, паказы еўрапейскіх кароткаметражак і амерыканскай рэкламы, італьянскія майстар-класы па сцэнарыі і працы з акцёрам.",
+        "when": "11–13 снежня, з 15:00 у пятніцу",
+        "where": "Палац культуры (Civitas, 12-ы паверх), Kinoteka, MediaLAB на вул. Нарбута",
+        "price": "бясплатна, па рэгістрацыі"
+      },
+      "uk": {
+        "title": "Кінофестиваль короткого метру EUROSHORTS",
+        "desc": "Ювілейний, 35-й випуск фестивалю: лекція про те, як дивитися кіно, покази європейських короткометражок і американської реклами, італійські майстер-класи зі сценарію та роботи з актором.",
+        "when": "11–13 грудня, з 15:00 у пʼятницю",
+        "where": "Палац культури (Civitas, 12-й поверх), Kinoteka, MediaLAB на вул. Нарбутта",
+        "price": "безкоштовно, за реєстрацією"
+      },
+      "de": {
+        "title": "Kurzfilmfestival EUROSHORTS",
+        "desc": "Die Jubiläumsausgabe Nr. 35: ein Vortrag über das Filmsehen, europäische Kurzfilme und amerikanische Werbefilme sowie italienische Workshops zu Drehbuch und Schauspielarbeit.",
+        "when": "11.–13. Dezember, freitags ab 15:00",
+        "where": "Kulturpalast (Civitas, 12. Stock), Kinoteka, MediaLAB in der ul. Narbutta",
+        "price": "kostenlos, mit Anmeldung"
+      }
+    },
+    {
+      "emoji": "🎡",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162930-festiwal-sztuki-kultur-2026",
+      "ru": {
+        "title": "Фестиваль «Искусство культур»",
+        "desc": "Кругосветка, не выходя из Варшавы: танцы и музыка Вьетнама, Индии и других стран, турецкое рисование на воде эбру, народные игры и угощение традиционными блюдами.",
+        "when": "12 декабря, с 13:00",
+        "where": "пресс-центр Foksal, ул. Фоксаль 3/5",
+        "price": "бесплатно, по регистрации"
+      },
+      "en": {
+        "title": "Art of Cultures festival",
+        "desc": "A trip around the world without leaving Warsaw: dances and music from Vietnam, India and elsewhere, Turkish ebru water painting, folk games and traditional food to taste.",
+        "when": "December 12, from 13:00",
+        "where": "Foksal Press Centre, ul. Foksal 3/5",
+        "price": "free, registration required"
+      },
+      "pl": {
+        "title": "Festiwal Sztuki Kultur",
+        "desc": "Podróż dookoła świata bez wyjazdu z Warszawy: tańce i muzyka z Wietnamu, Indii i innych krajów, tureckie malowanie na wodzie ebru, tradycyjne gry i degustacja potraw.",
+        "when": "12 grudnia, od 13:00",
+        "where": "Centrum Prasowe Foksal, ul. Foksal 3/5",
+        "price": "bezpłatnie, rejestracja"
+      },
+      "be": {
+        "title": "Фестываль «Мастацтва культур»",
+        "desc": "Кругасветка, не выязджаючы з Варшавы: танцы і музыка В'етнама, Індыі і іншых краін, турэцкае маляванне на вадзе эбру, народныя гульні і пачастунак традыцыйнымі стравамі.",
+        "when": "12 снежня, з 13:00",
+        "where": "прэс-цэнтр Foksal, вул. Фоксаль 3/5",
+        "price": "бясплатна, па рэгістрацыі"
+      },
+      "uk": {
+        "title": "Фестиваль «Мистецтво культур»",
+        "desc": "Навколосвітня подорож, не виїжджаючи з Варшави: танці й музика В'єтнаму, Індії та інших країн, турецьке малювання на воді ебру, народні ігри та частування традиційними стравами.",
+        "when": "12 грудня, з 13:00",
+        "where": "прес-центр Foksal, вул. Фоксаль 3/5",
+        "price": "безкоштовно, за реєстрацією"
+      },
+      "de": {
+        "title": "Festival „Kunst der Kulturen“",
+        "desc": "Eine Weltreise, ohne Warschau zu verlassen: Tanz und Musik aus Vietnam, Indien und anderen Ländern, türkische Ebru-Wassermalerei, traditionelle Spiele und Kostproben landestypischer Gerichte.",
+        "when": "Sa. 12. Dezember, ab 13:00",
+        "where": "Pressezentrum Foksal, ul. Foksal 3/5",
+        "price": "kostenlos, mit Anmeldung"
+      }
+    },
+    {
+      "emoji": "🕺",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162935-silent-lodowe-disco-na-plazy-wilanow",
+      "ru": {
+        "title": "Тихая дискотека на льду",
+        "desc": "Катание на коньках под музыку в беспроводных наушниках на катке у пляжа Виланув — часть программы «Зимний Виланув».",
+        "when": "12 декабря, 18:00–20:00",
+        "where": "Пляж Виланув, угол ул. Пшычулковой и ал. Виляновской",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Silent disco on ice",
+        "desc": "Skating to music played through wireless headphones on the rink at Plaża Wilanów, part of the \"Winter Wilanów\" programme.",
+        "when": "December 12, 18:00–20:00",
+        "where": "Plaża Wilanów, corner of ul. Przyczółkowa and al. Wilanowska",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Silent lodowe disco",
+        "desc": "Jazda na łyżwach w rytm muzyki z bezprzewodowych słuchawek na lodowisku przy Plaży Wilanów, w ramach akcji „Zimowy Wilanów”.",
+        "when": "12 grudnia, 18:00–20:00",
+        "where": "Plaża Wilanów, róg ul. Przyczółkowej i al. Wilanowskiej",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Ціхая дыскатэка на лёдзе",
+        "desc": "Катанне на каньках пад музыку ў бесправадных навушніках на катку каля пляжа Віланаў — частка праграмы «Зімовы Віланаў».",
+        "when": "12 снежня, 18:00–20:00",
+        "where": "Пляж Віланаў, рог вул. Пшычулкавай і ал. Віляноўскай",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Тиха дискотека на льоду",
+        "desc": "Катання на ковзанах під музику в бездротових навушниках на ковзанці біля пляжу Віланув — частина програми «Зимовий Віланув».",
+        "when": "12 грудня, 18:00–20:00",
+        "where": "Пляж Віланув, ріг вул. Пшичулкової та ал. Віляновської",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Silent Disco auf dem Eis",
+        "desc": "Schlittschuhlaufen zur Musik aus kabellosen Kopfhörern auf der Eisbahn am Plaża Wilanów, Teil des Programms „Winterliches Wilanów“.",
+        "when": "Sa. 12. Dezember, 18:00–20:00",
+        "where": "Plaża Wilanów, Ecke ul. Przyczółkowa / al. Wilanowska",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🎤",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162825-paranienormalni-i-maciej-miecznikowski-na-mokotowie",
+      "ru": {
+        "title": "Кабаре Paranienormalni и Мачей Мечниковский",
+        "desc": "Предпраздничный вечер смеха: скетчи одного из самых популярных польских кабаре и музыкальная часть от вокалиста группы Leszcze Мачея Мечниковского.",
+        "when": "12 декабря, 18:00",
+        "where": "спортзал OSiR Мокотув, ул. Негоциньска 2A",
+        "price": "бесплатно, по резервации билетов"
+      },
+      "en": {
+        "title": "Paranienormalni cabaret and Maciej Miecznikowski",
+        "desc": "A pre-holiday evening of laughs: sketches by one of Poland's most popular cabaret troupes, plus music from Leszcze singer Maciej Miecznikowski.",
+        "when": "December 12, 18:00",
+        "where": "OSiR Mokotów sports hall, ul. Niegocińska 2A",
+        "price": "free, tickets must be reserved"
+      },
+      "pl": {
+        "title": "Kabaret Paranienormalni i Maciej Miecznikowski",
+        "desc": "Przedświąteczny wieczór śmiechu: skecze jednego z najpopularniejszych polskich kabaretów i część muzyczna wokalisty zespołu Leszcze, Macieja Miecznikowskiego.",
+        "when": "12 grudnia, 18:00",
+        "where": "hala sportowa OSiR Mokotów, ul. Niegocińska 2A",
+        "price": "bezpłatnie, rezerwacja biletów"
+      },
+      "be": {
+        "title": "Кабарэ Paranienormalni і Мацей Мечнікоўскі",
+        "desc": "Перадсвяточны вечар смеху: скетчы аднаго з самых папулярных польскіх кабарэ і музычная частка ад вакаліста гурта Leszcze Мацея Мечнікоўскага.",
+        "when": "12 снежня, 18:00",
+        "where": "спартзала OSiR Макотаў, вул. Негацінска 2A",
+        "price": "бясплатна, па рэзервацыі білетаў"
+      },
+      "uk": {
+        "title": "Кабаре Paranienormalni і Мацей Мечніковський",
+        "desc": "Передсвятковий вечір сміху: скетчі одного з найпопулярніших польських кабаре та музична частина від вокаліста гурту Leszcze Мацея Мечніковського.",
+        "when": "12 грудня, 18:00",
+        "where": "спортзал OSiR Мокотув, вул. Негоцінська 2A",
+        "price": "безкоштовно, за резервацією квитків"
+      },
+      "de": {
+        "title": "Kabarett Paranienormalni und Maciej Miecznikowski",
+        "desc": "Ein vorweihnachtlicher Lachabend: Sketche einer der beliebtesten Kabarettgruppen Polens und Musik von Leszcze-Sänger Maciej Miecznikowski.",
+        "when": "Sa. 12. Dezember, 18:00",
+        "where": "Sporthalle OSiR Mokotów, ul. Niegocińska 2A",
+        "price": "kostenlos, Tickets reservieren"
+      }
+    },
+    {
+      "emoji": "🚲",
+      "paid": true,
+      "link": "https://www.waw4free.pl/wydarzenie-163054-zamiast-teleranka-spacer-w-45-rocznice-stanu-wojennego",
+      "ru": {
+        "title": "Прогулка к 45-летию военного положения",
+        "desc": "День в день через 45 лет после 13 декабря 1981 года гид проведёт по местам протестов и памяти: от Нового Свята и Старого города до университета и памятника «Солидарности».",
+        "when": "13 декабря, сбор в 13:00",
+        "where": "у памятника де Голлю, круг Шарля де Голля",
+        "price": "20 зл, до 18 лет 10 зл, дети до 10 лет бесплатно"
+      },
+      "en": {
+        "title": "Walk for the 45th anniversary of martial law",
+        "desc": "Exactly 45 years after 13 December 1981, a guide leads you through places of protest and remembrance, from the Old Town to the university and the Solidarity monument.",
+        "when": "December 13, meeting at 13:00",
+        "where": "by the de Gaulle statue, Rondo Charles'a de Gaulle'a",
+        "price": "20 zł, under 18: 10 zł, under 10: free"
+      },
+      "pl": {
+        "title": "Spacer w 45. rocznicę stanu wojennego",
+        "desc": "Dokładnie 45 lat po 13 grudnia 1981 roku przewodnik poprowadzi po miejscach protestów i pamięci: od Starówki po uniwersytet i pomnik Solidarności.",
+        "when": "13 grudnia, zbiórka o 13:00",
+        "where": "przy pomniku de Gaulle’a, rondo Ch. de Gaulle’a",
+        "price": "20 zł, do 18 lat 10 zł, dzieci do 10 lat bezpłatnie"
+      },
+      "be": {
+        "title": "Прагулка да 45-годдзя ваеннага становішча",
+        "desc": "Дзень у дзень праз 45 гадоў пасля 13 снежня 1981 года гід правядзе па месцах пратэстаў і памяці: ад Старога горада да ўніверсітэта і помніка «Салідарнасці».",
+        "when": "13 снежня, збор у 13:00",
+        "where": "каля помніка дэ Голю, кола Шарля дэ Голя",
+        "price": "20 зл, да 18 гадоў 10 зл, дзеці да 10 гадоў бясплатна"
+      },
+      "uk": {
+        "title": "Прогулянка до 45-річчя воєнного стану",
+        "desc": "День у день через 45 років після 13 грудня 1981 року гід проведе місцями протестів і пам'яті: від Старого міста до університету й пам'ятника «Солідарності».",
+        "when": "13 грудня, збір о 13:00",
+        "where": "біля пам'ятника де Голлю, коло Шарля де Голля",
+        "price": "20 зл, до 18 років 10 зл, діти до 10 років безкоштовно"
+      },
+      "de": {
+        "title": "Rundgang zum 45. Jahrestag des Kriegsrechts",
+        "desc": "Genau 45 Jahre nach dem 13. Dezember 1981 führt ein Guide zu Orten des Protests und der Erinnerung, von der Altstadt bis zur Universität und zum Solidarność-Denkmal.",
+        "when": "So. 13. Dezember, Treffpunkt 13:00",
+        "where": "am de-Gaulle-Denkmal, Rondo Charles'a de Gaulle'a",
+        "price": "20 zł, unter 18: 10 zł, unter 10: frei"
+      }
+    },
+    {
+      "emoji": "⚽",
+      "paid": true,
+      "link": "https://www.waw4free.pl/wydarzenie-162961-mecz-polonia-warszawa-puszcza-niepolomice",
+      "ru": {
+        "title": "Футбол: «Полония» — «Пушча»",
+        "desc": "Последний домашний матч года для «Черных рубашек», которые идут лидерами лиги: в гостях у них «Пушча» из Неполомиц.",
+        "when": "13 декабря, 14:30",
+        "where": "стадион «Полонии», ул. Конвикторска 6",
+        "price": "25–30 зл"
+      },
+      "en": {
+        "title": "Football: Polonia vs Puszcza",
+        "desc": "The last home game of the year for the league-leading \"Black Shirts\", who host Puszcza Niepołomice.",
+        "when": "December 13, 14:30",
+        "where": "Polonia stadium, ul. Konwiktorska 6",
+        "price": "25–30 zł"
+      },
+      "pl": {
+        "title": "Piłka nożna: Polonia – Puszcza",
+        "desc": "Ostatni w tym roku mecz Czarnych Koszul przy K6: lider ligi podejmuje Puszczę Niepołomice.",
+        "when": "13 grudnia, 14:30",
+        "where": "stadion Polonii, ul. Konwiktorska 6",
+        "price": "25–30 zł"
+      },
+      "be": {
+        "title": "Футбол: «Палонія» — «Пушча»",
+        "desc": "Апошні хатні матч года для «Чорных кашуль», якія ідуць лідарамі лігі: у гасцях у іх «Пушча» з Непаломіц.",
+        "when": "13 снежня, 14:30",
+        "where": "стадыён «Палоніі», вул. Канвіктарска 6",
+        "price": "25–30 зл"
+      },
+      "uk": {
+        "title": "Футбол: «Полонія» — «Пуща»",
+        "desc": "Останній домашній матч року для «Чорних сорочок», які йдуть лідерами ліги: у гостях у них «Пуща» з Неполоміц.",
+        "when": "13 грудня, 14:30",
+        "where": "стадіон «Полонії», вул. Конвікторська 6",
+        "price": "25–30 зл"
+      },
+      "de": {
+        "title": "Fußball: Polonia gegen Puszcza",
+        "desc": "Das letzte Heimspiel des Jahres für die „Schwarzhemden“ als Tabellenführer: zu Gast ist Puszcza Niepołomice.",
+        "when": "So. 13. Dezember, 14:30",
+        "where": "Polonia-Stadion, ul. Konwiktorska 6",
+        "price": "25–30 zł"
+      }
+    },
+    {
+      "emoji": "🎬",
+      "paid": true,
+      "link": "https://www.waw4free.pl/wydarzenie-162706-wiedzmin",
+      "ru": {
+        "title": "«Ведьмак» к 25-летию премьеры",
+        "desc": "Первая экранизация Сапковского на большом экране: Михал Жебровский в роли Геральта и музыка Гжегожа Цеховского. Фильм 12+.",
+        "when": "12 декабря, 18:00",
+        "where": "кино «Цитадель», Музей истории Польши, ул. Гвардии 1",
+        "price": "15–20 зл"
+      },
+      "en": {
+        "title": "\"The Witcher\" for its 25th anniversary",
+        "desc": "The first big-screen adaptation of Sapkowski, with Michał Żebrowski as Geralt and music by Grzegorz Ciechowski. Rated 12+.",
+        "when": "December 12, 18:00",
+        "where": "Cytadela cinema, Museum of Polish History, ul. Gwardii 1",
+        "price": "15–20 zł"
+      },
+      "pl": {
+        "title": "„Wiedźmin” na 25-lecie premiery",
+        "desc": "Pierwsza kinowa ekranizacja prozy Sapkowskiego: Michał Żebrowski jako Geralt i muzyka Grzegorza Ciechowskiego. Od lat 12.",
+        "when": "12 grudnia, 18:00",
+        "where": "Kino Cytadela, Muzeum Historii Polski, ul. Gwardii 1",
+        "price": "15–20 zł"
+      },
+      "be": {
+        "title": "«Відзьмак» да 25-годдзя прэм'еры",
+        "desc": "Першая экранізацыя Сапкоўскага на вялікім экране: Міхал Жэброўскі ў ролі Геральта і музыка Гжэгажа Цяхоўскага. Фільм 12+.",
+        "when": "12 снежня, 18:00",
+        "where": "кіно «Цытадэль», Музей гісторыі Польшчы, вул. Гвардыі 1",
+        "price": "15–20 зл"
+      },
+      "uk": {
+        "title": "«Відьмак» до 25-річчя прем'єри",
+        "desc": "Перша екранізація Сапковського на великому екрані: Міхал Жебровський у ролі Геральта й музика Гжегожа Цеховського. Фільм 12+.",
+        "when": "12 грудня, 18:00",
+        "where": "кіно «Цитадель», Музей історії Польщі, вул. Гвардії 1",
+        "price": "15–20 зл"
+      },
+      "de": {
+        "title": "„Der Hexer“ zum 25. Jubiläum",
+        "desc": "Die erste Kinoverfilmung nach Sapkowski, mit Michał Żebrowski als Geralt und Musik von Grzegorz Ciechowski. Ab 12.",
+        "when": "Sa. 12. Dezember, 18:00",
+        "where": "Kino Cytadela, Museum der Geschichte Polens, ul. Gwardii 1",
+        "price": "15–20 zł"
+      }
+    },
+    {
+      "emoji": "📚",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162966-premiera-rocznika-przekroju-w-soham-space",
+      "ru": {
+        "title": "Презентация годового выпуска «Пшекруя»",
+        "desc": "Журнал «Przekrój» представляет новый альманах и календарь на 2027 год. Весь день — читальня и киоск, йога, мастер-класс, турниры по пазлам и кроссвордам с призами.",
+        "when": "12 декабря, 10:00–18:00",
+        "where": "Soham Space, пл. Конституции 4",
+        "price": "бесплатно (на турниры и йогу — запись)"
+      },
+      "en": {
+        "title": "Launch of the \"Przekrój\" yearbook",
+        "desc": "The magazine presents its new yearbook and 2027 calendar. All day: reading room and kiosk, yoga, a workshop, and puzzle and crossword tournaments with prizes.",
+        "when": "December 12, 10:00–18:00",
+        "where": "Soham Space, pl. Konstytucji 4",
+        "price": "free (sign up for tournaments and yoga)"
+      },
+      "pl": {
+        "title": "Premiera rocznika „Przekroju”",
+        "desc": "Magazyn prezentuje nowy rocznik i kalendarz na 2027 rok. Przez cały dzień czytelnia i kiosk, joga, warsztaty oraz turnieje puzzli i krzyżówek z nagrodami.",
+        "when": "12 grudnia, 10:00–18:00",
+        "where": "Soham Space, pl. Konstytucji 4",
+        "price": "bezpłatnie (zapisy na turnieje i jogę)"
+      },
+      "be": {
+        "title": "Прэзентацыя гадавіка «Пшэкруя»",
+        "desc": "Часопіс «Przekrój» прадстаўляе новы альманах і каляндар на 2027 год. Увесь дзень — чытальня і кіёск, ёга, майстар-клас, турніры па пазлах і крыжаванках з прызамі.",
+        "when": "12 снежня, 10:00–18:00",
+        "where": "Soham Space, пл. Канстытуцыі 4",
+        "price": "бясплатна (на турніры і ёгу — запіс)"
+      },
+      "uk": {
+        "title": "Презентація річника «Пшекруя»",
+        "desc": "Журнал «Przekrój» представляє новий альманах і календар на 2027 рік. Увесь день — читальня й кіоск, йога, майстер-клас, турніри з пазлів і кросвордів із призами.",
+        "when": "12 грудня, 10:00–18:00",
+        "where": "Soham Space, пл. Конституції 4",
+        "price": "безкоштовно (на турніри та йогу — запис)"
+      },
+      "de": {
+        "title": "Vorstellung des „Przekrój“-Jahrbuchs",
+        "desc": "Das Magazin präsentiert sein neues Jahrbuch und den Kalender 2027. Den ganzen Tag Lesesaal und Kiosk, Yoga, ein Workshop sowie Puzzle- und Kreuzworträtselturniere mit Preisen.",
+        "when": "Sa. 12. Dezember, 10:00–18:00",
+        "where": "Soham Space, pl. Konstytucji 4",
+        "price": "kostenlos (Anmeldung für Turniere und Yoga)"
+      }
+    },
+    {
+      "emoji": "🥤",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162911-mistrzostwa-swiata-w-piciu-oranzady",
+      "ru": {
+        "title": "Чемпионат мира по питью оранжады",
+        "desc": "Шуточные соревнования на скорость: кто быстрее осушит бутылку белой или красной оранжады «Olszynka» с Грохова, которую разливают с 1948 года. Есть детская категория.",
+        "when": "13 декабря, 17:00 (запись за полчаса до старта)",
+        "where": "клуб-кафе Kicia Kocia, ал. Соединённых Штатов 68",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "World Oranżada Drinking Championship",
+        "desc": "A tongue-in-cheek speed contest: who can empty a bottle of white or red \"Olszynka\" fizzy drink, made in Grochów since 1948, the fastest. There is a kids' category.",
+        "when": "December 13, 17:00 (sign-up half an hour before)",
+        "where": "Kicia Kocia café, al. Stanów Zjednoczonych 68",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Mistrzostwa Świata w Piciu Oranżady",
+        "desc": "Żartobliwe zawody na czas: kto najszybciej opróżni butelkę białej lub czerwonej oranżady „Olszynka” z Grochowa, produkowanej od 1948 roku. Jest też kategoria dziecięca.",
+        "when": "13 grudnia, 17:00 (zapisy pół godziny przed startem)",
+        "where": "Klubokawiarnia Kicia Kocia, al. Stanów Zjednoczonych 68",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Чэмпіянат свету па піцці аранжады",
+        "desc": "Жартоўныя спаборніцтвы на хуткасць: хто хутчэй асушыць бутэльку белай ці чырвонай аранжады «Olszynka» з Грахова, якую разліваюць з 1948 года. Ёсць дзіцячая катэгорыя.",
+        "when": "13 снежня, 17:00 (запіс за паўгадзіны да старту)",
+        "where": "клуб-кавярня Kicia Kocia, ал. Злучаных Штатаў 68",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Чемпіонат світу з пиття оранжади",
+        "desc": "Жартівні змагання на швидкість: хто швидше осушить пляшку білої чи червоної оранжади «Olszynka» з Грохова, яку розливають з 1948 року. Є дитяча категорія.",
+        "when": "13 грудня, 17:00 (запис за пів години до старту)",
+        "where": "клуб-кафе Kicia Kocia, ал. Сполучених Штатів 68",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Weltmeisterschaft im Oranżada-Trinken",
+        "desc": "Ein augenzwinkernder Wettbewerb: Wer leert am schnellsten eine Flasche weiße oder rote „Olszynka“-Limonade, die in Grochów seit 1948 abgefüllt wird? Mit Kinderkategorie.",
+        "when": "So. 13. Dezember, 17:00 (Anmeldung eine halbe Stunde vorher)",
+        "where": "Café Kicia Kocia, al. Stanów Zjednoczonych 68",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🎠",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162545-ursynowskie-mikolajki-w-arenie-ursynow",
+      "ru": {
+        "title": "Николаевский праздник на Урсинове",
+        "desc": "Большой семейный день: детский спектакль, встреча со Святым Николаем, аниматоры и зона строительства из LEGO для всех возрастов.",
+        "when": "13 декабря, 11:00–16:00",
+        "where": "Арена Урсинов, ул. Пилецкого 122",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "St Nicholas Day party in Ursynów",
+        "desc": "A big family day: a children's show, meeting St Nicholas, entertainers and a LEGO building zone for all ages.",
+        "when": "December 13, 11:00–16:00",
+        "where": "Arena Ursynów, ul. Pileckiego 122",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Ursynowskie Mikołajki",
+        "desc": "Duży rodzinny dzień: spektakl dla dzieci, spotkanie ze Świętym Mikołajem, animacje i strefa budowania z klocków LEGO dla każdego.",
+        "when": "13 grudnia, 11:00–16:00",
+        "where": "Arena Ursynów, ul. Pileckiego 122",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Мікалаеўскае свята на Урсінаве",
+        "desc": "Вялікі сямейны дзень: дзіцячы спектакль, сустрэча са Святым Мікалаем, аніматары і зона будавання з LEGO для ўсіх узростаў.",
+        "when": "13 снежня, 11:00–16:00",
+        "where": "Арэна Урсінаў, вул. Пілецкага 122",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Миколаївське свято на Урсинові",
+        "desc": "Великий сімейний день: дитяча вистава, зустріч зі Святим Миколаєм, аніматори та зона будування з LEGO для всіх віків.",
+        "when": "13 грудня, 11:00–16:00",
+        "where": "Арена Урсинув, вул. Пілецького 122",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Nikolausfest in Ursynów",
+        "desc": "Ein großer Familientag: Kindertheater, Treffen mit dem Nikolaus, Animationen und eine LEGO-Bauzone für alle Altersgruppen.",
+        "when": "So. 13. Dezember, 11:00–16:00",
+        "where": "Arena Ursynów, ul. Pileckiego 122",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🎨",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162702-warszawska-piernikowa-kraina",
+      "ru": {
+        "title": "Пряничная страна на площади Центральной",
+        "desc": "Семейный мастер-класс: украшаете рождественские пряники вместе с аниматорами и забираете их домой. Рядом — рождественская ярмарка у Дворца культуры.",
+        "when": "11 декабря 17:00–20:00, 12–13 декабря 14:00–20:00",
+        "where": "площадь Центральная у Дворца культуры",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Gingerbread Land on Plac Centralny",
+        "desc": "A family workshop: decorate Christmas gingerbread with entertainers and take it home. The Christmas market by the Palace of Culture is right next to it.",
+        "when": "December 11, 17:00–20:00; December 12–13, 14:00–20:00",
+        "where": "Plac Centralny by the Palace of Culture",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Warszawska Piernikowa Kraina",
+        "desc": "Rodzinne warsztaty: dekorujecie świąteczne pierniki z animatorami i zabieracie je do domu. Tuż obok jarmark świąteczny pod PKiN.",
+        "when": "11 grudnia 17:00–20:00, 12–13 grudnia 14:00–20:00",
+        "where": "plac Centralny przy PKiN",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Пернікавая краіна на плошчы Цэнтральнай",
+        "desc": "Сямейны майстар-клас: упрыгожваеце калядныя пернікі разам з аніматарамі і забіраеце іх дадому. Побач — калядны кірмаш каля Палаца культуры.",
+        "when": "11 снежня 17:00–20:00, 12–13 снежня 14:00–20:00",
+        "where": "плошча Цэнтральная каля Палаца культуры",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Пряникова країна на площі Центральній",
+        "desc": "Сімейний майстер-клас: прикрашаєте різдвяні пряники разом з аніматорами й забираєте їх додому. Поруч — різдвяний ярмарок біля Палацу культури.",
+        "when": "11 грудня 17:00–20:00, 12–13 грудня 14:00–20:00",
+        "where": "площа Центральна біля Палацу культури",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Lebkuchenland auf dem Plac Centralny",
+        "desc": "Familienworkshop: Weihnachtslebkuchen mit Animateuren verzieren und mit nach Hause nehmen. Direkt daneben der Weihnachtsmarkt am Kulturpalast.",
+        "when": "Fr. 11. Dezember 17:00–20:00, 12.–13. Dezember 14:00–20:00",
+        "where": "Plac Centralny am Kulturpalast",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🏀",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162960-bemowo-winter-hoops-2026-powered-by-reebok",
+      "ru": {
+        "title": "Баскетбольный день Bemowo Winter Hoops",
+        "desc": "Олимпиец и игрок сборной по баскетболу 3×3 Шимон Рдух проводит лагерь для детей 10–14 лет; для всех от 16 лет — турнир один на один, конкурсы бросков и призы.",
+        "when": "12 декабря, 11:00–16:00",
+        "where": "спортзал лицея № 78, ул. Анели Кшивонь 3",
+        "price": "бесплатно, по записи"
+      },
+      "en": {
+        "title": "Bemowo Winter Hoops basketball day",
+        "desc": "Olympian and Polish 3x3 national player Szymon Rduch runs a camp for kids aged 10–14; for everyone 16+ there is a one-on-one tournament, shooting contests and prizes.",
+        "when": "December 12, 11:00–16:00",
+        "where": "sports hall of High School No. 78, ul. Anieli Krzywoń 3",
+        "price": "free, registration required"
+      },
+      "pl": {
+        "title": "Bemowo Winter Hoops",
+        "desc": "Olimpijczyk i reprezentant Polski w koszykówce 3x3 Szymon Rduch prowadzi camp dla dzieci w wieku 10–14 lat; dla wszystkich od 16 lat turniej jeden na jeden, konkursy rzutowe i nagrody.",
+        "when": "12 grudnia, 11:00–16:00",
+        "where": "hala sportowa LXXVIII LO, ul. Anieli Krzywoń 3",
+        "price": "bezpłatnie, zapisy"
+      },
+      "be": {
+        "title": "Баскетбольны дзень Bemowo Winter Hoops",
+        "desc": "Алімпіец і гулец зборнай па баскетболе 3×3 Шымон Рдух праводзіць лагер для дзяцей 10–14 гадоў; для ўсіх ад 16 гадоў — турнір адзін на адзін, конкурсы кідкоў і прызы.",
+        "when": "12 снежня, 11:00–16:00",
+        "where": "спартзала ліцэя № 78, вул. Анелі Кшывонь 3",
+        "price": "бясплатна, па запісе"
+      },
+      "uk": {
+        "title": "Баскетбольний день Bemowo Winter Hoops",
+        "desc": "Олімпієць і гравець збірної з баскетболу 3×3 Шимон Рдух проводить табір для дітей 10–14 років; для всіх від 16 років — турнір один на один, конкурси кидків і призи.",
+        "when": "12 грудня, 11:00–16:00",
+        "where": "спортзал ліцею № 78, вул. Анелі Кшивонь 3",
+        "price": "безкоштовно, за записом"
+      },
+      "de": {
+        "title": "Basketballtag Bemowo Winter Hoops",
+        "desc": "Olympionike und 3x3-Nationalspieler Szymon Rduch leitet ein Camp für Kinder von 10–14 Jahren; für alle ab 16 gibt es ein Eins-gegen-eins-Turnier, Wurfwettbewerbe und Preise.",
+        "when": "Sa. 12. Dezember, 11:00–16:00",
+        "where": "Sporthalle des Lyzeums Nr. 78, ul. Anieli Krzywoń 3",
+        "price": "kostenlos, mit Anmeldung"
+      }
+    },
+    {
+      "emoji": "🎤",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162963-jazz-christmass-jacek-brzeszczynski",
+      "ru": {
+        "title": "Jazz Christmas: Яцек Бжещинский",
+        "desc": "Пятничный вечер праздничного джаза от саксофониста Яцека Бжещинского в ресторане внутри комплекса Конесер.",
+        "when": "11 декабря, 20:00",
+        "where": "Setki Powodów, Центр Праски Конесер",
+        "price": "вход свободный, заказ еды и напитков"
+      },
+      "en": {
+        "title": "Jazz Christmas: Jacek Brzeszczyński",
+        "desc": "A Friday evening of festive jazz from saxophonist Jacek Brzeszczyński at a restaurant inside the Koneser complex.",
+        "when": "December 11, 20:00",
+        "where": "Setki Powodów, Koneser Praga Centre",
+        "price": "free entry, food and drinks ordered"
+      },
+      "pl": {
+        "title": "Jazz Christmas: Jacek Brzeszczyński",
+        "desc": "Piątkowy wieczór świątecznego jazzu z saksofonistą Jackiem Brzeszczyńskim w restauracji w kompleksie Koneser.",
+        "when": "11 grudnia, 20:00",
+        "where": "Setki Powodów, Centrum Praskie Koneser",
+        "price": "wstęp wolny, zamówienie jedzenia lub napojów"
+      },
+      "be": {
+        "title": "Jazz Christmas: Яцэк Бжэшчыньскі",
+        "desc": "Пятнічны вечар святочнага джаза ад саксафаніста Яцэка Бжэшчыньскага ў рэстаране ўнутры комплексу Конесер.",
+        "when": "11 снежня, 20:00",
+        "where": "Setki Powodów, Цэнтр Праскі Конесер",
+        "price": "уваход вольны, заказ ежы і напояў"
+      },
+      "uk": {
+        "title": "Jazz Christmas: Яцек Бжещинський",
+        "desc": "Пʼятничний вечір святкового джазу від саксофоніста Яцека Бжещинського в ресторані всередині комплексу Конесер.",
+        "when": "11 грудня, 20:00",
+        "where": "Setki Powodów, Центр Праги Конесер",
+        "price": "вхід вільний, замовлення їжі та напоїв"
+      },
+      "de": {
+        "title": "Jazz Christmas: Jacek Brzeszczyński",
+        "desc": "Ein Freitagabend mit festlichem Jazz von Saxofonist Jacek Brzeszczyński in einem Restaurant im Koneser-Komplex.",
+        "when": "Fr. 11. Dezember, 20:00",
+        "where": "Setki Powodów, Koneser-Zentrum Praga",
+        "price": "Eintritt frei, Speisen und Getränke bestellen"
+      }
+    }
+  ]
+}
