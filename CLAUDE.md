@@ -68,7 +68,7 @@ is made on whether to delete it outright (see "To confirm later").
   date 2026-08-15, workers.dev on, preview URLs off), so a deploy changes only
   the code. Cloud sessions in the `thewarsaw-bot` environment can deploy: the
   network proxy injects a Workers-only Cloudflare API token (expires 12 Dec
-  2026). Run with `CLOUDFLARE_API_TOKEN=proxy-injected`. Workers Builds is not connected to this repo (checked in
+  2026). Run with `CLOUDFLARE_API_TOKEN=proxy-injected` (token expires 12 Dec 2026). Workers Builds is not connected to this repo (checked in
   the Cloudflare dashboard, Nov 2026): nothing auto-deploys from GitHub.
 - `legacy/` — the retired long-polling implementation (`main.py`, `handlers/`,
   `database/`, `keyboards/`, `utils/`, `locales/`, `requirements.txt`). Kept in
@@ -97,21 +97,27 @@ is made on whether to delete it outright (see "To confirm later").
    the original undocumented Worker drifted from the Python bot.
 
 ## Known issues
-- The Worker's GitHub backup (`data/events.json`, `data/picks.json`) stopped
-  updating after 25 Jul 2026 (old repo name, no User-Agent, hidden errors: fixed
-  in v3.1; then the `GITHUB_PAT` secret expired). Alex saved a new fine-grained
-  token (Contents read/write, this repo only) on 25 Nov 2026 and the backup wrote
-  again on 27 Nov, but only the first save of each publish landed (English only):
-  the five `/translate` saves overlap and GitHub refuses all but one with 409.
-  Fixed in v3.3 (`saveGithubJson` retries on 409/422 and always writes the newest
-  KV data; test in `tests/worker.test.mjs`). **v3.3 is merged but not deployed
-  until Alex says so**; after the deploy, check the next Friday's backup files
-  hold all 5 translations. Low impact: KV holds the live data and
-  `data/weekly/` is the record. The GitHub token has an expiry date: a new one
-  is needed before then.
+- GitHub backup of the Worker (`data/events.json`, `data/picks.json`): fixed.
+  It stopped after 25 Jul 2026 (old repo name, no User-Agent, expired `GITHUB_PAT`);
+  a new fine-grained token (Contents read/write, this repo only) was saved on
+  25 Nov 2026, and v3.3 (retries on 409/422, always writes the newest KV data;
+  test in `tests/worker.test.mjs`) is live: `/health` shows `v3.3-cloudflare`
+  (checked 11 Dec 2026) and the 4 and 11 Dec backups hold all 5 translations.
+  The GitHub token has an expiry date: a new one is needed before then (Alex
+  has not given the date). Low impact: KV holds the live data and
+  `data/weekly/` is the record.
+- The Cloudflare Workers-only API token that the cloud proxy injects expires
+  12 Dec 2026: after that a cloud session can't `npm run deploy` until a new
+  token is set up in the `thewarsaw-bot` environment. Weekly publishing does not
+  use it.
 - `tools/weekly.mjs` re-runs itself with `NODE_USE_ENV_PROXY=1`: Node's fetch
   ignores HTTPS_PROXY otherwise, and only the proxy adds the Worker's X-Secret
   (without it every post gets 401).
+- the-warsaw.pl: only the WordPress API answers the cloud; pages and `/feed/`
+  show a Cloudflare "Just a moment…" check. If the API ever gets the same
+  check, collect must stop and report (never work around it).
+- Old PR pages (#1–#7) still hold pre-rewrite commits; only GitHub Support can
+  purge them.
 
 ## To confirm later
 - Whether to delete the retired long-polling implementation outright, or
@@ -120,6 +126,8 @@ is made on whether to delete it outright (see "To confirm later").
   repo's `modules/registry.md` — it's currently listed inconsistently there,
   once as "The-Warsaw Weekend Events Bot" (live) and once as "Telegram
   Multilang Bot" (backlog) — same project, needs cleanup).
+- Whether to ask the-warsaw.pl for formal permission to read it (the WP API
+  works today but could be blocked any time).
 
 ## Git: merge automatically (Alex's rule for all repos)
 When a change is finished and its checks pass, push it and merge it into

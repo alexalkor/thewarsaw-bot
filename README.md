@@ -15,26 +15,34 @@ English, Polish, Belarusian, Ukrainian and German.
 
 ```
 .
+├── CLAUDE.md                # current state + rules for every session (read first)
 ├── wrangler.toml            # Worker config (name, entry point, KV binding) — no secrets
-├── package.json             # pins the wrangler version; dev / deploy / tail scripts
+├── package.json             # pins wrangler; dev / deploy / tail / test scripts
 ├── LICENSE                  # MIT
 ├── cloudflare-worker/
 │   ├── worker.js            # the live Worker source (what gets deployed)
 │   └── README.md            # how the Worker works, how to deploy / verify it
+├── tools/weekly.mjs         # weekly validate / publish / status script (Node, no deps)
+├── tests/worker.test.mjs    # offline Worker tests (`npm test`)
+├── .claude/skills/warsaw-events-update/SKILL.md   # the Friday collect -> publish steps
 ├── data/
-│   ├── events.json          # LIVE — GitHub-backed cache written by the Worker
+│   ├── weekly/              # one file per weekend and list: the record (see its README)
+│   ├── events.json          # GitHub backup of the the-warsaw list (written by the Worker)
+│   ├── picks.json           # GitHub backup of the top-picks list
 │   └── events.txt           # old plain-text fallback, no longer used
 └── legacy/                  # RETIRED long-polling aiogram bot — not deployed
-    ├── main.py
-    ├── .env.example         # only relevant if main.py is ever run again
-    ├── requirements.txt
-    ├── config/settings.py   # loads env vars (BOT_TOKEN, ...)
-    ├── database/            # SQLite helpers + GitHub JSON backup
-    ├── handlers/            # /start, /help, /language, menu, admin, channel posts
-    ├── keyboards/
-    ├── locales/             # en / pl / ru / be / uk / de JSON
-    └── utils/               # i18n loader, MyMemory translator
+    ├── main.py, requirements.txt, .env.example
+    └── config/ database/ handlers/ keyboards/ locales/ utils/
 ```
+
+## Weekly update (fully in the cloud)
+
+One scheduled cloud task, "The-Warsaw Weekly Publish (cloud)", runs Fridays at
+10:55 Warsaw. It reads the weekend article through the-warsaw.pl's public
+WordPress API (matching by the Fri–Sun dates), writes `data/weekly/<saturday>.json`,
+translates into 5 languages, posts to the Worker, verifies, then does the same
+for the top-picks list. No PC or Chrome is needed. Details:
+[`.claude/skills/warsaw-events-update/SKILL.md`](.claude/skills/warsaw-events-update/SKILL.md).
 
 The legacy code lives in its own folder, away from the repo root, so that
 Cloudflare Workers Builds doesn't auto-detect a root-level `requirements.txt`
