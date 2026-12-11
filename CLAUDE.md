@@ -20,9 +20,10 @@ bot.
    (`.claude/skills/warsaw-events-update/SKILL.md`), `tools/weekly.mjs` and one
    file per weekend in `data/weekly/` (see its README): "collect" writes the
    Russian facts, "publish" (fully cloud) translates, posts and verifies.
-   the-warsaw.pl sits behind a Cloudflare bot check, so collect can't run from
-   a cloud machine. It needs a browser the site lets through (Alex's Chrome) or
-   the site's permission. Cloud runs use the personal cloud environment
+   the-warsaw.pl pages sit behind a Cloudflare bot check, but its public WordPress
+   API (`www.the-warsaw.pl/wp-json/wp/v2/posts`) answers cloud machines (checked
+   11 Dec 2026), so collect can run fully in the cloud and picks the article by
+   weekend DATES, not title wording. PC Chrome is only the fallback. Cloud runs use the personal cloud environment
    `thewarsaw-bot`, whose network proxy injects the Worker's `X-Secret`. Never
    put the secret in a task prompt.
 3. **Storage**: the event text + its per-language translations live in
