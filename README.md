@@ -38,7 +38,7 @@ English, Polish, Belarusian, Ukrainian and German.
 ## Weekly update (fully in the cloud)
 
 One scheduled cloud task, "The-Warsaw Weekly Publish (cloud)", runs Fridays at
-10:55 Warsaw. It reads the weekend article through the-warsaw.pl's public
+12:00 Warsaw. It reads the weekend article through the-warsaw.pl's public
 WordPress API (matching by the Fri–Sun dates), writes `data/weekly/<saturday>.json`,
 translates into 5 languages, posts to the Worker, verifies, then does the same
 for the top-picks list. No PC or Chrome is needed. Details:
