@@ -2,7 +2,12 @@
   "feed": "warsaw",
   "weekend": "2026-12-12",
   "date_range": {
-    "ru": "11–13 декабря"
+    "ru": "11–13 декабря",
+    "en": "December 11–13",
+    "pl": "11–13 grudnia",
+    "be": "11–13 снежня",
+    "uk": "11–13 грудня",
+    "de": "11.–13. Dezember"
   },
   "source": {
     "url": "https://www.the-warsaw.pl/192685/chem-zanjatsja-na-jetih-vyhodnyh-v-varshave-11-13-dekabrja/",
@@ -19,6 +24,41 @@
         "when": "до 6 января 2027, ежедневно 11:00–22:00 (24 декабря закрыто)",
         "where": "Plac Defilad и Plac Centralny",
         "price": "бесплатно"
+      },
+      "en": {
+        "title": "Jarmark Warszawski Christmas market",
+        "desc": "The second edition of the market fills Plac Defilad and Plac Centralny: festive food, handicrafts, gifts, carousels and lights.",
+        "when": "until 6 January 2027, daily 11:00–22:00 (closed 24 December)",
+        "where": "Plac Defilad and Plac Centralny",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Jarmark bożonarodzeniowy Jarmark Warszawski",
+        "desc": "Druga edycja jarmarku zajmuje Plac Defilad i Plac Centralny: świąteczne jedzenie, rękodzieło, prezenty, karuzele i iluminacje.",
+        "when": "do 6 stycznia 2027, codziennie 11:00–22:00 (24 grudnia nieczynne)",
+        "where": "Plac Defilad i Plac Centralny",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Калядны кірмаш Jarmark Warszawski",
+        "desc": "Другі выпуск кірмашу займае Plac Defilad і Plac Centralny: святочная ежа, рукадзелле, падарункі, каруселі і ілюмінацыя.",
+        "when": "да 6 студзеня 2027, штодня 11:00–22:00 (24 снежня зачынена)",
+        "where": "Plac Defilad і Plac Centralny",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Різдвяний ярмарок Jarmark Warszawski",
+        "desc": "Другий випуск ярмарку займає Plac Defilad і Plac Centralny: святкова їжа, рукоділля, подарунки, каруселі та ілюмінація.",
+        "when": "до 6 січня 2027, щодня 11:00–22:00 (24 грудня зачинено)",
+        "where": "Plac Defilad і Plac Centralny",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Weihnachtsmarkt Jarmark Warszawski",
+        "desc": "Die zweite Ausgabe des Marktes belegt Plac Defilad und Plac Centralny: festliches Essen, Kunsthandwerk, Geschenke, Karussells und Lichterschmuck.",
+        "when": "bis 6. Januar 2027, täglich 11:00–22:00 (am 24. Dezember geschlossen)",
+        "where": "Plac Defilad und Plac Centralny",
+        "price": "kostenlos"
       }
     },
     {
@@ -30,6 +70,41 @@
         "when": "12 декабря, 10:00–18:00",
         "where": "Sala Cosmo, ul. Sokołowska 9",
         "price": "бесплатно"
+      },
+      "en": {
+        "title": "“Market of Emotions” Christmas market",
+        "desc": "A Christmas market with handmade decorations, candles, home décor, sweets and gifts from local makers.",
+        "when": "12 December, 10:00–18:00",
+        "where": "Sala Cosmo, ul. Sokołowska 9",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Kolędowy market „Market emocji”",
+        "desc": "Świąteczny market z autorskimi ozdobami, świecami, dekoracjami, słodyczami i ręcznie robionymi prezentami od lokalnych twórców.",
+        "when": "12 grudnia, 10:00–18:00",
+        "where": "Sala Cosmo, ul. Sokołowska 9",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Калядны маркет «Маркет эмоцый»",
+        "desc": "Калядны маркет з аўтарскімі ўпрыгожваннямі, свечкамі, дэкорам, прысмакамі і падарункамі ручной работы ад мясцовых майстроў.",
+        "when": "12 снежня, 10:00–18:00",
+        "where": "Sala Cosmo, ul. Sokołowska 9",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Калядны маркет «Маркет эмоцый»",
+        "desc": "Різдвяний маркет з авторськими прикрасами, свічками, декором, солодощами та подарунками ручної роботи від місцевих майстрів.",
+        "when": "12 грудня, 10:00–18:00",
+        "where": "Sala Cosmo, ul. Sokołowska 9",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Weihnachtsmarkt „Markt der Emotionen“",
+        "desc": "Weihnachtsmarkt mit handgemachtem Schmuck, Kerzen, Deko, Süßigkeiten und Geschenken von lokalen Kunsthandwerkern.",
+        "when": "Samstag, 12. Dezember, 10:00–18:00",
+        "where": "Sala Cosmo, ul. Sokołowska 9",
+        "price": "kostenlos"
       }
     },
     {
@@ -41,6 +116,41 @@
         "when": "13 декабря, 19:00",
         "where": "Klub OCZKI, ul. Wojciecha Oczki 1A",
         "price": "от 129 zł (ticketshop.eu)"
+      },
+      "en": {
+        "title": "Sasha Tobolsky's lecture on sound in music",
+        "desc": "An interactive lecture on how technical mistakes and experiments changed the sound of music and gave birth to new genres.",
+        "when": "13 December, 19:00",
+        "where": "Klub OCZKI, ul. Wojciecha Oczki 1A",
+        "price": "from 129 zł (ticketshop.eu)"
+      },
+      "pl": {
+        "title": "Wykład Saszy Tobolskiego o dźwięku w muzyce",
+        "desc": "Interaktywny wykład o tym, jak błędy techniczne i eksperymenty zmieniły brzmienie muzyki i dały początek nowym gatunkom.",
+        "when": "13 grudnia, 19:00",
+        "where": "Klub OCZKI, ul. Wojciecha Oczki 1A",
+        "price": "od 129 zł (ticketshop.eu)"
+      },
+      "be": {
+        "title": "Лекцыя Сашы Табольскага пра гук у музыцы",
+        "desc": "Інтэрактыўная лекцыя пра тое, як тэхнічныя памылкі і эксперыменты змянілі гучанне музыкі і спарадзілі новыя жанры.",
+        "when": "13 снежня, 19:00",
+        "where": "Klub OCZKI, ul. Wojciecha Oczki 1A",
+        "price": "ад 129 zł (ticketshop.eu)"
+      },
+      "uk": {
+        "title": "Лекція Саші Тобольського про звук у музиці",
+        "desc": "Інтерактивна лекція про те, як технічні помилки й експерименти змінили звучання музики та породили нові жанри.",
+        "when": "13 грудня, 19:00",
+        "where": "Klub OCZKI, ul. Wojciecha Oczki 1A",
+        "price": "від 129 zł (ticketshop.eu)"
+      },
+      "de": {
+        "title": "Vortrag von Sascha Tobolski über Klang in der Musik",
+        "desc": "Interaktiver Vortrag darüber, wie technische Fehler und Experimente den Klang der Musik verändert und neue Genres hervorgebracht haben.",
+        "when": "Sonntag, 13. Dezember, 19:00",
+        "where": "Klub OCZKI, ul. Wojciecha Oczki 1A",
+        "price": "ab 129 zł (ticketshop.eu)"
       }
     },
     {
@@ -52,6 +162,41 @@
         "when": "с 7 ноября, ежедневно кроме понедельника, 16:00–22:00",
         "where": "Fort Wola 22",
         "price": "онлайн 48 zł, в кассе 55 zł; льготный 36/40 zł; семейные 119–165 zł"
+      },
+      "en": {
+        "title": "Winter Wonder Warsaw light exhibition",
+        "desc": "A 2 km light trail: 14 themed zones and over 300 glowing figures, including giant dinosaurs.",
+        "when": "since 7 November, daily except Mondays, 16:00–22:00",
+        "where": "Fort Wola 22",
+        "price": "online 48 zł, at the box office 55 zł; reduced 36/40 zł; family tickets 119–165 zł"
+      },
+      "pl": {
+        "title": "Wystawa iluminacji Winter Wonder Warsaw",
+        "desc": "Świetlna trasa o długości 2 km: 14 stref tematycznych i ponad 300 świecących figur, w tym gigantyczne dinozaury.",
+        "when": "od 7 listopada, codziennie oprócz poniedziałków, 16:00–22:00",
+        "where": "Fort Wola 22",
+        "price": "online 48 zł, w kasie 55 zł; ulgowy 36/40 zł; rodzinne 119–165 zł"
+      },
+      "be": {
+        "title": "Выстава ілюмінацый Winter Wonder Warsaw",
+        "desc": "Светлавы маршрут даўжынёй 2 км: 14 тэматычных зон і больш за 300 святлівых фігур, у тым ліку гіганцкія дыназаўры.",
+        "when": "з 7 лістапада, штодня акрамя панядзелка, 16:00–22:00",
+        "where": "Fort Wola 22",
+        "price": "анлайн 48 zł, у касе 55 zł; льготны 36/40 zł; сямейныя 119–165 zł"
+      },
+      "uk": {
+        "title": "Виставка ілюмінацій Winter Wonder Warsaw",
+        "desc": "Світловий маршрут завдовжки 2 км: 14 тематичних зон і понад 300 світних фігур, зокрема гігантські динозаври.",
+        "when": "з 7 листопада, щодня крім понеділка, 16:00–22:00",
+        "where": "Fort Wola 22",
+        "price": "онлайн 48 zł, у касі 55 zł; пільговий 36/40 zł; сімейні 119–165 zł"
+      },
+      "de": {
+        "title": "Lichterausstellung Winter Wonder Warsaw",
+        "desc": "Ein 2 km langer Lichterpfad: 14 Themenzonen und über 300 leuchtende Figuren, darunter riesige Dinosaurier.",
+        "when": "seit 7. November, täglich außer montags, 16:00–22:00",
+        "where": "Fort Wola 22",
+        "price": "online 48 zł, an der Kasse 55 zł; ermäßigt 36/40 zł; Familientickets 119–165 zł"
       }
     },
     {
@@ -63,6 +208,41 @@
         "when": "13 декабря, 20:00–22:00",
         "where": "Stand Up Lokal",
         "price": "от 60 zł (standuplokal.pl)"
+      },
+      "en": {
+        "title": "Stand-up in Ukrainian: Oleh Hryundik and Yaroslav Pirog",
+        "desc": "A joint stand-up show with extravagant punchlines and provocative setups.",
+        "when": "13 December, 20:00–22:00",
+        "where": "Stand Up Lokal",
+        "price": "from 60 zł (standuplokal.pl)"
+      },
+      "pl": {
+        "title": "Stand-up po ukraińsku: Ołeh Hriundik i Jarosław Pirih",
+        "desc": "Wspólny występ stand-upowy z ekstrawaganckimi puentami i prowokacyjnymi setupami.",
+        "when": "13 grudnia, 20:00–22:00",
+        "where": "Stand Up Lokal",
+        "price": "od 60 zł (standuplokal.pl)"
+      },
+      "be": {
+        "title": "Стэндап на ўкраінскай: Алег Грюндзік і Яраслаў Пірог",
+        "desc": "Сумесны стэндап-канцэрт з экстравагантнымі панчлайнамі і правакатыўнымі сэтапамі.",
+        "when": "13 снежня, 20:00–22:00",
+        "where": "Stand Up Lokal",
+        "price": "ад 60 zł (standuplokal.pl)"
+      },
+      "uk": {
+        "title": "Стендап українською: Олег Грюндік і Ярослав Пірог",
+        "desc": "Спільний стендап-концерт з екстравагантними панчлайнами та провокативними сетапами.",
+        "when": "13 грудня, 20:00–22:00",
+        "where": "Stand Up Lokal",
+        "price": "від 60 zł (standuplokal.pl)"
+      },
+      "de": {
+        "title": "Stand-up auf Ukrainisch: Oleh Hrjundik und Jaroslaw Pirih",
+        "desc": "Gemeinsamer Stand-up-Abend mit extravaganten Pointen und provokanten Setups.",
+        "when": "Sonntag, 13. Dezember, 20:00–22:00",
+        "where": "Stand Up Lokal",
+        "price": "ab 60 zł (standuplokal.pl)"
       }
     },
     {
@@ -74,6 +254,41 @@
         "when": "12–13 декабря, 11:00–21:00",
         "where": "Elektrownia Powiśle, ul. Dobra 42",
         "price": "бесплатно"
+      },
+      "en": {
+        "title": "“Home Alone” holiday zone",
+        "desc": "A space inspired by the film, with sets and a photo booth: wander through familiar interiors and take pictures.",
+        "when": "12–13 December, 11:00–21:00",
+        "where": "Elektrownia Powiśle, ul. Dobra 42",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Świąteczna strefa „Kevin sam w domu”",
+        "desc": "Przestrzeń inspirowana filmem, z dekoracjami i fotobudką: można pospacerować po znajomych wnętrzach i zrobić zdjęcia.",
+        "when": "12–13 grudnia, 11:00–21:00",
+        "where": "Elektrownia Powiśle, ul. Dobra 42",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Святочная зона «Адзін дома»",
+        "desc": "Прастора па матывах фільма з дэкарацыямі і фотабудкай: можна пагуляць па знаёмых інтэр'ерах і сфатаграфавацца.",
+        "when": "12–13 снежня, 11:00–21:00",
+        "where": "Elektrownia Powiśle, ul. Dobra 42",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Святкова зона «Сам удома»",
+        "desc": "Простір за мотивами фільму з декораціями та фотобудкою: можна погуляти знайомими інтер'єрами й сфотографуватися.",
+        "when": "12–13 грудня, 11:00–21:00",
+        "where": "Elektrownia Powiśle, ul. Dobra 42",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Festliche Zone „Kevin – Allein zu Haus“",
+        "desc": "Ein Raum nach Motiven des Films mit Kulissen und Fotobox: durch bekannte Interieurs schlendern und Fotos machen.",
+        "when": "12.–13. Dezember, 11:00–21:00",
+        "where": "Elektrownia Powiśle, ul. Dobra 42",
+        "price": "kostenlos"
       }
     },
     {
@@ -85,6 +300,41 @@
         "when": "12 декабря, 13:00–18:00",
         "where": "Krakowskie Przedmieście 66 и аркады",
         "price": "бесплатно"
+      },
+      "en": {
+        "title": "Christmas fair on Krakowskie Przedmieście",
+        "desc": "Folk artists and rural associations show tree ornaments, ceramics, embroidery and treats; with workshops and carol concerts.",
+        "when": "12 December, 13:00–18:00",
+        "where": "Krakowskie Przedmieście 66 and the arcades",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Jarmark bożonarodzeniowy na Krakowskim Przedmieściu",
+        "desc": "Twórcy ludowi i koła gospodyń wiejskich prezentują ozdoby choinkowe, ceramikę, hafty i smakołyki; odbywają się warsztaty i koncerty kolęd.",
+        "when": "12 grudnia, 13:00–18:00",
+        "where": "Krakowskie Przedmieście 66 i arkady",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Калядны кірмаш на Krakowskim Przedmieściu",
+        "desc": "Народныя майстры і вясковыя аб'яднанні паказваюць ёлачныя цацкі, кераміку, вышыўку і пачастункі; праходзяць майстар-класы і канцэрты з калядкамі.",
+        "when": "12 снежня, 13:00–18:00",
+        "where": "Krakowskie Przedmieście 66 і аркады",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Різдвяний ярмарок на Krakowskim Przedmieściu",
+        "desc": "Народні майстри та сільські об'єднання показують ялинкові прикраси, кераміку, вишивку й частування; проходять майстер-класи та концерти з колядками.",
+        "when": "12 грудня, 13:00–18:00",
+        "where": "Krakowskie Przedmieście 66 і аркади",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Weihnachtsmarkt am Krakowskie Przedmieście",
+        "desc": "Volkskünstler und ländliche Vereine zeigen Christbaumschmuck, Keramik, Stickereien und Leckereien; dazu Workshops und Konzerte mit Weihnachtsliedern.",
+        "when": "Samstag, 12. Dezember, 13:00–18:00",
+        "where": "Krakowskie Przedmieście 66 und Arkaden",
+        "price": "kostenlos"
       }
     },
     {
@@ -96,6 +346,41 @@
         "when": "12 декабря: депо с 10:00, парад в 12:00",
         "where": "депо Mokotów, ul. Jana Pawła Woronicza 27, и улицы города",
         "price": "смотреть бесплатно"
+      },
+      "en": {
+        "title": "Grand tram parade for 160 years of Warsaw trams",
+        "desc": "19 historic and modern trams, including some from other Polish cities, will ride through the city; the Mokotów depot is open before the start.",
+        "when": "12 December: depot from 10:00, parade at 12:00",
+        "where": "Mokotów depot, ul. Jana Pawła Woronicza 27, and city streets",
+        "price": "free to watch"
+      },
+      "pl": {
+        "title": "Wielka parada tramwajów na 160-lecie warszawskiego tramwaju",
+        "desc": "Przez miasto przejedzie 19 historycznych i współczesnych tramwajów, również z innych polskich miast; przed startem otwarta zajezdnia Mokotów.",
+        "when": "12 grudnia: zajezdnia od 10:00, parada o 12:00",
+        "where": "zajezdnia Mokotów, ul. Jana Pawła Woronicza 27, i ulice miasta",
+        "price": "oglądanie bezpłatne"
+      },
+      "be": {
+        "title": "Вялікі парад трамваяў да 160-годдзя варшаўскага трамвая",
+        "desc": "Па горадзе праедуць 19 гістарычных і сучасных трамваяў, у тым ліку з іншых польскіх гарадоў; да старту адкрытае дэпо Mokotów.",
+        "when": "12 снежня: дэпо з 10:00, парад у 12:00",
+        "where": "дэпо Mokotów, ul. Jana Pawła Woronicza 27, і вуліцы горада",
+        "price": "глядзець бясплатна"
+      },
+      "uk": {
+        "title": "Великий парад трамваїв до 160-річчя варшавського трамвая",
+        "desc": "Містом проїдуть 19 історичних і сучасних трамваїв, зокрема з інших польських міст; до старту відкрите депо Mokotów.",
+        "when": "12 грудня: депо з 10:00, парад о 12:00",
+        "where": "депо Mokotów, ul. Jana Pawła Woronicza 27, і вулиці міста",
+        "price": "дивитися безкоштовно"
+      },
+      "de": {
+        "title": "Große Straßenbahnparade zu 160 Jahren Warschauer Tram",
+        "desc": "19 historische und moderne Straßenbahnen, auch aus anderen polnischen Städten, fahren durch die Stadt; vor dem Start ist das Depot Mokotów geöffnet.",
+        "when": "Samstag, 12. Dezember: Depot ab 10:00, Parade um 12:00",
+        "where": "Depot Mokotów, ul. Jana Pawła Woronicza 27, und Straßen der Stadt",
+        "price": "Zuschauen kostenlos"
       }
     },
     {
@@ -107,6 +392,41 @@
         "when": "11 декабря с 19:00, 12 декабря с 18:00, 13 декабря с 17:00",
         "where": "Kinoteka, pl. Defilad 1",
         "price": "25 zł за сеанс"
+      },
+      "en": {
+        "title": "Belarusian film festival “Zzia Weekend”",
+        "desc": "An intimate screening of four coming-of-age films, including “System Crasher”; subtitles in Belarusian and Polish.",
+        "when": "11 December from 19:00, 12 December from 18:00, 13 December from 17:00",
+        "where": "Kinoteka, pl. Defilad 1",
+        "price": "25 zł per screening"
+      },
+      "pl": {
+        "title": "Białoruski festiwal filmowy „Ззя Weekend”",
+        "desc": "Kameralny pokaz czterech filmów o dorastaniu, w tym „Rozbuńca systemu”; napisy po białorusku i po polsku.",
+        "when": "11 grudnia od 19:00, 12 grudnia od 18:00, 13 grudnia od 17:00",
+        "where": "Kinoteka, pl. Defilad 1",
+        "price": "25 zł za seans"
+      },
+      "be": {
+        "title": "Беларускі кінафестываль «Ззя Weekend»",
+        "desc": "Камерны паказ чатырох фільмаў пра сталенне, у тым ліку «Разбуральніца сістэм»; субтытры па-беларуску і па-польску.",
+        "when": "11 снежня з 19:00, 12 снежня з 18:00, 13 снежня з 17:00",
+        "where": "Kinoteka, pl. Defilad 1",
+        "price": "25 zł за сеанс"
+      },
+      "uk": {
+        "title": "Білоруський кінофестиваль «Ззя Weekend»",
+        "desc": "Камерний показ чотирьох фільмів про дорослішання, зокрема «Разбуральнiца сiстэмаў»; субтитри білоруською та польською.",
+        "when": "11 грудня з 19:00, 12 грудня з 18:00, 13 грудня з 17:00",
+        "where": "Kinoteka, pl. Defilad 1",
+        "price": "25 zł за сеанс"
+      },
+      "de": {
+        "title": "Belarussisches Filmfestival „Zzja Weekend“",
+        "desc": "Kleine Vorführung von vier Filmen übers Erwachsenwerden, darunter „Systemsprenger“; Untertitel auf Belarussisch und Polnisch.",
+        "when": "Freitag, 11. Dezember ab 19:00, Samstag, 12. Dezember ab 18:00, Sonntag, 13. Dezember ab 17:00",
+        "where": "Kinoteka, pl. Defilad 1",
+        "price": "25 zł pro Vorstellung"
       }
     },
     {
@@ -118,6 +438,41 @@
         "when": "11 декабря, 18:00–20:30; 12 декабря, 17:00–20:00",
         "where": "Autodrom Bemowo (ul. Powstańców Śląskich 127) и ul. Karowa",
         "price": "пятница бесплатно; суббота от 100 zł, 13–17 лет 70 zł, дети до 12 лет бесплатно"
+      },
+      "en": {
+        "title": "Barbórka Rally",
+        "desc": "The 64th rally with over a hundred crews: free runs at Bemowo on Friday, a spectacular stage on ul. Karowa on Saturday evening.",
+        "when": "11 December, 18:00–20:30; 12 December, 17:00–20:00",
+        "where": "Autodrom Bemowo (ul. Powstańców Śląskich 127) and ul. Karowa",
+        "price": "Friday free; Saturday from 100 zł, ages 13–17 70 zł, children under 12 free"
+      },
+      "pl": {
+        "title": "Rajd Barbórka",
+        "desc": "Rajd po raz 64., ponad sto załóg: w piątek bezpłatne przejazdy na Bemowie, w sobotę wieczorem widowiskowy odcinek na ul. Karowej.",
+        "when": "11 grudnia, 18:00–20:30; 12 grudnia, 17:00–20:00",
+        "where": "Autodrom Bemowo (ul. Powstańców Śląskich 127) i ul. Karowa",
+        "price": "piątek bezpłatnie; sobota od 100 zł, 13–17 lat 70 zł, dzieci do 12 lat bezpłatnie"
+      },
+      "be": {
+        "title": "Ралі Barbórka",
+        "desc": "64-е ралі з больш чым сотняй экіпажаў: у пятніцу бясплатныя заезды ў Бемава, у суботу ўвечары відовішчны этап на ul. Karowa.",
+        "when": "11 снежня, 18:00–20:30; 12 снежня, 17:00–20:00",
+        "where": "Autodrom Bemowo (ul. Powstańców Śląskich 127) і ul. Karowa",
+        "price": "пятніца бясплатна; субота ад 100 zł, 13–17 гадоў 70 zł, дзеці да 12 гадоў бясплатна"
+      },
+      "uk": {
+        "title": "Ралі Barbórka",
+        "desc": "64-те ралі з понад сотнею екіпажів: у п'ятницю безкоштовні заїзди в Бемово, у суботу ввечері видовищний етап на ul. Karowa.",
+        "when": "11 грудня, 18:00–20:30; 12 грудня, 17:00–20:00",
+        "where": "Autodrom Bemowo (ul. Powstańców Śląskich 127) і ul. Karowa",
+        "price": "п'ятниця безкоштовно; субота від 100 zł, 13–17 років 70 zł, діти до 12 років безкоштовно"
+      },
+      "de": {
+        "title": "Rallye Barbórka",
+        "desc": "Die Rallye zum 64. Mal mit über hundert Teams: am Freitag kostenlose Läufe in Bemowo, am Samstagabend die spektakuläre Etappe auf der ul. Karowa.",
+        "when": "Freitag, 11. Dezember, 18:00–20:30; Samstag, 12. Dezember, 17:00–20:00",
+        "where": "Autodrom Bemowo (ul. Powstańców Śląskich 127) und ul. Karowa",
+        "price": "Freitag kostenlos; Samstag ab 100 zł, 13–17 Jahre 70 zł, Kinder bis 12 Jahre frei"
       }
     },
     {
@@ -129,6 +484,41 @@
         "when": "до 13 декабря",
         "where": "Kino Muranów, Kinoteka, KINOMUZEUM",
         "price": "22 zł, льготный 16 zł, онлайн 12 zł"
+      },
+      "en": {
+        "title": "WATCH DOCS festival: finale",
+        "desc": "The 26th human rights documentary festival comes to a close: competition winners, meetings with directors and a ZAMILSKA concert at Nowy Teatr.",
+        "when": "until 13 December",
+        "where": "Kino Muranów, Kinoteka, KINOMUZEUM",
+        "price": "22 zł, reduced 16 zł, online 12 zł"
+      },
+      "pl": {
+        "title": "Festiwal WATCH DOCS: finał",
+        "desc": "Kończy się 26. edycja festiwalu filmów dokumentalnych o prawach człowieka: zwycięzcy konkursów, spotkania z reżyserami i koncert ZAMILSKIEJ w Nowym Teatrze.",
+        "when": "do 13 grudnia",
+        "where": "Kino Muranów, Kinoteka, KINOMUZEUM",
+        "price": "22 zł, ulgowy 16 zł, online 12 zł"
+      },
+      "be": {
+        "title": "Фестываль WATCH DOCS: фінал",
+        "desc": "Завяршаецца 26-ы фестываль дакументальнага кіно пра правы чалавека: пераможцы конкурсаў, сустрэчы з рэжысёрамі і канцэрт ZAMILSKA ў Nowym Teatrze.",
+        "when": "да 13 снежня",
+        "where": "Kino Muranów, Kinoteka, KINOMUZEUM",
+        "price": "22 zł, льготны 16 zł, анлайн 12 zł"
+      },
+      "uk": {
+        "title": "Фестиваль WATCH DOCS: фінал",
+        "desc": "Завершується 26-й фестиваль документального кіно про права людини: переможці конкурсів, зустрічі з режисерами та концерт ZAMILSKA в Nowym Teatrze.",
+        "when": "до 13 грудня",
+        "where": "Kino Muranów, Kinoteka, KINOMUZEUM",
+        "price": "22 zł, пільговий 16 zł, онлайн 12 zł"
+      },
+      "de": {
+        "title": "Festival WATCH DOCS: Finale",
+        "desc": "Das Menschenrechts-Dokumentarfilmfestival geht zum 26. Mal zu Ende: Preisträger, Treffen mit Regisseuren und ein Konzert von ZAMILSKA im Nowy Teatr.",
+        "when": "bis 13. Dezember",
+        "where": "Kino Muranów, Kinoteka, KINOMUZEUM",
+        "price": "22 zł, ermäßigt 16 zł, online 12 zł"
       }
     },
     {
@@ -140,6 +530,41 @@
         "when": "12 декабря, 18:00 (двери с 17:30)",
         "where": "Kinoteka, sala 4, pl. Defilad 1",
         "price": "бесплатно, по предварительной регистрации"
+      },
+      "en": {
+        "title": "Silent “Halka” (1929) with live orchestra and choir",
+        "desc": "A restored silent film with live music on stage and a discussion of Polish-Belarusian cultural heritage.",
+        "when": "12 December, 18:00 (doors 17:30)",
+        "where": "Kinoteka, hall 4, pl. Defilad 1",
+        "price": "free, registration required"
+      },
+      "pl": {
+        "title": "Niema „Halka” (1929) z orkiestrą i chórem na żywo",
+        "desc": "Odrestaurowany film niemy z muzyką graną na żywo na scenie i dyskusją o polsko-białoruskim dziedzictwie kulturowym.",
+        "when": "12 grudnia, 18:00 (drzwi od 17:30)",
+        "where": "Kinoteka, sala 4, pl. Defilad 1",
+        "price": "bezpłatnie, po wcześniejszej rejestracji"
+      },
+      "be": {
+        "title": "Нямая «Halka» (1929) з жывым аркестрам і хорам",
+        "desc": "Рэстаўраваны нямы фільм з жывой музыкай на сцэне і дыскусіяй пра польска-беларускую культурную спадчыну.",
+        "when": "12 снежня, 18:00 (дзверы з 17:30)",
+        "where": "Kinoteka, sala 4, pl. Defilad 1",
+        "price": "бясплатна, па папярэдняй рэгістрацыі"
+      },
+      "uk": {
+        "title": "Німа «Halka» (1929) з живим оркестром і хором",
+        "desc": "Відреставрований німий фільм із живою музикою на сцені та дискусією про польсько-білоруську культурну спадщину.",
+        "when": "12 грудня, 18:00 (вхід з 17:30)",
+        "where": "Kinoteka, sala 4, pl. Defilad 1",
+        "price": "безкоштовно, за попередньою реєстрацією"
+      },
+      "de": {
+        "title": "Stummfilm „Halka“ (1929) mit Live-Orchester und Chor",
+        "desc": "Restaurierter Stummfilm mit Live-Musik auf der Bühne und einer Diskussion über das polnisch-belarussische Kulturerbe.",
+        "when": "Samstag, 12. Dezember, 18:00 (Einlass ab 17:30)",
+        "where": "Kinoteka, Saal 4, pl. Defilad 1",
+        "price": "kostenlos, mit Voranmeldung"
       }
     },
     {
@@ -151,6 +576,41 @@
         "when": "13 декабря, 19:00",
         "where": "Kino Atlantic, ul. Chmielna 33",
         "price": "по билетам кинотеатра"
+      },
+      "en": {
+        "title": "Pre-premiere of “Dyka Malanka” with the filmmakers",
+        "desc": "A documentary by Max Uzol and Olya Manko about the Malanka festival, followed by a meeting with the creators.",
+        "when": "13 December, 19:00",
+        "where": "Kino Atlantic, ul. Chmielna 33",
+        "price": "cinema ticket prices"
+      },
+      "pl": {
+        "title": "Przedpremiera filmu „Dyka Małanka” z twórcami",
+        "desc": "Film dokumentalny Maksa Uzoła i Oli Mańko o święcie Małanki, po pokazie spotkanie z twórcami.",
+        "when": "13 grudnia, 19:00",
+        "where": "Kino Atlantic, ul. Chmielna 33",
+        "price": "bilety kina"
+      },
+      "be": {
+        "title": "Дапрэм'ера фільма «Дика Маланка» з аўтарамі",
+        "desc": "Дакументальны фільм Макса Узола і Олі Манько пра свята Маланка, пасля паказу сустрэча са стваральнікамі.",
+        "when": "13 снежня, 19:00",
+        "where": "Kino Atlantic, ul. Chmielna 33",
+        "price": "па квітках кінатэатра"
+      },
+      "uk": {
+        "title": "Допрем'єра фільму «Дика Маланка» з авторами",
+        "desc": "Документальний фільм Макса Узола та Олі Манько про свято Маланки, після показу зустріч із творцями.",
+        "when": "13 грудня, 19:00",
+        "where": "Kino Atlantic, ul. Chmielna 33",
+        "price": "за квитками кінотеатру"
+      },
+      "de": {
+        "title": "Vorpremiere des Films „Dyka Malanka“ mit den Machern",
+        "desc": "Dokumentarfilm von Max Usol und Olja Manko über das Malanka-Fest, danach ein Treffen mit den Filmemachern.",
+        "when": "Sonntag, 13. Dezember, 19:00",
+        "where": "Kino Atlantic, ul. Chmielna 33",
+        "price": "Kinotickets"
       }
     },
     {
@@ -162,6 +622,41 @@
         "when": "11 декабря",
         "where": "Pub Motocyklowy 2Koła, ul. Tunelowa 2b",
         "price": "40 zł с репостом, 60 zł без, на входе дороже"
+      },
+      "en": {
+        "title": "Kovelski Psy concert at 2Koła",
+        "desc": "The band plays in full line-up and will perform several new songs for the first time; CZESLOVE opens.",
+        "when": "11 December",
+        "where": "Pub Motocyklowy 2Koła, ul. Tunelowa 2b",
+        "price": "40 zł with a repost, 60 zł without, more at the door"
+      },
+      "pl": {
+        "title": "Koncert „Kowelskich Psów” w 2Koła",
+        "desc": "Zespół zagra w pełnym składzie i po raz pierwszy wykona kilka nowych piosenek; przed nimi CZESLOVE.",
+        "when": "11 grudnia",
+        "where": "Pub Motocyklowy 2Koła, ul. Tunelowa 2b",
+        "price": "40 zł z udostępnieniem posta, 60 zł bez, na wejściu drożej"
+      },
+      "be": {
+        "title": "Канцэрт «Ковельских псов» у 2Koła",
+        "desc": "Гурт грае ў поўным складзе і ўпершыню выканае некалькі новых песень; на разагрэве CZESLOVE.",
+        "when": "11 снежня",
+        "where": "Pub Motocyklowy 2Koła, ul. Tunelowa 2b",
+        "price": "40 zł з рэпостам, 60 zł без, на ўваходзе даражэй"
+      },
+      "uk": {
+        "title": "Концерт «Ковельських псів» у 2Koła",
+        "desc": "Гурт грає в повному складі та вперше виконає кілька нових пісень; на розігріві CZESLOVE.",
+        "when": "11 грудня",
+        "where": "Pub Motocyklowy 2Koła, ul. Tunelowa 2b",
+        "price": "40 zł з репостом, 60 zł без, на вході дорожче"
+      },
+      "de": {
+        "title": "Konzert von „Kowelskije Psy“ im 2Koła",
+        "desc": "Die Band spielt in voller Besetzung und präsentiert erstmals einige neue Songs; Vorband CZESLOVE.",
+        "when": "Freitag, 11. Dezember",
+        "where": "Pub Motocyklowy 2Koła, ul. Tunelowa 2b",
+        "price": "40 zł mit Repost, 60 zł ohne, an der Abendkasse teurer"
       }
     },
     {
@@ -173,6 +668,41 @@
         "when": "12 декабря, 19:00",
         "where": "BeerStation, ul. Żurawia 22",
         "price": "вход свободный, донаты по желанию"
+      },
+      "en": {
+        "title": "Belarusian rock band WeArtists",
+        "desc": "The band from Brest plays Warsaw for the first time in ten years after a long break.",
+        "when": "12 December, 19:00",
+        "where": "BeerStation, ul. Żurawia 22",
+        "price": "free entry, donations welcome"
+      },
+      "pl": {
+        "title": "Koncert białoruskiego zespołu rockowego WeArtists",
+        "desc": "Zespół z Brześcia po długiej przerwie występuje w Warszawie po raz pierwszy od dziesięciu lat.",
+        "when": "12 grudnia, 19:00",
+        "where": "BeerStation, ul. Żurawia 22",
+        "price": "wstęp wolny, dobrowolne datki"
+      },
+      "be": {
+        "title": "Канцэрт беларускага рок-гурта WeArtists",
+        "desc": "Гурт з Брэста ўпершыню за дзесяць гадоў выступае ў Варшаве пасля доўгага перапынку.",
+        "when": "12 снежня, 19:00",
+        "where": "BeerStation, ul. Żurawia 22",
+        "price": "уваход вольны, данаты па жаданні"
+      },
+      "uk": {
+        "title": "Концерт білоруського рок-гурту WeArtists",
+        "desc": "Гурт із Бреста вперше за десять років виступає у Варшаві після тривалої перерви.",
+        "when": "12 грудня, 19:00",
+        "where": "BeerStation, ul. Żurawia 22",
+        "price": "вхід вільний, донати за бажанням"
+      },
+      "de": {
+        "title": "Konzert der belarussischen Rockband WeArtists",
+        "desc": "Die Band aus Brest tritt nach langer Pause zum ersten Mal seit zehn Jahren in Warschau auf.",
+        "when": "Samstag, 12. Dezember, 19:00",
+        "where": "BeerStation, ul. Żurawia 22",
+        "price": "Eintritt frei, Spenden erwünscht"
       }
     },
     {
@@ -184,6 +714,41 @@
         "when": "11–13 декабря, 10:00–17:00",
         "where": "Ptak Warsaw Expo, hala D, al. Katowicka 62, Nadarzyn",
         "price": "19 zł за день онлайн; дети до 7 лет бесплатно"
+      },
+      "en": {
+        "title": "Warsaw Book Festival",
+        "desc": "The first edition of the book fair: publishers' new releases, author meetings, comics, audiobooks, workshops and book premieres.",
+        "when": "11–13 December, 10:00–17:00",
+        "where": "Ptak Warsaw Expo, hall D, al. Katowicka 62, Nadarzyn",
+        "price": "19 zł per day online; children under 7 free"
+      },
+      "pl": {
+        "title": "Warsaw Book Festival",
+        "desc": "Pierwsze targi książki: nowości wydawnicze, spotkania z autorami, komiksy, audiobooki, warsztaty i premiery książek.",
+        "when": "11–13 grudnia, 10:00–17:00",
+        "where": "Ptak Warsaw Expo, hala D, al. Katowicka 62, Nadarzyn",
+        "price": "19 zł za dzień online; dzieci do 7 lat bezpłatnie"
+      },
+      "be": {
+        "title": "Warsaw Book Festival",
+        "desc": "Першы кніжны кірмаш: навінкі выдавецтваў, сустрэчы з аўтарамі, коміксы, аўдыякнігі, воркшопы і кніжныя прэм'еры.",
+        "when": "11–13 снежня, 10:00–17:00",
+        "where": "Ptak Warsaw Expo, hala D, al. Katowicka 62, Nadarzyn",
+        "price": "19 zł за дзень анлайн; дзеці да 7 гадоў бясплатна"
+      },
+      "uk": {
+        "title": "Warsaw Book Festival",
+        "desc": "Перший книжковий ярмарок: новинки видавництв, зустрічі з авторами, комікси, аудіокниги, воркшопи та книжкові прем'єри.",
+        "when": "11–13 грудня, 10:00–17:00",
+        "where": "Ptak Warsaw Expo, hala D, al. Katowicka 62, Nadarzyn",
+        "price": "19 zł за день онлайн; діти до 7 років безкоштовно"
+      },
+      "de": {
+        "title": "Warsaw Book Festival",
+        "desc": "Die erste Buchmesse: Neuerscheinungen, Autorentreffen, Comics, Hörbücher, Workshops und Buchpremieren.",
+        "when": "11.–13. Dezember, 10:00–17:00",
+        "where": "Ptak Warsaw Expo, Halle D, al. Katowicka 62, Nadarzyn",
+        "price": "19 zł pro Tag online; Kinder bis 7 Jahre frei"
       }
     },
     {
@@ -195,6 +760,41 @@
         "when": "12 декабря 11:00–19:00; 13 декабря 11:00–18:00",
         "where": "EXPO XXI, hala nr 1, ul. Prądzyńskiego 12/14",
         "price": "от 25 zł в день, дети до 12 лет бесплатно"
+      },
+      "en": {
+        "title": "Winter Targi Rzeczy Ładnych",
+        "desc": "A design market with about 400 exhibitors: ceramics, furniture, lighting, jewellery and textiles.",
+        "when": "12 December 11:00–19:00; 13 December 11:00–18:00",
+        "where": "EXPO XXI, hall 1, ul. Prądzyńskiego 12/14",
+        "price": "from 25 zł per day, children under 12 free"
+      },
+      "pl": {
+        "title": "Zimowe Targi Rzeczy Ładnych",
+        "desc": "Targi rzeczy designerskich: około 400 wystawców, ceramika, meble, oświetlenie, biżuteria i tekstylia.",
+        "when": "12 grudnia 11:00–19:00; 13 grudnia 11:00–18:00",
+        "where": "EXPO XXI, hala nr 1, ul. Prądzyńskiego 12/14",
+        "price": "od 25 zł za dzień, dzieci do 12 lat bezpłatnie"
+      },
+      "be": {
+        "title": "Зімовыя Targi Rzeczy Ładnych",
+        "desc": "Маркет дызайнерскіх рэчаў: каля 400 удзельнікаў, кераміка, мэбля, святло, упрыгожванні і тэкстыль.",
+        "when": "12 снежня 11:00–19:00; 13 снежня 11:00–18:00",
+        "where": "EXPO XXI, hala nr 1, ul. Prądzyńskiego 12/14",
+        "price": "ад 25 zł за дзень, дзеці да 12 гадоў бясплатна"
+      },
+      "uk": {
+        "title": "Зимові Targi Rzeczy Ładnych",
+        "desc": "Маркет дизайнерських речей: близько 400 учасників, кераміка, меблі, світло, прикраси й текстиль.",
+        "when": "12 грудня 11:00–19:00; 13 грудня 11:00–18:00",
+        "where": "EXPO XXI, hala nr 1, ul. Prądzyńskiego 12/14",
+        "price": "від 25 zł на день, діти до 12 років безкоштовно"
+      },
+      "de": {
+        "title": "Winterliche Targi Rzeczy Ładnych",
+        "desc": "Designmarkt mit rund 400 Ausstellern: Keramik, Möbel, Leuchten, Schmuck und Textilien.",
+        "when": "Samstag, 12. Dezember 11:00–19:00; Sonntag, 13. Dezember 11:00–18:00",
+        "where": "EXPO XXI, Halle 1, ul. Prądzyńskiego 12/14",
+        "price": "ab 25 zł pro Tag, Kinder bis 12 Jahre frei"
       }
     },
     {
@@ -206,6 +806,41 @@
         "when": "12 декабря, 13:00–15:30",
         "where": "Centrum Prasowe Foksal, ul. Foksal 3/5",
         "price": "бесплатно, по регистрации (150 мест)"
+      },
+      "en": {
+        "title": "Festival of the art of cultures at Centrum Prasowe Foksal",
+        "desc": "Artists from India, Vietnam, Mexico, Turkey and other countries: dance, live music, tastings and an ebru workshop.",
+        "when": "12 December, 13:00–15:30",
+        "where": "Centrum Prasowe Foksal, ul. Foksal 3/5",
+        "price": "free, registration required (150 places)"
+      },
+      "pl": {
+        "title": "Festiwal sztuki kultur w Centrum Prasowym Foksal",
+        "desc": "Artyści z Indii, Wietnamu, Meksyku, Turcji i innych krajów: tańce, muzyka na żywo, degustacje i warsztaty ebru.",
+        "when": "12 grudnia, 13:00–15:30",
+        "where": "Centrum Prasowe Foksal, ul. Foksal 3/5",
+        "price": "bezpłatnie, po rejestracji (150 miejsc)"
+      },
+      "be": {
+        "title": "Фестываль мастацтва культур у Centrum Prasowe Foksal",
+        "desc": "Артысты з Індыі, В'етнама, Мексікі, Турцыі і іншых краін: танцы, жывая музыка, дэгустацыі і майстар-клас па эбру.",
+        "when": "12 снежня, 13:00–15:30",
+        "where": "Centrum Prasowe Foksal, ul. Foksal 3/5",
+        "price": "бясплатна, па рэгістрацыі (150 месцаў)"
+      },
+      "uk": {
+        "title": "Фестиваль мистецтва культур у Centrum Prasowe Foksal",
+        "desc": "Артисти з Індії, В'єтнаму, Мексики, Туреччини та інших країн: танці, жива музика, дегустації та майстер-клас з ебру.",
+        "when": "12 грудня, 13:00–15:30",
+        "where": "Centrum Prasowe Foksal, ul. Foksal 3/5",
+        "price": "безкоштовно, за реєстрацією (150 місць)"
+      },
+      "de": {
+        "title": "Festival der Kulturen im Centrum Prasowe Foksal",
+        "desc": "Künstler aus Indien, Vietnam, Mexiko, der Türkei und anderen Ländern: Tanz, Live-Musik, Verkostungen und ein Ebru-Workshop.",
+        "when": "Samstag, 12. Dezember, 13:00–15:30",
+        "where": "Centrum Prasowe Foksal, ul. Foksal 3/5",
+        "price": "kostenlos, mit Anmeldung (150 Plätze)"
       }
     },
     {
@@ -215,6 +850,41 @@
         "title": "Комедия «Особо любящий таксист» на русском",
         "desc": "Комедия Рэя Куни о таксисте, который живёт на две семьи по строгому графику, пока ложь не становится абсурдом.",
         "when": "11 декабря, 19:00",
+        "where": "Scena Kocjana, ul. Kocjana 3",
+        "price": "100 zł"
+      },
+      "en": {
+        "title": "Comedy “Run for Your Wife” in Russian",
+        "desc": "Ray Cooney's comedy about a taxi driver who keeps two families on a strict schedule until the lies become absurd.",
+        "when": "11 December, 19:00",
+        "where": "Scena Kocjana, ul. Kocjana 3",
+        "price": "100 zł"
+      },
+      "pl": {
+        "title": "Komedia „Szczególnie kochający taksówkarz” po rosyjsku",
+        "desc": "Komedia Raya Cooneya o taksówkarzu, który według ścisłego grafiku żyje z dwiema rodzinami, aż kłamstwa stają się absurdem.",
+        "when": "11 grudnia, 19:00",
+        "where": "Scena Kocjana, ul. Kocjana 3",
+        "price": "100 zł"
+      },
+      "be": {
+        "title": "Камедыя «Асабліва любячы таксіст» на рускай",
+        "desc": "Камедыя Рэя Куні пра таксіста, які жыве на дзве сям'і па строгім графіку, пакуль хлусня не становіцца абсурдам.",
+        "when": "11 снежня, 19:00",
+        "where": "Scena Kocjana, ul. Kocjana 3",
+        "price": "100 zł"
+      },
+      "uk": {
+        "title": "Комедія «Особливо люблячий таксист» російською",
+        "desc": "Комедія Рея Куні про таксиста, який живе на дві родини за суворим графіком, доки брехня не стає абсурдом.",
+        "when": "11 грудня, 19:00",
+        "where": "Scena Kocjana, ul. Kocjana 3",
+        "price": "100 zł"
+      },
+      "de": {
+        "title": "Komödie „Taxi Taxi“ auf Russisch",
+        "desc": "Ray Cooneys Komödie über einen Taxifahrer, der nach strengem Zeitplan zwei Familien unterhält, bis die Lügen absurd werden.",
+        "when": "Freitag, 11. Dezember, 19:00",
         "where": "Scena Kocjana, ul. Kocjana 3",
         "price": "100 zł"
       }
@@ -228,6 +898,41 @@
         "when": "12 декабря, 13:00",
         "where": "Muzeum Narodowe, Al. Jerozolimskie 3",
         "price": "45 zł, льготный 30 zł"
+      },
+      "en": {
+        "title": "“Bestiary” tour in Ukrainian",
+        "desc": "About 80 minutes through the National Museum's permanent galleries, with stories about the collection's secrets.",
+        "when": "12 December, 13:00",
+        "where": "Muzeum Narodowe, Al. Jerozolimskie 3",
+        "price": "45 zł, reduced 30 zł"
+      },
+      "pl": {
+        "title": "Oprowadzanie „Bestiariusz” po ukraińsku",
+        "desc": "Około 80 minut po wystawach stałych Muzeum Narodowego z opowieścią o tajemnicach kolekcji.",
+        "when": "12 grudnia, 13:00",
+        "where": "Muzeum Narodowe, Al. Jerozolimskie 3",
+        "price": "45 zł, ulgowy 30 zł"
+      },
+      "be": {
+        "title": "Экскурсія «Бестыярый» на ўкраінскай",
+        "desc": "Каля 80 хвілін па сталых экспазіцыях Нацыянальнага музея з расповедам пра таямніцы калекцыі.",
+        "when": "12 снежня, 13:00",
+        "where": "Muzeum Narodowe, Al. Jerozolimskie 3",
+        "price": "45 zł, льготны 30 zł"
+      },
+      "uk": {
+        "title": "Екскурсія «Бестіарій» українською",
+        "desc": "Близько 80 хвилин постійними експозиціями Національного музею з розповіддю про таємниці колекції.",
+        "when": "12 грудня, 13:00",
+        "where": "Muzeum Narodowe, Al. Jerozolimskie 3",
+        "price": "45 zł, пільговий 30 zł"
+      },
+      "de": {
+        "title": "Führung „Bestiarium“ auf Ukrainisch",
+        "desc": "Rund 80 Minuten durch die Dauerausstellungen des Nationalmuseums mit Geschichten über die Geheimnisse der Sammlung.",
+        "when": "Samstag, 12. Dezember, 13:00",
+        "where": "Muzeum Narodowe, Al. Jerozolimskie 3",
+        "price": "45 zł, ermäßigt 30 zł"
       }
     },
     {
@@ -239,6 +944,41 @@
         "when": "13 декабря, 16:30–17:30",
         "where": "Dom Literatury, Krakowskie Przedmieście 87/89",
         "price": "от 50 zł"
+      },
+      "en": {
+        "title": "Christmas piano concert “In the Glow of Winter Magic”",
+        "desc": "Carols, holiday hits, classical pieces and film music performed by two pianists.",
+        "when": "13 December, 16:30–17:30",
+        "where": "Dom Literatury, Krakowskie Przedmieście 87/89",
+        "price": "from 50 zł"
+      },
+      "pl": {
+        "title": "Świąteczny koncert fortepianowy „W blasku zimowej magii”",
+        "desc": "Kolędy, świąteczne przeboje, klasyka i muzyka filmowa w wykonaniu dwóch pianistek.",
+        "when": "13 grudnia, 16:30–17:30",
+        "where": "Dom Literatury, Krakowskie Przedmieście 87/89",
+        "price": "od 50 zł"
+      },
+      "be": {
+        "title": "Калядны фартэпіянны канцэрт «У ззянні зімовай магіі»",
+        "desc": "Калядкі, святочныя хіты, класіка і кінамузыка ў выкананні дзвюх піяністак.",
+        "when": "13 снежня, 16:30–17:30",
+        "where": "Dom Literatury, Krakowskie Przedmieście 87/89",
+        "price": "ад 50 zł"
+      },
+      "uk": {
+        "title": "Різдвяний фортепіанний концерт «У ззянні зімовай магіі»",
+        "desc": "Колядки, святкові хіти, класика та кіномузика у виконанні двох піаністок.",
+        "when": "13 грудня, 16:30–17:30",
+        "where": "Dom Literatury, Krakowskie Przedmieście 87/89",
+        "price": "від 50 zł"
+      },
+      "de": {
+        "title": "Weihnachtliches Klavierkonzert „Im Glanz der Wintermagie“",
+        "desc": "Weihnachtslieder, festliche Hits, Klassik und Filmmusik, gespielt von zwei Pianistinnen.",
+        "when": "Sonntag, 13. Dezember, 16:30–17:30",
+        "where": "Dom Literatury, Krakowskie Przedmieście 87/89",
+        "price": "ab 50 zł"
       }
     },
     {
@@ -250,6 +990,41 @@
         "when": "11 декабря, 21:00–04:00",
         "where": "B-SIDE, ul. Piękna 19",
         "price": "от 51,80 zł, на входе 72,12 zł"
+      },
+      "en": {
+        "title": "B-Day at B-Side party",
+        "desc": "Vinyl by I.F.U., a special set by ŠUMA and a dance part with house and minimal; 18+.",
+        "when": "11 December, 21:00–04:00",
+        "where": "B-SIDE, ul. Piękna 19",
+        "price": "from 51.80 zł, at the door 72.12 zł"
+      },
+      "pl": {
+        "title": "Impreza B-Day at B-Side",
+        "desc": "Winyle I.F.U., specjalny set ŠUMA i taneczna część z house'em i minimalem; 18+.",
+        "when": "11 grudnia, 21:00–04:00",
+        "where": "B-SIDE, ul. Piękna 19",
+        "price": "od 51,80 zł, na wejściu 72,12 zł"
+      },
+      "be": {
+        "title": "Вечарына B-Day at B-Side",
+        "desc": "Вініл I.F.U., спешл-сэт ŠUMA і танцавальная частка з хаўсам і мінімалам; 18+.",
+        "when": "11 снежня, 21:00–04:00",
+        "where": "B-SIDE, ul. Piękna 19",
+        "price": "ад 51,80 zł, на ўваходзе 72,12 zł"
+      },
+      "uk": {
+        "title": "Вечірка B-Day at B-Side",
+        "desc": "Вініл I.F.U., спешл-сет ŠUMA і танцювальна частина з хаусом і мінімалом; 18+.",
+        "when": "11 грудня, 21:00–04:00",
+        "where": "B-SIDE, ul. Piękna 19",
+        "price": "від 51,80 zł, на вході 72,12 zł"
+      },
+      "de": {
+        "title": "Party B-Day at B-Side",
+        "desc": "Vinyl von I.F.U., Special-Set von ŠUMA und ein Tanzteil mit House und Minimal; ab 18.",
+        "when": "Freitag, 11. Dezember, 21:00–04:00",
+        "where": "B-SIDE, ul. Piękna 19",
+        "price": "ab 51,80 zł, an der Abendkasse 72,12 zł"
       }
     },
     {
@@ -261,6 +1036,41 @@
         "when": "12 декабря, 20:00",
         "where": "ONI izakaya, ul. Marszałkowska 21/25",
         "price": "вход свободный"
+      },
+      "en": {
+        "title": "KIYOME: swap evening",
+        "desc": "A party inspired by a Japanese purification tradition: bring an item, tell its story and swap it; downtempo and ambient music.",
+        "when": "12 December, 20:00",
+        "where": "ONI izakaya, ul. Marszałkowska 21/25",
+        "price": "free entry"
+      },
+      "pl": {
+        "title": "KIYOME: wieczór wymiany rzeczy",
+        "desc": "Impreza inspirowana japońską tradycją oczyszczenia: trzeba przynieść przedmiot, opowiedzieć jego historię i wymienić go; grają downtempo i ambient.",
+        "when": "12 grudnia, 20:00",
+        "where": "ONI izakaya, ul. Marszałkowska 21/25",
+        "price": "wstęp wolny"
+      },
+      "be": {
+        "title": "KIYOME: вечар абмену рэчамі",
+        "desc": "Вечарына па матывах японскай традыцыі ачышчэння: трэба прынесці рэч, расказаць яе гісторыю і абмяняць; гучаць downtempo і ambient.",
+        "when": "12 снежня, 20:00",
+        "where": "ONI izakaya, ul. Marszałkowska 21/25",
+        "price": "уваход вольны"
+      },
+      "uk": {
+        "title": "KIYOME: вечір обміну речами",
+        "desc": "Вечірка за мотивами японської традиції очищення: треба принести річ, розповісти її історію та обміняти; грають downtempo і ambient.",
+        "when": "12 грудня, 20:00",
+        "where": "ONI izakaya, ul. Marszałkowska 21/25",
+        "price": "вхід вільний"
+      },
+      "de": {
+        "title": "KIYOME: Tauschabend",
+        "desc": "Party nach der japanischen Tradition der Reinigung: einen Gegenstand mitbringen, seine Geschichte erzählen und tauschen; dazu Downtempo und Ambient.",
+        "when": "Samstag, 12. Dezember, 20:00",
+        "where": "ONI izakaya, ul. Marszałkowska 21/25",
+        "price": "Eintritt frei"
       }
     },
     {
@@ -272,6 +1082,41 @@
         "when": "11 декабря, 19:00",
         "where": "Klub Stodoła, ul. Stefana Batorego 10",
         "price": "по билетам (Ticketmaster)"
+      },
+      "en": {
+        "title": "Myslovitz at Stodoła",
+        "desc": "A show by one of the key bands of the Polish alternative scene of the 1990s–2000s.",
+        "when": "11 December, 19:00",
+        "where": "Klub Stodoła, ul. Stefana Batorego 10",
+        "price": "tickets via Ticketmaster"
+      },
+      "pl": {
+        "title": "Koncert Myslovitz w Stodole",
+        "desc": "Występ jednego z najważniejszych zespołów polskiej sceny alternatywnej lat 90. i 2000.",
+        "when": "11 grudnia, 19:00",
+        "where": "Klub Stodoła, ul. Stefana Batorego 10",
+        "price": "bilety (Ticketmaster)"
+      },
+      "be": {
+        "title": "Канцэрт Myslovitz у Stodole",
+        "desc": "Выступ аднаго з галоўных гуртоў польскай альтэрнатыўнай сцэны 1990–2000-х.",
+        "when": "11 снежня, 19:00",
+        "where": "Klub Stodoła, ul. Stefana Batorego 10",
+        "price": "па квітках (Ticketmaster)"
+      },
+      "uk": {
+        "title": "Концерт Myslovitz у Stodole",
+        "desc": "Виступ одного з головних гуртів польської альтернативної сцени 1990–2000-х.",
+        "when": "11 грудня, 19:00",
+        "where": "Klub Stodoła, ul. Stefana Batorego 10",
+        "price": "за квитками (Ticketmaster)"
+      },
+      "de": {
+        "title": "Konzert von Myslovitz in der Stodoła",
+        "desc": "Auftritt einer der wichtigsten Bands der polnischen Alternative-Szene der 1990er- und 2000er-Jahre.",
+        "when": "Freitag, 11. Dezember, 19:00",
+        "where": "Klub Stodoła, ul. Stefana Batorego 10",
+        "price": "Tickets über Ticketmaster"
       }
     },
     {
@@ -283,6 +1128,41 @@
         "when": "11 декабря, 19:00",
         "where": "Progresja, ul. Fort Wola 22",
         "price": "от 137 zł"
+      },
+      "en": {
+        "title": "Lebanon Hanover at Progresja",
+        "desc": "Cold wave and post-punk with the new album Asylum Lullabies.",
+        "when": "11 December, 19:00",
+        "where": "Progresja, ul. Fort Wola 22",
+        "price": "from 137 zł"
+      },
+      "pl": {
+        "title": "Koncert Lebanon Hanover w Progresji",
+        "desc": "Cold wave i post-punk z nowym albumem Asylum Lullabies.",
+        "when": "11 grudnia, 19:00",
+        "where": "Progresja, ul. Fort Wola 22",
+        "price": "od 137 zł"
+      },
+      "be": {
+        "title": "Канцэрт Lebanon Hanover у Progresji",
+        "desc": "Cold wave і пост-панк з новым альбомам Asylum Lullabies.",
+        "when": "11 снежня, 19:00",
+        "where": "Progresja, ul. Fort Wola 22",
+        "price": "ад 137 zł"
+      },
+      "uk": {
+        "title": "Концерт Lebanon Hanover у Progresji",
+        "desc": "Cold wave і пост-панк з новим альбомом Asylum Lullabies.",
+        "when": "11 грудня, 19:00",
+        "where": "Progresja, ul. Fort Wola 22",
+        "price": "від 137 zł"
+      },
+      "de": {
+        "title": "Konzert von Lebanon Hanover in der Progresja",
+        "desc": "Cold Wave und Post-Punk mit dem neuen Album Asylum Lullabies.",
+        "when": "Freitag, 11. Dezember, 19:00",
+        "where": "Progresja, ul. Fort Wola 22",
+        "price": "ab 137 zł"
       }
     },
     {
@@ -294,6 +1174,41 @@
         "when": "11 декабря, 20:00",
         "where": "Palladium, ul. Złota 9",
         "price": "от 139,9 zł"
+      },
+      "en": {
+        "title": "Margaret concert: Tripolar",
+        "desc": "The Polish pop singer known for her radio hits presents a new show.",
+        "when": "11 December, 20:00",
+        "where": "Palladium, ul. Złota 9",
+        "price": "from 139.90 zł"
+      },
+      "pl": {
+        "title": "Koncert Margaret: program Tripolar",
+        "desc": "Polska wokalistka pop, znana z radiowych przebojów, zaprezentuje nowy program.",
+        "when": "11 grudnia, 20:00",
+        "where": "Palladium, ul. Złota 9",
+        "price": "od 139,9 zł"
+      },
+      "be": {
+        "title": "Канцэрт Margaret: праграма Tripolar",
+        "desc": "Польская поп-спявачка, вядомая радыёхітамі, прадставіць новую праграму.",
+        "when": "11 снежня, 20:00",
+        "where": "Palladium, ul. Złota 9",
+        "price": "ад 139,9 zł"
+      },
+      "uk": {
+        "title": "Концерт Margaret: програма Tripolar",
+        "desc": "Польська поп-співачка, відома радіохітами, представить нову програму.",
+        "when": "11 грудня, 20:00",
+        "where": "Palladium, ul. Złota 9",
+        "price": "від 139,9 zł"
+      },
+      "de": {
+        "title": "Konzert von Margaret: Programm Tripolar",
+        "desc": "Die polnische Popsängerin, bekannt für ihre Radiohits, präsentiert ein neues Programm.",
+        "when": "Freitag, 11. Dezember, 20:00",
+        "where": "Palladium, ul. Złota 9",
+        "price": "ab 139,9 zł"
       }
     },
     {
@@ -305,6 +1220,41 @@
         "when": "13 декабря, 14:30",
         "where": "стадион Polonii, ul. Konwiktorska 6",
         "price": "25 zł льготный, 30 zł обычный"
+      },
+      "en": {
+        "title": "Polonia Warszawa vs Puszcza Niepołomice",
+        "desc": "Polonia's last home match of the year: a fight for three points and the top of the table.",
+        "when": "13 December, 14:30",
+        "where": "Polonia stadium, ul. Konwiktorska 6",
+        "price": "25 zł reduced, 30 zł regular"
+      },
+      "pl": {
+        "title": "Mecz Polonia Warszawa – Puszcza Niepołomice",
+        "desc": "Ostatni w tym roku mecz Polonii u siebie: walka o trzy punkty i prowadzenie w tabeli.",
+        "when": "13 grudnia, 14:30",
+        "where": "stadion Polonii, ul. Konwiktorska 6",
+        "price": "25 zł ulgowy, 30 zł normalny"
+      },
+      "be": {
+        "title": "Матч Polonia Warszawa — Puszcza Niepołomice",
+        "desc": "Апошні ў гэтым годзе хатні матч Polonii: барацьба за тры ачкі і лідарства ў табліцы.",
+        "when": "13 снежня, 14:30",
+        "where": "стадыён Polonii, ul. Konwiktorska 6",
+        "price": "25 zł льготны, 30 zł звычайны"
+      },
+      "uk": {
+        "title": "Матч Polonia Warszawa — Puszcza Niepołomice",
+        "desc": "Останній цього року домашній матч Polonii: боротьба за три очки та лідерство в таблиці.",
+        "when": "13 грудня, 14:30",
+        "where": "стадіон Polonii, ul. Konwiktorska 6",
+        "price": "25 zł пільговий, 30 zł звичайний"
+      },
+      "de": {
+        "title": "Spiel Polonia Warszawa – Puszcza Niepołomice",
+        "desc": "Das letzte Heimspiel der Polonia in diesem Jahr: Kampf um drei Punkte und die Tabellenführung.",
+        "when": "Sonntag, 13. Dezember, 14:30",
+        "where": "Polonia-Stadion, ul. Konwiktorska 6",
+        "price": "25 zł ermäßigt, 30 zł regulär"
       }
     },
     {
@@ -316,6 +1266,41 @@
         "when": "11 декабря 17:00–20:00; 12–13 декабря 14:00–20:00",
         "where": "Plac Centralny",
         "price": "бесплатно"
+      },
+      "en": {
+        "title": "Warsaw Gingerbread Land",
+        "desc": "Workshops where you can decorate gingerbread with the help of animators and take it home.",
+        "when": "11 December 17:00–20:00; 12–13 December 14:00–20:00",
+        "where": "Plac Centralny",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Warszawska Kraina Piernika",
+        "desc": "Warsztaty, na których pod okiem animatorów można ozdobić pierniki i zabrać je ze sobą.",
+        "when": "11 grudnia 17:00–20:00; 12–13 grudnia 14:00–20:00",
+        "where": "Plac Centralny",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Варшаўская пернікавая краіна",
+        "desc": "Майстэрні, дзе пад наглядам аніматараў можна размаляваць пернікі і забраць іх з сабой.",
+        "when": "11 снежня 17:00–20:00; 12–13 снежня 14:00–20:00",
+        "where": "Plac Centralny",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Варшавська пряникова країна",
+        "desc": "Майстерні, де під наглядом аніматорів можна розписати пряники й забрати їх із собою.",
+        "when": "11 грудня 17:00–20:00; 12–13 грудня 14:00–20:00",
+        "where": "Plac Centralny",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Warschauer Lebkuchenland",
+        "desc": "Workshops, in denen man unter Anleitung von Animateuren Lebkuchen verzieren und mitnehmen kann.",
+        "when": "Freitag, 11. Dezember 17:00–20:00; 12.–13. Dezember 14:00–20:00",
+        "where": "Plac Centralny",
+        "price": "kostenlos"
       }
     },
     {
@@ -327,6 +1312,41 @@
         "when": "12 декабря 10:00–18:00; 13 декабря 10:00–16:00",
         "where": "MAL «Spotykalnia», Galeria Bemowo, ul. Powstańców Śląskich 126",
         "price": "бесплатно"
+      },
+      "en": {
+        "title": "LEGO model exhibition at Galeria Bemowo",
+        "desc": "WAWLUG members show a railway, a town, spaceships and a pirate island; there are kids' building zones.",
+        "when": "12 December 10:00–18:00; 13 December 10:00–16:00",
+        "where": "MAL “Spotykalnia”, Galeria Bemowo, ul. Powstańców Śląskich 126",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Wystawa modeli LEGO w Galerii Bemowo",
+        "desc": "Członkowie WAWLUG pokazują kolejkę, miasteczko, statki kosmiczne i piracką wyspę; są strefy budowania dla dzieci.",
+        "when": "12 grudnia 10:00–18:00; 13 grudnia 10:00–16:00",
+        "where": "MAL „Spotykalnia”, Galeria Bemowo, ul. Powstańców Śląskich 126",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Выстава мадэляў LEGO ў Galerii Bemowo",
+        "desc": "Удзельнікі WAWLUG паказваюць чыгунку, гарадок, касмічныя караблі і пірацкі востраў; ёсць дзіцячыя зоны для зборкі.",
+        "when": "12 снежня 10:00–18:00; 13 снежня 10:00–16:00",
+        "where": "MAL «Spotykalnia», Galeria Bemowo, ul. Powstańców Śląskich 126",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Виставка моделей LEGO в Galerii Bemowo",
+        "desc": "Учасники WAWLUG показують залізницю, містечко, космічні кораблі та піратський острів; є дитячі зони для складання.",
+        "when": "12 грудня 10:00–18:00; 13 грудня 10:00–16:00",
+        "where": "MAL «Spotykalnia», Galeria Bemowo, ul. Powstańców Śląskich 126",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "LEGO-Modellausstellung in der Galeria Bemowo",
+        "desc": "Mitglieder von WAWLUG zeigen eine Eisenbahn, eine Stadt, Raumschiffe und eine Pirateninsel; es gibt Bauzonen für Kinder.",
+        "when": "Samstag, 12. Dezember 10:00–18:00; Sonntag, 13. Dezember 10:00–16:00",
+        "where": "MAL „Spotykalnia“, Galeria Bemowo, ul. Powstańców Śląskich 126",
+        "price": "kostenlos"
       }
     },
     {
@@ -338,6 +1358,41 @@
         "when": "11–13 декабря, показы в 16:00, 17:00, 18:00, 19:00 и 20:00",
         "where": "Multimedialny Park Fontann, Podzamcze",
         "price": "бесплатно"
+      },
+      "en": {
+        "title": "Winter light and music fountain shows",
+        "desc": "The festive lighting of the Multimedialny Park Fontann is synchronised with Christmas tunes; each show lasts about 15 minutes.",
+        "when": "11–13 December, shows at 16:00, 17:00, 18:00, 19:00 and 20:00",
+        "where": "Multimedialny Park Fontann, Podzamcze",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Zimowe pokazy światła i muzyki przy fontannach",
+        "desc": "Świąteczna iluminacja Multimedialnego Parku Fontann zsynchronizowana z bożonarodzeniowymi melodiami; każdy pokaz trwa około 15 minut.",
+        "when": "11–13 grudnia, pokazy o 16:00, 17:00, 18:00, 19:00 i 20:00",
+        "where": "Multimedialny Park Fontann, Podzamcze",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Зімовыя светлавыя шоу з музыкай ля фантанаў",
+        "desc": "Святочная падсветка Multimedialnego Parku Fontann сінхранізаваная з каляднымі мелодыямі; кожны паказ каля 15 хвілін.",
+        "when": "11–13 снежня, паказы ў 16:00, 17:00, 18:00, 19:00 і 20:00",
+        "where": "Multimedialny Park Fontann, Podzamcze",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Зимові світломузичні шоу біля фонтанів",
+        "desc": "Святкове підсвічування Multimedialnego Parku Fontann синхронізоване з різдвяними мелодіями; кожен показ триває близько 15 хвилин.",
+        "when": "11–13 грудня, покази о 16:00, 17:00, 18:00, 19:00 і 20:00",
+        "where": "Multimedialny Park Fontann, Podzamcze",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Winterliche Licht- und Musikshows an den Brunnen",
+        "desc": "Die festliche Beleuchtung des Multimedialny Park Fontann ist mit Weihnachtsmelodien synchronisiert; jede Show dauert etwa 15 Minuten.",
+        "when": "11.–13. Dezember, Shows um 16:00, 17:00, 18:00, 19:00 und 20:00",
+        "where": "Multimedialny Park Fontann, Podzamcze",
+        "price": "kostenlos"
       }
     },
     {
@@ -349,6 +1404,41 @@
         "when": "11–13 декабря, 10:00–22:00",
         "where": "Blue City, Aleje Jerozolimskie 179",
         "price": "бесплатно"
+      },
+      "en": {
+        "title": "Christmas fair at Blue City",
+        "desc": "Stalls with handicrafts, décor, gifts and regional products all weekend.",
+        "when": "11–13 December, 10:00–22:00",
+        "where": "Blue City, Aleje Jerozolimskie 179",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Jarmark bożonarodzeniowy w Blue City",
+        "desc": "Stoiska z rękodziełem, dekoracjami, prezentami i produktami regionalnymi przez cały weekend.",
+        "when": "11–13 grudnia, 10:00–22:00",
+        "where": "Blue City, Aleje Jerozolimskie 179",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Калядны кірмаш у Blue City",
+        "desc": "Стойкі з рукадзеллем, дэкорам, падарункамі і рэгіянальнымі прадуктамі на ўсе выхадныя.",
+        "when": "11–13 снежня, 10:00–22:00",
+        "where": "Blue City, Aleje Jerozolimskie 179",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Різдвяний ярмарок у Blue City",
+        "desc": "Стійки з рукоділлям, декором, подарунками та регіональними продуктами на всі вихідні.",
+        "when": "11–13 грудня, 10:00–22:00",
+        "where": "Blue City, Aleje Jerozolimskie 179",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Weihnachtsmarkt im Blue City",
+        "desc": "Stände mit Kunsthandwerk, Deko, Geschenken und regionalen Produkten das ganze Wochenende.",
+        "when": "11.–13. Dezember, 10:00–22:00",
+        "where": "Blue City, Aleje Jerozolimskie 179",
+        "price": "kostenlos"
       }
     },
     {
@@ -360,6 +1450,41 @@
         "when": "12–13 декабря, 10:00–20:00",
         "where": "ul. Michała Elwiro Andriollego, Отвоцк",
         "price": "бесплатно"
+      },
+      "en": {
+        "title": "Christmas fair in Otwock",
+        "desc": "A festive village with 50+ exhibitors, concerts, a Viennese carousel, a petting zoo and a visit from St Nicholas.",
+        "when": "12–13 December, 10:00–20:00",
+        "where": "ul. Michała Elwiro Andriollego, Otwock",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Jarmark bożonarodzeniowy w Otwocku",
+        "desc": "Świąteczne miasteczko z ponad 50 wystawcami, koncertami, karuzelą wiedeńską, żywą zagrodą i wizytą Świętego Mikołaja.",
+        "when": "12–13 grudnia, 10:00–20:00",
+        "where": "ul. Michała Elwiro Andriollego, Otwock",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Калядны кірмаш у Отвоцку",
+        "desc": "Святочнае мястэчка з 50+ удзельнікамі, канцэртамі, венскай каруселлю, жывым звярынцам і візітам Святога Міколы.",
+        "when": "12–13 снежня, 10:00–20:00",
+        "where": "ul. Michała Elwiro Andriollego, Отвоцк",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Різдвяний ярмарок в Отвоцьку",
+        "desc": "Святкове містечко з понад 50 учасниками, концертами, віденською каруселлю, живим звіринцем і візитом Святого Миколая.",
+        "when": "12–13 грудня, 10:00–20:00",
+        "where": "ul. Michała Elwiro Andriollego, Отвоцьк",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Weihnachtsmarkt in Otwock",
+        "desc": "Festliches Dorf mit über 50 Ausstellern, Konzerten, Wiener Karussell, Streichelzoo und Besuch vom heiligen Nikolaus.",
+        "when": "12.–13. Dezember, 10:00–20:00",
+        "where": "ul. Michała Elwiro Andriollego, Otwock",
+        "price": "kostenlos"
       }
     },
     {
@@ -371,6 +1496,41 @@
         "when": "13 декабря, 11:00–16:00",
         "where": "Arena Ursynów, ul. Pileckiego 122",
         "price": "бесплатно"
+      },
+      "en": {
+        "title": "Ursynowskie Mikołajki",
+        "desc": "A children's party: a show, meeting St Nicholas, games and a LEGO building zone.",
+        "when": "13 December, 11:00–16:00",
+        "where": "Arena Ursynów, ul. Pileckiego 122",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Ursynowskie Mikołajki",
+        "desc": "Święto dla dzieci: spektakl, spotkanie ze Świętym Mikołajem, gry i strefa budowania z LEGO.",
+        "when": "13 grudnia, 11:00–16:00",
+        "where": "Arena Ursynów, ul. Pileckiego 122",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Ursynowskie Mikołajki",
+        "desc": "Дзіцячае свята: спектакль, сустрэча са Святым Міколам, гульні і зона канструявання з LEGO.",
+        "when": "13 снежня, 11:00–16:00",
+        "where": "Arena Ursynów, ul. Pileckiego 122",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Ursynowskie Mikołajki",
+        "desc": "Дитяче свято: вистава, зустріч зі Святим Миколаєм, ігри та зона конструювання з LEGO.",
+        "when": "13 грудня, 11:00–16:00",
+        "where": "Arena Ursynów, ul. Pileckiego 122",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Ursynowskie Mikołajki",
+        "desc": "Kinderfest: Theaterstück, Treffen mit dem heiligen Nikolaus, Spiele und eine LEGO-Bauzone.",
+        "when": "Sonntag, 13. Dezember, 11:00–16:00",
+        "where": "Arena Ursynów, ul. Pileckiego 122",
+        "price": "kostenlos"
       }
     },
     {
@@ -382,6 +1542,41 @@
         "when": "12 декабря, 9:00–15:00",
         "where": "Stacja Wilanów, ul. Stanisława Kostki Potockiego 31",
         "price": "бесплатно"
+      },
+      "en": {
+        "title": "Stacja Retro market in Wilanów",
+        "desc": "The first market of items with a history: porcelain, collectible glass, vintage accessories and chats with the sellers.",
+        "when": "12 December, 9:00–15:00",
+        "where": "Stacja Wilanów, ul. Stanisława Kostki Potockiego 31",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Market Stacja Retro w Wilanowie",
+        "desc": "Pierwszy market rzeczy z historią: porcelana, szkło kolekcjonerskie, akcesoria vintage i rozmowy ze sprzedawcami.",
+        "when": "12 grudnia, 9:00–15:00",
+        "where": "Stacja Wilanów, ul. Stanisława Kostki Potockiego 31",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Маркет Stacja Retro ў Вілянаве",
+        "desc": "Першы маркет рэчаў з гісторыяй: фарфор, калекцыйнае шкло, вінтажныя аксесуары і зносіны з прадаўцамі.",
+        "when": "12 снежня, 9:00–15:00",
+        "where": "Stacja Wilanów, ul. Stanisława Kostki Potockiego 31",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Маркет Stacja Retro у Вілянові",
+        "desc": "Перший маркет речей з історією: порцеляна, колекційне скло, вінтажні аксесуари та спілкування з продавцями.",
+        "when": "12 грудня, 9:00–15:00",
+        "where": "Stacja Wilanów, ul. Stanisława Kostki Potockiego 31",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Markt Stacja Retro in Wilanów",
+        "desc": "Der erste Markt für Dinge mit Geschichte: Porzellan, Sammlerglas, Vintage-Accessoires und Gespräche mit den Verkäufern.",
+        "when": "Samstag, 12. Dezember, 9:00–15:00",
+        "where": "Stacja Wilanów, ul. Stanisława Kostki Potockiego 31",
+        "price": "kostenlos"
       }
     },
     {
@@ -393,6 +1588,41 @@
         "when": "до 28 декабря, сеансы каждые 30 минут",
         "where": "PGE Narodowy, al. Księcia Józefa Poniatowskiego 1",
         "price": "от 78 zł за билет на ребёнка с опекуном"
+      },
+      "en": {
+        "title": "Great Elf Factory at PGE Narodowy",
+        "desc": "A theatre show and wit challenges for children aged 3–10, ending with a meeting with St Nicholas.",
+        "when": "until 28 December, sessions every 30 minutes",
+        "where": "PGE Narodowy, al. Księcia Józefa Poniatowskiego 1",
+        "price": "from 78 zł per ticket for a child with a guardian"
+      },
+      "pl": {
+        "title": "Wielka Fabryka Elfów na PGE Narodowym",
+        "desc": "Przedstawienie teatralne i zadania na spryt dla dzieci w wieku 3–10 lat, na koniec spotkanie ze Świętym Mikołajem.",
+        "when": "do 28 grudnia, wejścia co 30 minut",
+        "where": "PGE Narodowy, al. Księcia Józefa Poniatowskiego 1",
+        "price": "od 78 zł za bilet dla dziecka z opiekunem"
+      },
+      "be": {
+        "title": "Вялікая фабрыка эльфаў на PGE Narodowy",
+        "desc": "Тэатральнае прадстаўленне і заданні на кемлівасць для дзяцей 3–10 гадоў, напрыканцы сустрэча са Святым Міколам.",
+        "when": "да 28 снежня, сеансы кожныя 30 хвілін",
+        "where": "PGE Narodowy, al. Księcia Józefa Poniatowskiego 1",
+        "price": "ад 78 zł за квіток на дзіця з апекуном"
+      },
+      "uk": {
+        "title": "Велика фабрика ельфів на PGE Narodowy",
+        "desc": "Театральна вистава та завдання на кмітливість для дітей 3–10 років, наприкінці зустріч зі Святим Миколаєм.",
+        "when": "до 28 грудня, сеанси кожні 30 хвилин",
+        "where": "PGE Narodowy, al. Księcia Józefa Poniatowskiego 1",
+        "price": "від 78 zł за квиток на дитину з опікуном"
+      },
+      "de": {
+        "title": "Große Elfenfabrik im PGE Narodowy",
+        "desc": "Theatervorstellung und Rätselaufgaben für Kinder von 3–10 Jahren, zum Schluss ein Treffen mit dem heiligen Nikolaus.",
+        "when": "bis 28. Dezember, Vorstellungen alle 30 Minuten",
+        "where": "PGE Narodowy, al. Księcia Józefa Poniatowskiego 1",
+        "price": "ab 78 zł pro Ticket für Kind mit Begleitperson"
       }
     },
     {
@@ -404,6 +1634,41 @@
         "when": "11–13 декабря, 17:00–21:00 (до 3 января, чт–вс)",
         "where": "Ether Rooftop Bar, NYX Hotel Warsaw, ul. Chmielna 71",
         "price": "вход бесплатный, еда и напитки платно"
+      },
+      "en": {
+        "title": "Winter WOWderland rooftop terrace at NYX",
+        "desc": "The winter Ether Rooftop Bar on the 19th floor: real Christmas trees, lights, DJ sets, warming drinks and a city panorama.",
+        "when": "11–13 December, 17:00–21:00 (until 3 January, Thu–Sun)",
+        "where": "Ether Rooftop Bar, NYX Hotel Warsaw, ul. Chmielna 71",
+        "price": "free entry, food and drinks paid"
+      },
+      "pl": {
+        "title": "Zimowy taras Winter WOWderland na dachu NYX",
+        "desc": "Zimowy Ether Rooftop Bar na 19. piętrze: żywe choinki, lampki, sety DJ-skie, rozgrzewające napoje i panorama miasta.",
+        "when": "11–13 grudnia, 17:00–21:00 (do 3 stycznia, czw–niedz)",
+        "where": "Ether Rooftop Bar, NYX Hotel Warsaw, ul. Chmielna 71",
+        "price": "wstęp wolny, jedzenie i napoje płatne"
+      },
+      "be": {
+        "title": "Зімовая тэраса Winter WOWderland на даху NYX",
+        "desc": "Зімовы Ether Rooftop Bar на 19-м паверсе: жывыя ёлкі, агеньчыкі, дыджэй-сэты, сагравальныя напоі і панарама горада.",
+        "when": "11–13 снежня, 17:00–21:00 (да 3 студзеня, чц–нд)",
+        "where": "Ether Rooftop Bar, NYX Hotel Warsaw, ul. Chmielna 71",
+        "price": "уваход бясплатны, ежа і напоі платныя"
+      },
+      "uk": {
+        "title": "Зимова тераса Winter WOWderland на даху NYX",
+        "desc": "Зимовий Ether Rooftop Bar на 19-му поверсі: живі ялинки, вогники, діджей-сети, зігрівальні напої та панорама міста.",
+        "when": "11–13 грудня, 17:00–21:00 (до 3 січня, чт–нд)",
+        "where": "Ether Rooftop Bar, NYX Hotel Warsaw, ul. Chmielna 71",
+        "price": "вхід безкоштовний, їжа та напої платно"
+      },
+      "de": {
+        "title": "Winterterrasse Winter WOWderland auf dem Dach des NYX",
+        "desc": "Winterliche Ether Rooftop Bar im 19. Stock: echte Tannenbäume, Lichterketten, DJ-Sets, wärmende Getränke und Stadtpanorama.",
+        "when": "11.–13. Dezember, 17:00–21:00 (bis 3. Januar, Do–So)",
+        "where": "Ether Rooftop Bar, NYX Hotel Warsaw, ul. Chmielna 71",
+        "price": "Eintritt frei, Essen und Getränke kostenpflichtig"
       }
     },
     {
@@ -415,6 +1680,41 @@
         "when": "вернисаж 11 декабря, 16:30; выставка пн–пт 9:00–17:00 до 25 февраля 2027",
         "where": "Centrum Edukacyjne IPN «Przystanek Historia», ul. Marszałkowska 21/25",
         "price": "бесплатно"
+      },
+      "en": {
+        "title": "“KWIATOSTAN” exhibition at Przystanek Historia",
+        "desc": "Paintings and sculptures by an Academy of Fine Arts student based on archive photos, referring to the events of 13 December 1981.",
+        "when": "opening 11 December, 16:30; exhibition Mon–Fri 9:00–17:00 until 25 February 2027",
+        "where": "IPN Education Centre “Przystanek Historia”, ul. Marszałkowska 21/25",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Wystawa „KWIATOSTAN” w „Przystanku Historia”",
+        "desc": "Obrazy i rzeźby studenta Akademii Sztuk Pięknych oparte na zdjęciach archiwalnych, nawiązujące do wydarzeń 13 grudnia 1981 roku.",
+        "when": "wernisaż 11 grudnia, 16:30; wystawa pon–pt 9:00–17:00 do 25 lutego 2027",
+        "where": "Centrum Edukacyjne IPN „Przystanek Historia”, ul. Marszałkowska 21/25",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Выстава «KWIATOSTAN» у «Przystanku Historia»",
+        "desc": "Карціны і скульптуры студэнта Акадэміі прыгожых мастацтваў па архіўных фота, што адсылаюць да падзей 13 снежня 1981 года.",
+        "when": "вернісаж 11 снежня, 16:30; выстава пн–пт 9:00–17:00 да 25 лютага 2027",
+        "where": "Centrum Edukacyjne IPN «Przystanek Historia», ul. Marszałkowska 21/25",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Виставка «KWIATOSTAN» у «Przystanku Historia»",
+        "desc": "Картини та скульптури студента Академії образотворчих мистецтв за архівними фото, що відсилають до подій 13 грудня 1981 року.",
+        "when": "вернісаж 11 грудня, 16:30; виставка пн–пт 9:00–17:00 до 25 лютого 2027",
+        "where": "Centrum Edukacyjne IPN «Przystanek Historia», ul. Marszałkowska 21/25",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Ausstellung „KWIATOSTAN“ im „Przystanek Historia“",
+        "desc": "Bilder und Skulpturen eines Studenten der Kunstakademie nach Archivfotos, die auf die Ereignisse des 13. Dezember 1981 verweisen.",
+        "when": "Vernissage Freitag, 11. Dezember, 16:30; Ausstellung Mo–Fr 9:00–17:00 bis 25. Februar 2027",
+        "where": "Centrum Edukacyjne IPN „Przystanek Historia“, ul. Marszałkowska 21/25",
+        "price": "kostenlos"
       }
     },
     {
@@ -426,6 +1726,41 @@
         "when": "до 21 февраля 2027, 10:00–20:00",
         "where": "Dom Spotkań z Historią, ul. Karowa 20",
         "price": "бесплатно"
+      },
+      "en": {
+        "title": "“Meluzyny z wielkiej płyty” exhibition",
+        "desc": "Fashion and stage looks of six Polish female singers of the 1980s, including Kora and Majka Jeżowska; dogs welcome.",
+        "when": "until 21 February 2027, 10:00–20:00",
+        "where": "Dom Spotkań z Historią, ul. Karowa 20",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Wystawa „Meluzyny z wielkiej płyty”",
+        "desc": "Moda i wizerunki sceniczne sześciu polskich wokalistek lat 80., wśród nich Kory i Majki Jeżowskiej; można przyjść z psem.",
+        "when": "do 21 lutego 2027, 10:00–20:00",
+        "where": "Dom Spotkań z Historią, ul. Karowa 20",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Выстава «Meluzyny z wielkiej płyty»",
+        "desc": "Мода і сцэнічныя вобразы шасці польскіх спявачак 1980-х, сярод іх Кора і Майка Жэўская; можна прыходзіць з сабакамі.",
+        "when": "да 21 лютага 2027, 10:00–20:00",
+        "where": "Dom Spotkań z Historią, ul. Karowa 20",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Виставка «Meluzyny z wielkiej płyty»",
+        "desc": "Мода та сценічні образи шести польських співачок 1980-х, серед них Кора і Майка Жевська; можна приходити з собаками.",
+        "when": "до 21 лютого 2027, 10:00–20:00",
+        "where": "Dom Spotkań z Historią, ul. Karowa 20",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Ausstellung „Meluzyny z wielkiej płyty“",
+        "desc": "Mode und Bühnenoutfits von sechs polnischen Sängerinnen der 1980er, darunter Kora und Majka Jeżowska; Hunde sind willkommen.",
+        "when": "bis 21. Februar 2027, 10:00–20:00",
+        "where": "Dom Spotkań z Historią, ul. Karowa 20",
+        "price": "kostenlos"
       }
     },
     {
@@ -437,6 +1772,41 @@
         "when": "12 декабря: 10:00 бег 5 км, 11:30 бег 10 км",
         "where": "Кабацкий лес, поляна у депо метро Kabaty",
         "price": "100 zł в день забега при наличии мест"
+      },
+      "en": {
+        "title": "Bieg Mikołajkowy in Kabaty Forest",
+        "desc": "A Grand Prix Warszawy series race: 5 and 10 km runs and 5 km Nordic walking, medals and a prize for the funniest costume.",
+        "when": "12 December: 10:00 5 km run, 11:30 10 km run",
+        "where": "Kabaty Forest, the clearing by the Kabaty metro depot",
+        "price": "100 zł on race day if places remain"
+      },
+      "pl": {
+        "title": "Bieg Mikołajkowy w Lesie Kabackim",
+        "desc": "Bieg z cyklu Grand Prix Warszawy: 5 i 10 km oraz nordic walking na 5 km, medale i nagroda za najzabawniejszy strój.",
+        "when": "12 grudnia: 10:00 bieg na 5 km, 11:30 bieg na 10 km",
+        "where": "Las Kabacki, polana przy stacji techniczno-postojowej metra Kabaty",
+        "price": "100 zł w dniu biegu, jeśli są miejsca"
+      },
+      "be": {
+        "title": "Bieg Mikołajkowy ў Кабацкім лесе",
+        "desc": "Забег з серыі Grand Prix Warszawy: 5 і 10 км і скандынаўская хада 5 км, медалі і прыз за самы смешны касцюм.",
+        "when": "12 снежня: 10:00 бег 5 км, 11:30 бег 10 км",
+        "where": "Кабацкі лес, паляна ля дэпо метро Kabaty",
+        "price": "100 zł у дзень забегу пры наяўнасці месцаў"
+      },
+      "uk": {
+        "title": "Bieg Mikołajkowy у Кабацькому лісі",
+        "desc": "Забіг із серії Grand Prix Warszawy: 5 і 10 км та нордик-волкінг 5 км, медалі й приз за найсмішніший костюм.",
+        "when": "12 грудня: 10:00 біг 5 км, 11:30 біг 10 км",
+        "where": "Кабацький ліс, галявина біля депо метро Kabaty",
+        "price": "100 zł у день забігу за наявності місць"
+      },
+      "de": {
+        "title": "Bieg Mikołajkowy im Kabaty-Wald",
+        "desc": "Lauf der Serie Grand Prix Warszawy: 5 und 10 km sowie 5 km Nordic Walking, Medaillen und ein Preis für das lustigste Kostüm.",
+        "when": "Samstag, 12. Dezember: 10:00 Lauf 5 km, 11:30 Lauf 10 km",
+        "where": "Kabaty-Wald, Lichtung am Metrodepot Kabaty",
+        "price": "100 zł am Lauftag, solange Plätze frei sind"
       }
     },
     {
@@ -448,6 +1818,41 @@
         "when": "12 декабря, 11:00–16:00",
         "where": "ul. Noakowskiego",
         "price": "от 300 zł"
+      },
+      "en": {
+        "title": "STOP THE BLEED training",
+        "desc": "Five hours of hands-on practice in stopping bleeding on mannequins, groups of up to 15, with a certificate.",
+        "when": "12 December, 11:00–16:00",
+        "where": "ul. Noakowskiego",
+        "price": "from 300 zł"
+      },
+      "pl": {
+        "title": "Szkolenie STOP THE BLEED",
+        "desc": "Pięciogodzinne ćwiczenia z tamowania krwotoków na fantomach, grupa do 15 osób, wydawany certyfikat.",
+        "when": "12 grudnia, 11:00–16:00",
+        "where": "ul. Noakowskiego",
+        "price": "od 300 zł"
+      },
+      "be": {
+        "title": "Трэнінг STOP THE BLEED",
+        "desc": "Пяцігадзінная практыка па спыненні крывацёкаў на муляжах, група да 15 чалавек, выдаецца сертыфікат.",
+        "when": "12 снежня, 11:00–16:00",
+        "where": "ul. Noakowskiego",
+        "price": "ад 300 zł"
+      },
+      "uk": {
+        "title": "Тренінг STOP THE BLEED",
+        "desc": "П'ятигодинна практика зупинки кровотеч на муляжах, група до 15 осіб, видається сертифікат.",
+        "when": "12 грудня, 11:00–16:00",
+        "where": "ul. Noakowskiego",
+        "price": "від 300 zł"
+      },
+      "de": {
+        "title": "Training STOP THE BLEED",
+        "desc": "Fünfstündiges Praxistraining zum Stillen von Blutungen an Übungspuppen, Gruppen bis 15 Personen, mit Zertifikat.",
+        "when": "Samstag, 12. Dezember, 11:00–16:00",
+        "where": "ul. Noakowskiego",
+        "price": "ab 300 zł"
       }
     },
     {
@@ -459,6 +1864,41 @@
         "when": "12 декабря, 17:00",
         "where": "MAKDIN Gallery",
         "price": "420 zł, бронь через инстаграм галереи"
+      },
+      "en": {
+        "title": "JUST BECAUSE culinary performance",
+        "desc": "A dinner for twelve in four acts at a canvas table painted by an artist.",
+        "when": "12 December, 17:00",
+        "where": "MAKDIN Gallery",
+        "price": "420 zł, book via the gallery's Instagram"
+      },
+      "pl": {
+        "title": "Performance kulinarny JUST BECAUSE",
+        "desc": "Kolacja dla dwunastu osób w czterech aktach przy stole-płótnie, który maluje artystka.",
+        "when": "12 grudnia, 17:00",
+        "where": "MAKDIN Gallery",
+        "price": "420 zł, rezerwacja przez Instagram galerii"
+      },
+      "be": {
+        "title": "Гастраперформанс JUST BECAUSE",
+        "desc": "Вячэра на дванаццаць чалавек у чатырох актах за сталом-палатном, які размалёўвае мастачка.",
+        "when": "12 снежня, 17:00",
+        "where": "MAKDIN Gallery",
+        "price": "420 zł, браніраванне праз інстаграм галерэі"
+      },
+      "uk": {
+        "title": "Гастроперформанс JUST BECAUSE",
+        "desc": "Вечеря на дванадцять осіб у чотирьох актах за столом-полотном, який розписує художниця.",
+        "when": "12 грудня, 17:00",
+        "where": "MAKDIN Gallery",
+        "price": "420 zł, бронювання через інстаграм галереї"
+      },
+      "de": {
+        "title": "Gastro-Performance JUST BECAUSE",
+        "desc": "Ein Abendessen für zwölf Personen in vier Akten an einem Tisch als Leinwand, den eine Künstlerin bemalt.",
+        "when": "Samstag, 12. Dezember, 17:00",
+        "where": "MAKDIN Gallery",
+        "price": "420 zł, Reservierung über das Instagram der Galerie"
       }
     },
     {
@@ -470,6 +1910,41 @@
         "when": "до 17 января 2027",
         "where": "Instytut Przemysłów Kreatywnych, ul. Mińska 65",
         "price": "от 89 zł"
+      },
+      "en": {
+        "title": "“Tilda Swinton — Ongoing” exhibition",
+        "desc": "Films, photographs and installations about the actress's creative collaborations with directors and artists.",
+        "when": "until 17 January 2027",
+        "where": "Instytut Przemysłów Kreatywnych, ul. Mińska 65",
+        "price": "from 89 zł"
+      },
+      "pl": {
+        "title": "Wystawa „Tilda Swinton — Ongoing”",
+        "desc": "Filmy, fotografie i instalacje o twórczej współpracy aktorki z reżyserami i artystami.",
+        "when": "do 17 stycznia 2027",
+        "where": "Instytut Przemysłów Kreatywnych, ul. Mińska 65",
+        "price": "od 89 zł"
+      },
+      "be": {
+        "title": "Выстава «Tilda Swinton — Ongoing»",
+        "desc": "Фільмы, фатаграфіі і інсталяцыі пра творчае супрацоўніцтва актрысы з рэжысёрамі і мастакамі.",
+        "when": "да 17 студзеня 2027",
+        "where": "Instytut Przemysłów Kreatywnych, ul. Mińska 65",
+        "price": "ад 89 zł"
+      },
+      "uk": {
+        "title": "Виставка «Tilda Swinton — Ongoing»",
+        "desc": "Фільми, фотографії та інсталяції про творчу співпрацю акторки з режисерами й художниками.",
+        "when": "до 17 січня 2027",
+        "where": "Instytut Przemysłów Kreatywnych, ul. Mińska 65",
+        "price": "від 89 zł"
+      },
+      "de": {
+        "title": "Ausstellung „Tilda Swinton — Ongoing“",
+        "desc": "Filme, Fotografien und Installationen über die kreativen Kooperationen der Schauspielerin mit Regisseuren und Künstlern.",
+        "when": "bis 17. Januar 2027",
+        "where": "Instytut Przemysłów Kreatywnych, ul. Mińska 65",
+        "price": "ab 89 zł"
       }
     },
     {
@@ -481,6 +1956,41 @@
         "when": "12–13 декабря, 12:00–17:00",
         "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
         "price": "вход свободный"
+      },
+      "en": {
+        "title": "Vintage Market in Praga",
+        "desc": "A fair of second-hand clothing, accessories, handmade items and vintage goods.",
+        "when": "12–13 December, 12:00–17:00",
+        "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
+        "price": "free entry"
+      },
+      "pl": {
+        "title": "Vintage Market na Pradze",
+        "desc": "Targ odzieży second-hand, dodatków, rękodzieła i rzeczy vintage.",
+        "when": "12–13 grudnia, 12:00–17:00",
+        "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
+        "price": "wstęp wolny"
+      },
+      "be": {
+        "title": "Vintage Market на Празе",
+        "desc": "Кірмаш вопраткі second-hand, аксесуараў, вырабаў ручной работы і вінтажных рэчаў.",
+        "when": "12–13 снежня, 12:00–17:00",
+        "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
+        "price": "уваход вольны"
+      },
+      "uk": {
+        "title": "Vintage Market на Празі",
+        "desc": "Ярмарок одягу second-hand, аксесуарів, виробів ручної роботи та вінтажних речей.",
+        "when": "12–13 грудня, 12:00–17:00",
+        "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
+        "price": "вхід вільний"
+      },
+      "de": {
+        "title": "Vintage Market in Praga",
+        "desc": "Markt für Second-Hand-Kleidung, Accessoires, Handgemachtes und Vintage-Stücke.",
+        "when": "12.–13. Dezember, 12:00–17:00",
+        "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
+        "price": "Eintritt frei"
       }
     },
     {
@@ -492,6 +2002,41 @@
         "when": "до 17 января 2027, вт–вс 10:00–20:00",
         "where": "SOHO ART CENTER, ul. Mińska 63",
         "price": "обычный 70 zł в будни, 80 zł в выходные"
+      },
+      "en": {
+        "title": "BODY WORLDS — PULSE exhibition",
+        "desc": "An expanded exhibition on how habits, stress and relationships affect health; now extended.",
+        "when": "until 17 January 2027, Tue–Sun 10:00–20:00",
+        "where": "SOHO ART CENTER, ul. Mińska 63",
+        "price": "regular 70 zł on weekdays, 80 zł at weekends"
+      },
+      "pl": {
+        "title": "Wystawa BODY WORLDS — PULSE",
+        "desc": "Rozszerzona wystawa o tym, jak nawyki, stres i relacje wpływają na zdrowie; przedłużona.",
+        "when": "do 17 stycznia 2027, wt–niedz 10:00–20:00",
+        "where": "SOHO ART CENTER, ul. Mińska 63",
+        "price": "normalny 70 zł w dni powszednie, 80 zł w weekendy"
+      },
+      "be": {
+        "title": "Выстава BODY WORLDS — PULSE",
+        "desc": "Пашыраная выстава пра тое, як звычкі, стрэс і адносіны ўплываюць на здароўе; падоўжана.",
+        "when": "да 17 студзеня 2027, аўт–нд 10:00–20:00",
+        "where": "SOHO ART CENTER, ul. Mińska 63",
+        "price": "звычайны 70 zł у будні, 80 zł у выхадныя"
+      },
+      "uk": {
+        "title": "Виставка BODY WORLDS — PULSE",
+        "desc": "Розширена виставка про те, як звички, стрес і стосунки впливають на здоров'я; продовжена.",
+        "when": "до 17 січня 2027, вт–нд 10:00–20:00",
+        "where": "SOHO ART CENTER, ul. Mińska 63",
+        "price": "звичайний 70 zł у будні, 80 zł у вихідні"
+      },
+      "de": {
+        "title": "Ausstellung BODY WORLDS — PULSE",
+        "desc": "Erweiterte Ausstellung darüber, wie Gewohnheiten, Stress und Beziehungen die Gesundheit beeinflussen; verlängert.",
+        "when": "bis 17. Januar 2027, Di–So 10:00–20:00",
+        "where": "SOHO ART CENTER, ul. Mińska 63",
+        "price": "regulär 70 zł werktags, 80 zł am Wochenende"
       }
     },
     {
@@ -503,7 +2048,49 @@
         "when": "пн–пт 8:00–21:00, сб–вс 8:00–19:30",
         "where": "Ośrodek Solec Aktywna Warszawa, ul. Solec 71",
         "price": "бесплатно"
+      },
+      "en": {
+        "title": "Free tennis wall",
+        "desc": "A free tennis practice wall at a sports centre where you can work on your strokes all year round.",
+        "when": "Mon–Fri 8:00–21:00, Sat–Sun 8:00–19:30",
+        "where": "Ośrodek Solec Aktywna Warszawa, ul. Solec 71",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Otwarta ścianka tenisowa",
+        "desc": "Bezpłatna ścianka tenisowa w ośrodku sportowym, gdzie przez cały rok można ćwiczyć uderzenia.",
+        "when": "pon–pt 8:00–21:00, sob–niedz 8:00–19:30",
+        "where": "Ośrodek Solec Aktywna Warszawa, ul. Solec 71",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Адкрытая тэнісная сценка",
+        "desc": "Бясплатная тэнісная сценка ў спорткомплексе, дзе круглы год можна адпрацоўваць удары.",
+        "when": "пн–пт 8:00–21:00, сб–нд 8:00–19:30",
+        "where": "Ośrodek Solec Aktywna Warszawa, ul. Solec 71",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Відкрита тенісна стінка",
+        "desc": "Безкоштовна тенісна стінка в спорткомплексі, де цілий рік можна відпрацьовувати удари.",
+        "when": "пн–пт 8:00–21:00, сб–нд 8:00–19:30",
+        "where": "Ośrodek Solec Aktywna Warszawa, ul. Solec 71",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Offene Tenniswand",
+        "desc": "Kostenlose Tenniswand im Sportzentrum, an der man das ganze Jahr Schläge üben kann.",
+        "when": "Mo–Fr 8:00–21:00, Sa–So 8:00–19:30",
+        "where": "Ośrodek Solec Aktywna Warszawa, ul. Solec 71",
+        "price": "kostenlos"
       }
     }
-  ]
+  ],
+  "published": {
+    "at": "2026-12-11T13:22:29.538Z",
+    "event_id": 28,
+    "ru_count": 45,
+    "verified": true,
+    "still_bad": []
+  }
 }
