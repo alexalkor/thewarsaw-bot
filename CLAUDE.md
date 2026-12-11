@@ -12,17 +12,19 @@ bot.
 1. **Source text** (Russian) for the week's events comes from `@thewarsawevents`
    — either a channel post (auto-ingested) or pasted directly by the admin.
 2. **Ingestion** happens at a `POST /events` endpoint (plus `POST /translate`
-   per language), protected by an `X-Secret` header. Two Friday scheduled
-   tasks do this: "The-Warsaw Events Collect (PC Chrome)" (11:00 Warsaw, reads
-   the-warsaw.pl in Alex's Chrome, hands the list off) and "The-Warsaw Weekly
-   Publish (cloud)" (runs on that hand-off, fallback 13:47 Warsaw; publishes the
-   the-warsaw list, then builds and publishes the top picks). The repo side is the `warsaw-events-update` skill
+   per language), protected by an `X-Secret` header. One Friday scheduled
+   task does all of it: "The-Warsaw Weekly Publish (cloud)" (11:00 Warsaw, one
+   retry 15 min later if the article isn't out yet): collects the the-warsaw
+   list from the WP API, publishes it, then builds and publishes the top picks.
+   No PC or Chrome is needed; anyone with the repo and the cloud environment can
+   run it. The repo side is the `warsaw-events-update` skill
    (`.claude/skills/warsaw-events-update/SKILL.md`), `tools/weekly.mjs` and one
    file per weekend in `data/weekly/` (see its README): "collect" writes the
    Russian facts, "publish" (fully cloud) translates, posts and verifies.
-   the-warsaw.pl sits behind a Cloudflare bot check, so collect can't run from
-   a cloud machine. It needs a browser the site lets through (Alex's Chrome) or
-   the site's permission. Cloud runs use the personal cloud environment
+   the-warsaw.pl pages sit behind a Cloudflare bot check, but its public WordPress
+   API (`www.the-warsaw.pl/wp-json/wp/v2/posts`) answers cloud machines (checked
+   11 Dec 2026), so collect can run fully in the cloud and picks the article by
+   weekend DATES, not title wording. Cloud runs use the personal cloud environment
    `thewarsaw-bot`, whose network proxy injects the Worker's `X-Secret`. Never
    put the secret in a task prompt.
 3. **Storage**: the event text + its per-language translations live in
@@ -114,9 +116,6 @@ is made on whether to delete it outright (see "To confirm later").
 ## To confirm later
 - Whether to delete the retired long-polling implementation outright, or
   keep it around as reference/fallback.
-- How "collect" reads the-warsaw.pl: Alex's Chrome (PC on Friday mornings),
-  permission from the-warsaw.pl to read it from the cloud, or a different
-  open source. The cloud can't pass its bot check (Nov 2026).
 - Whether this bot becomes an alkor.dev module (see `alexalkor/alkordev`
   repo's `modules/registry.md` — it's currently listed inconsistently there,
   once as "The-Warsaw Weekend Events Bot" (live) and once as "Telegram

@@ -9,7 +9,7 @@ The bot has two lists ("feeds"), each fed by one file in git per weekend:
 
 | Bot button | Feed | File | Filled by |
 |---|---|---|---|
-| 📋 The-Warsaw weekend list | `warsaw` | `data/weekly/<saturday>.json` | Phase 1 (needs Alex's Chrome) |
+| 📋 The-Warsaw weekend list | `warsaw` | `data/weekly/<saturday>.json` | Phase 1 (fully cloud, WP API) |
 | ⭐ Top picks this weekend | `picks` | `data/weekly/<saturday>.picks.json` | Phase P (fully cloud) |
 
 Phase 2 publishes either file. Format: `data/weekly/README.md`.
@@ -21,18 +21,25 @@ weekend's Saturday.
 Ask nothing: these run unattended. Work on `main` (`git pull --ff-only origin main`
 first), commit only `data/weekly/`, push to `main`.
 
-## Phase 1: collect (needs a browser that can open the-warsaw.pl)
+## Phase 1: collect (fully cloud, via the site's public WordPress API)
 
-the-warsaw.pl is behind a Cloudflare bot check. Do NOT try to get past it from
-the cloud (no fake user agents, stealth browsers or proxy services). Use only
-a source that serves the page normally (Alex's own Chrome via Claude in Chrome,
-or an access route the-warsaw.pl has agreed to). If the page shows a
-"Just a moment…" check, stop and report it.
+The site pages (`/`, `/feed/`, category pages) sit behind a Cloudflare bot check
+that the cloud can't pass. Do NOT try to get past it (no fake user agents,
+stealth browsers or proxy services). The public WordPress REST API on the
+`www` host is served normally to a plain `curl` (checked 11 Dec 2026), so use
+that. If it ever shows "Just a moment…" / 403, stop and report it, and do not work around it.
 
-1. Open https://www.the-warsaw.pl/category/wheretogo/ and find the newest article
-   titled like "Чем заняться (на этих)? выходных в Варшаве (<dates>)" whose dates
-   are the current or upcoming weekend. None → write nothing, report
+1. Find the article by DATES, not title wording (titles change: "Чем заняться на
+   этих выходных…" became "Куда пойти в Варшаве 11–13 декабря…"). Work out the
+   coming Fri–Sun (on Friday: today). Then list recent posts:
+   `curl -s "https://www.the-warsaw.pl/wp-json/wp/v2/posts?per_page=40&_fields=id,date,link,title,content"`
+   Pick the newest post whose title or text (a) mentions the Fri–Sun range
+   (e.g. "11–13 декабря", "11-13 декабря", "11 по 13 декабря", or the Saturday
+   with its month) and (b) reads as a weekend events list (many events, with
+   times/places), whatever the title says. Ignore single-event or news posts.
+   If none, wait 15 minutes and retry once; still none → write nothing, report
    "no article yet (checked <time>)", stop.
+   Read the article body from the same JSON (`content.rendered`, strip tags).
 2. If `data/weekly/<saturday>.json` already exists with the same `source.url`, stop:
    already collected.
 3. Read the article's events in order, stopping at the first of: "Посетить Kosmopark",
@@ -47,13 +54,10 @@ or an access route the-warsaw.pl has agreed to). If the page shows a
    ✨ light/immersive show · 🧠 science · 🎨 workshop · ⛵ sport · 🎠 family/kids ·
    🕺 party/dance · 🎆 holiday · 🚲 outdoor · 🍳 brunch · 🏃 run · ⚽ football ·
    🐾 pets · 📚 books — your judgment otherwise.
-5. `date_range.ru` = the dates in the title's parentheses (e.g. "13–15 ноября").
+5. `date_range.ru` = the weekend's dates (e.g. "13–15 ноября").
 6. `node tools/weekly.mjs validate <file> --ru-only` until OK, commit
    "Collect weekend events <date_range.ru>", push to main.
-7. If the Claude_Code_Remote tools are available, start the publish task now
-   (fire_trigger for the scheduled task named "The-Warsaw Weekly Publish (cloud)",
-   which publishes this list and then builds and publishes the top picks).
-   It also runs on its own schedule (Fridays 13:47 Warsaw) as a fallback.
+7. Go straight on to Phase 2 for this file (no hand-off between tasks any more).
 
 ## Phase P: picks from open sources (fully cloud)
 
