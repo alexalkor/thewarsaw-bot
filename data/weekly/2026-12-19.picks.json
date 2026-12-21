@@ -675,5 +675,12 @@
         "price": "Eintritt frei"
       }
     }
-  ]
+  ],
+  "published": {
+    "at": "2026-12-21T01:17:47.535Z",
+    "event_id": 7,
+    "ru_count": 14,
+    "verified": true,
+    "still_bad": []
+  }
 }
