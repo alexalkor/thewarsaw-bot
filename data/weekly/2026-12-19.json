@@ -1,0 +1,1537 @@
+{
+  "feed": "warsaw",
+  "weekend": "2026-12-19",
+  "date_range": {
+    "ru": "18–20 декабря",
+    "en": "December 18–20",
+    "pl": "18–20 grudnia",
+    "uk": "18–20 грудня",
+    "be": "18–20 снежня",
+    "de": "18.–20. Dezember"
+  },
+  "source": {
+    "url": "https://www.the-warsaw.pl/194596/chem-zanjatsja-na-jetih-vyhodnyh-v-varshave-18-20-dekabrja/",
+    "title": "Чем заняться на этих выходных в Варшаве (18–20 декабря)",
+    "collected_at": "2026-12-18T15:05:00Z"
+  },
+  "events": [
+    {
+      "emoji": "🛍",
+      "paid": false,
+      "ru": {
+        "title": "Ярмарка подарков Christmas Gifts & more",
+        "desc": "Под одной крышей в центре десятки участников: авторский дизайн, мода, косметика, нишевая парфюмерия и винтаж, плюс горячие напитки.",
+        "when": "19 декабря 10:00–20:00, 20 декабря 12:00–18:00",
+        "where": "Mysia 3, 3-й этаж",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Christmas Gifts & more fair",
+        "desc": "Dozens of sellers under one roof in the centre: designer goods, fashion, cosmetics, niche perfumes and vintage, plus hot drinks.",
+        "when": "19 December 10:00–20:00, 20 December 12:00–18:00",
+        "where": "Mysia 3, 3rd floor",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Kiermasz Christmas Gifts & more",
+        "desc": "Dziesiątki wystawców pod jednym dachem w centrum: autorski design, moda, kosmetyki, niszowe perfumy i vintage, do tego ciepłe napoje.",
+        "when": "19 grudnia 10:00–20:00, 20 grudnia 12:00–18:00",
+        "where": "Mysia 3, 3. piętro",
+        "price": "wstęp wolny"
+      },
+      "uk": {
+        "title": "Ярмарок подарунків Christmas Gifts & more",
+        "desc": "Десятки учасників під одним дахом у центрі: авторський дизайн, мода, косметика, нішеві парфуми й вінтаж, а ще гарячі напої.",
+        "when": "19 грудня 10:00–20:00, 20 грудня 12:00–18:00",
+        "where": "Mysia 3, 3-й поверх",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Кірмаш падарункаў Christmas Gifts & more",
+        "desc": "Дзясяткі ўдзельнікаў пад адным дахам у цэнтры: аўтарскі дызайн, мода, касметыка, нішавая парфумерыя і вінтаж, а яшчэ гарачыя напоі.",
+        "when": "19 снежня 10:00–20:00, 20 снежня 12:00–18:00",
+        "where": "Mysia 3, 3-і паверх",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Geschenkemarkt Christmas Gifts & more",
+        "desc": "Dutzende Aussteller unter einem Dach im Zentrum: Designerstücke, Mode, Kosmetik, Nischendüfte und Vintage, dazu heiße Getränke.",
+        "when": "am 19. Dezember 10:00–20:00, am 20. Dezember 12:00–18:00",
+        "where": "Mysia 3, 3. Stock",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🎨",
+      "paid": true,
+      "ru": {
+        "title": "Варажба на Каляды: женский круг",
+        "desc": "Спокойная йога, гадание на метафорических картах и чаепитие: вечер, чтобы загадать желания и наметить планы на год.",
+        "when": "20 декабря, 16:00–19:30",
+        "where": "Hożaspace, ul. Hoża 70",
+        "price": "180 zł, регистрация в Instagram организаторов"
+      },
+      "en": {
+        "title": "Varazhba for Kalady: women's circle",
+        "desc": "Gentle yoga, metaphorical-card fortune telling and tea: an evening for making wishes and planning the year.",
+        "when": "20 December, 16:00–19:30",
+        "where": "Hożaspace, ul. Hoża 70",
+        "price": "180 zł, registration via the organisers' Instagram"
+      },
+      "pl": {
+        "title": "Wróżby na Kolady: kobiecy krąg",
+        "desc": "Łagodna joga, wróżenie z kart metaforycznych i herbata: wieczór na życzenia i plany na nowy rok.",
+        "when": "20 grudnia, 16:00–19:30",
+        "where": "Hożaspace, ul. Hoża 70",
+        "price": "180 zł, zapisy przez Instagram organizatorek"
+      },
+      "uk": {
+        "title": "Ворожба на Коляди: жіноче коло",
+        "desc": "Спокійна йога, ворожіння на метафоричних картах і чаювання: вечір, щоб загадати бажання й намітити плани на рік.",
+        "when": "20 грудня, 16:00–19:30",
+        "where": "Hożaspace, ul. Hoża 70",
+        "price": "180 zł, реєстрація в Instagram організаторок"
+      },
+      "be": {
+        "title": "Варажба на Каляды: жаночае кола",
+        "desc": "Спакойная ёга, варажба на метафарычных картах і гарбата: вечар, каб загадаць жаданні і намеціць планы на год.",
+        "when": "20 снежня, 16:00–19:30",
+        "where": "Hożaspace, ul. Hoża 70",
+        "price": "180 zł, рэгістрацыя ў Instagram арганізатарак"
+      },
+      "de": {
+        "title": "Wahrsagen zu Koljada: Frauenkreis",
+        "desc": "Sanftes Yoga, Wahrsagen mit Metapherkarten und Tee: ein Abend für Wünsche und Pläne fürs neue Jahr.",
+        "when": "am 20. Dezember, 16:00–19:30",
+        "where": "Hożaspace, ul. Hoża 70",
+        "price": "180 zł, Anmeldung über Instagram der Veranstalterinnen"
+      }
+    },
+    {
+      "emoji": "🛍",
+      "paid": false,
+      "ru": {
+        "title": "Biełaruski pop up",
+        "desc": "Маркет беларуских брендов и художников: одежда, украшения, керамика и предметы декора.",
+        "when": "воскресенье, 20 декабря",
+        "where": "Warecka 4/6",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Biełaruski pop up",
+        "desc": "A market of Belarusian brands and artists: clothing, jewellery, ceramics and home decor.",
+        "when": "Sunday, 20 December",
+        "where": "Warecka 4/6",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Biełaruski pop up",
+        "desc": "Targi białoruskich marek i artystów: odzież, biżuteria, ceramika i dekoracje.",
+        "when": "niedziela, 20 grudnia",
+        "where": "Warecka 4/6",
+        "price": "wstęp wolny"
+      },
+      "uk": {
+        "title": "Biełaruski pop up",
+        "desc": "Маркет білоруських брендів і художників: одяг, прикраси, кераміка та декор.",
+        "when": "неділя, 20 грудня",
+        "where": "Warecka 4/6",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Biełaruski pop up",
+        "desc": "Маркет беларускіх брэндаў і мастакоў: адзенне, упрыгажэнні, кераміка і дэкор.",
+        "when": "нядзеля, 20 снежня",
+        "where": "Warecka 4/6",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Biełaruski pop up",
+        "desc": "Markt belarussischer Marken und Künstler: Kleidung, Schmuck, Keramik und Deko.",
+        "when": "Sonntag, 20. Dezember",
+        "where": "Warecka 4/6",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🎤",
+      "paid": true,
+      "ru": {
+        "title": "Жёсткий стендап",
+        "desc": "Пятеро комиков выходят с жёсткими шутками на взрослые темы; для чувствительных зрителей не подойдёт.",
+        "when": "суббота, 19 декабря, 19:00",
+        "where": "Stand up lokal, Noakowskiego 16",
+        "price": "от 60 zł"
+      },
+      "en": {
+        "title": "Hard stand-up",
+        "desc": "Five comedians bring edgy jokes on adult topics; not for sensitive audiences.",
+        "when": "Saturday, 19 December, 19:00",
+        "where": "Stand up lokal, Noakowskiego 16",
+        "price": "from 60 zł"
+      },
+      "pl": {
+        "title": "Ostry stand-up",
+        "desc": "Pięciu komików z ostrymi żartami na tematy dla dorosłych; nie dla wrażliwych.",
+        "when": "sobota, 19 grudnia, 19:00",
+        "where": "Stand up lokal, Noakowskiego 16",
+        "price": "od 60 zł"
+      },
+      "uk": {
+        "title": "Жорсткий стендап",
+        "desc": "П'ятеро коміків із жорсткими жартами на дорослі теми; чутливим глядачам не підійде.",
+        "when": "субота, 19 грудня, 19:00",
+        "where": "Stand up lokal, Noakowskiego 16",
+        "price": "від 60 zł"
+      },
+      "be": {
+        "title": "Жорсткі стэндап",
+        "desc": "Пяцёра комікаў з жорсткімі жартамі на дарослыя тэмы; адчувальным гледачам не падыдзе.",
+        "when": "субота, 19 снежня, 19:00",
+        "where": "Stand up lokal, Noakowskiego 16",
+        "price": "ад 60 zł"
+      },
+      "de": {
+        "title": "Harter Stand-up",
+        "desc": "Fünf Comedians mit derben Witzen zu Erwachsenenthemen; nichts für Zartbesaitete.",
+        "when": "Samstag, 19. Dezember, 19:00",
+        "where": "Stand up lokal, Noakowskiego 16",
+        "price": "ab 60 zł"
+      }
+    },
+    {
+      "emoji": "🎤",
+      "paid": true,
+      "ru": {
+        "title": "Шоу свиданий вслепую",
+        "desc": "Комики Макс Коновал и Саша Калинкин на сцене помогают участникам найти пару.",
+        "when": "воскресенье, 20 декабря, 17:00",
+        "where": "Stand up lokal, Noakowskiego 16",
+        "price": "от 65 zł"
+      },
+      "en": {
+        "title": "Blind date show",
+        "desc": "Comedians Maks Konoval and Sasha Kalinkin help participants find a match on stage.",
+        "when": "Sunday, 20 December, 17:00",
+        "where": "Stand up lokal, Noakowskiego 16",
+        "price": "from 65 zł"
+      },
+      "pl": {
+        "title": "Show randek w ciemno",
+        "desc": "Komicy Maks Konował i Sasza Kalinkin pomagają uczestnikom znaleźć parę na scenie.",
+        "when": "niedziela, 20 grudnia, 17:00",
+        "where": "Stand up lokal, Noakowskiego 16",
+        "price": "od 65 zł"
+      },
+      "uk": {
+        "title": "Шоу побачень наосліп",
+        "desc": "Коміки Макс Коновал і Саша Калінкін на сцені допомагають учасникам знайти пару.",
+        "when": "неділя, 20 грудня, 17:00",
+        "where": "Stand up lokal, Noakowskiego 16",
+        "price": "від 65 zł"
+      },
+      "be": {
+        "title": "Шоу спатканняў усляпую",
+        "desc": "Комікі Макс Кановал і Саша Калінкін на сцэне дапамагаюць удзельнікам знайсці пару.",
+        "when": "нядзеля, 20 снежня, 17:00",
+        "where": "Stand up lokal, Noakowskiego 16",
+        "price": "ад 65 zł"
+      },
+      "de": {
+        "title": "Blind-Date-Show",
+        "desc": "Die Comedians Maks Konowal und Sascha Kalinkin helfen Teilnehmenden auf der Bühne, ein Match zu finden.",
+        "when": "Sonntag, 20. Dezember, 17:00",
+        "where": "Stand up lokal, Noakowskiego 16",
+        "price": "ab 65 zł"
+      }
+    },
+    {
+      "emoji": "✨",
+      "paid": true,
+      "ru": {
+        "title": "Winter Wonder Warsaw: световой парк",
+        "desc": "Двухкилометровый маршрут с 14 тематическими зонами и сотнями светящихся фигур, включая динозавров в натуральную величину. Онлайн билеты дешевле.",
+        "when": "ежедневно кроме понедельника, 16:00–22:00",
+        "where": "Fort Wola 22",
+        "price": "48 zł онлайн (55 zł в кассе), льготный 36 zł, семейный от 119 zł"
+      },
+      "en": {
+        "title": "Winter Wonder Warsaw light park",
+        "desc": "A 2-km route with 14 themed zones and hundreds of glowing figures, including life-size dinosaurs. Tickets are cheaper online.",
+        "when": "daily except Monday, 16:00–22:00",
+        "where": "Fort Wola 22",
+        "price": "48 zł online (55 zł at the box office), reduced 36 zł, family from 119 zł"
+      },
+      "pl": {
+        "title": "Park iluminacji Winter Wonder Warsaw",
+        "desc": "Dwukilometrowa trasa z 14 strefami tematycznymi i setkami świecących figur, w tym dinozaurami naturalnej wielkości. Bilety online są tańsze.",
+        "when": "codziennie oprócz poniedziałku, 16:00–22:00",
+        "where": "Fort Wola 22",
+        "price": "48 zł online (55 zł w kasie), ulgowy 36 zł, rodzinny od 119 zł"
+      },
+      "uk": {
+        "title": "Winter Wonder Warsaw: світловий парк",
+        "desc": "Двокілометровий маршрут із 14 тематичними зонами та сотнями світних фігур, зокрема динозаврами в натуральну величину. Онлайн квитки дешевші.",
+        "when": "щодня, крім понеділка, 16:00–22:00",
+        "where": "Fort Wola 22",
+        "price": "48 zł онлайн (55 zł у касі), пільговий 36 zł, сімейний від 119 zł"
+      },
+      "be": {
+        "title": "Winter Wonder Warsaw: светлавы парк",
+        "desc": "Двухкіламетровы маршрут з 14 тэматычнымі зонамі і сотнямі фігур, што свецяцца, у тым ліку дыназаўрамі ў натуральную велічыню. Анлайн квіткі танней.",
+        "when": "штодня, акрамя панядзелка, 16:00–22:00",
+        "where": "Fort Wola 22",
+        "price": "48 zł анлайн (55 zł у касе), льготны 36 zł, сямейны ад 119 zł"
+      },
+      "de": {
+        "title": "Lichterpark Winter Wonder Warsaw",
+        "desc": "Ein 2 km langer Rundweg mit 14 Themenzonen und Hunderten leuchtender Figuren, darunter lebensgroße Dinosaurier. Online-Tickets sind günstiger.",
+        "when": "täglich außer montags, 16:00–22:00",
+        "where": "Fort Wola 22",
+        "price": "48 zł online (55 zł an der Kasse), ermäßigt 36 zł, Familie ab 119 zł"
+      }
+    },
+    {
+      "emoji": "🛍",
+      "paid": false,
+      "ru": {
+        "title": "Rizdvo Market: украинская рождественская ярмарка",
+        "desc": "Благотворительная ярмарка украинской общины: рукоделие, вареники, пряники, мастер-классы для детей и колядки. Сборы пойдут на подарки детям у линии фронта.",
+        "when": "воскресенье, 20 декабря, 12:00–18:00",
+        "where": "Dom Towarowy Braci Jabłkowskich, ul. Bracka 25",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Rizdvo Market: Ukrainian Christmas fair",
+        "desc": "A charity fair of the Ukrainian community: handicrafts, varenyky, gingerbread, kids' workshops and carols. Proceeds buy gifts for children near the front line.",
+        "when": "Sunday, 20 December, 12:00–18:00",
+        "where": "Dom Towarowy Braci Jabłkowskich, ul. Bracka 25",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Rizdvo Market: ukraiński jarmark świąteczny",
+        "desc": "Charytatywny jarmark ukraińskiej społeczności: rękodzieło, pierogi, pierniki, warsztaty dla dzieci i kolędy. Dochód na prezenty dla dzieci przy linii frontu.",
+        "when": "niedziela, 20 grudnia, 12:00–18:00",
+        "where": "Dom Towarowy Braci Jabłkowskich, ul. Bracka 25",
+        "price": "wstęp wolny"
+      },
+      "uk": {
+        "title": "Rizdvo Market: український різдвяний ярмарок",
+        "desc": "Благодійний ярмарок української громади: рукоділля, вареники, пряники, майстер-класи для дітей і колядки. Кошти підуть на подарунки дітям біля лінії фронту.",
+        "when": "неділя, 20 грудня, 12:00–18:00",
+        "where": "Dom Towarowy Braci Jabłkowskich, ul. Bracka 25",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Rizdvo Market: украінскі калядны кірмаш",
+        "desc": "Дабрачынны кірмаш украінскай супольнасці: рукадзелле, варэнікі, пернікі, майстар-класы для дзяцей і калядкі. Сабранае пойдзе на падарункі дзецям каля лініі фронту.",
+        "when": "нядзеля, 20 снежня, 12:00–18:00",
+        "where": "Dom Towarowy Braci Jabłkowskich, ul. Bracka 25",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Rizdvo Market: ukrainischer Weihnachtsmarkt",
+        "desc": "Wohltätigkeitsmarkt der ukrainischen Gemeinde: Handwerk, Wareniki, Lebkuchen, Kinderworkshops und Weihnachtslieder. Der Erlös finanziert Geschenke für Kinder nahe der Front.",
+        "when": "Sonntag, 20. Dezember, 12:00–18:00",
+        "where": "Dom Towarowy Braci Jabłkowskich, ul. Bracka 25",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🎤",
+      "paid": true,
+      "ru": {
+        "title": "Анастасия Рыдлевская: альбом Alchemia",
+        "desc": "Беларуская певица представляет четвёртый альбом: мрачная электроника, трип-хоп и фольклор с масками и визуальным перформансом.",
+        "when": "воскресенье, 20 декабря, 20:00 (двери 19:00)",
+        "where": "Klub MECHANIK, ul. Ludwika Narbutta 87",
+        "price": "от 72 zł"
+      },
+      "en": {
+        "title": "Anastasia Rydlevskaya: Alchemia album",
+        "desc": "The Belarusian singer presents her fourth album: dark electronica, trip-hop and folk, with masks and a visual performance.",
+        "when": "Sunday, 20 December, 20:00 (doors 19:00)",
+        "where": "Klub MECHANIK, ul. Ludwika Narbutta 87",
+        "price": "from 72 zł"
+      },
+      "pl": {
+        "title": "Anastasia Rydlevskaya: album Alchemia",
+        "desc": "Białoruska wokalistka prezentuje czwarty album: mroczna elektronika, trip-hop i folk, z maskami i performansem wizualnym.",
+        "when": "niedziela, 20 grudnia, 20:00 (drzwi 19:00)",
+        "where": "Klub MECHANIK, ul. Ludwika Narbutta 87",
+        "price": "od 72 zł"
+      },
+      "uk": {
+        "title": "Анастасія Ридлевська: альбом Alchemia",
+        "desc": "Білоруська співачка презентує четвертий альбом: похмура електроніка, тріп-хоп і фольклор, з масками й візуальним перформансом.",
+        "when": "неділя, 20 грудня, 20:00 (двері 19:00)",
+        "where": "Klub MECHANIK, ul. Ludwika Narbutta 87",
+        "price": "від 72 zł"
+      },
+      "be": {
+        "title": "Анастасія Рыдлеўская: альбом Alchemia",
+        "desc": "Беларуская спявачка прэзентуе чацвёрты альбом: змрочная электроніка, трып-хоп і фальклор, з маскамі і візуальным перформансам.",
+        "when": "нядзеля, 20 снежня, 20:00 (дзверы 19:00)",
+        "where": "Klub MECHANIK, ul. Ludwika Narbutta 87",
+        "price": "ад 72 zł"
+      },
+      "de": {
+        "title": "Anastasia Rydlevskaya: Album Alchemia",
+        "desc": "Die belarussische Sängerin stellt ihr viertes Album vor: düstere Elektronik, Trip-Hop und Folk, mit Masken und visueller Performance.",
+        "when": "Sonntag, 20. Dezember, 20:00 (Einlass 19:00)",
+        "where": "Klub MECHANIK, ul. Ludwika Narbutta 87",
+        "price": "ab 72 zł"
+      }
+    },
+    {
+      "emoji": "🛍",
+      "paid": false,
+      "ru": {
+        "title": "Зимняя арт-ярмарка в поддержку Украины",
+        "desc": "Местные художники и мастера продают свои работы; выручка поддерживает зимний сбор для украинских военных.",
+        "when": "суббота, 19 декабря, 11:00–17:00",
+        "where": "Plan B, al. Wyzwolenia 18",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Winter art fair for Ukraine",
+        "desc": "Local artists and makers sell their work; proceeds support a winter fundraiser for Ukrainian soldiers.",
+        "when": "Saturday, 19 December, 11:00–17:00",
+        "where": "Plan B, al. Wyzwolenia 18",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Zimowy jarmark sztuki dla Ukrainy",
+        "desc": "Lokalni artyści i rękodzielnicy sprzedają swoje prace; dochód wspiera zimową zbiórkę dla ukraińskich żołnierzy.",
+        "when": "sobota, 19 grudnia, 11:00–17:00",
+        "where": "Plan B, al. Wyzwolenia 18",
+        "price": "wstęp wolny"
+      },
+      "uk": {
+        "title": "Зимовий арт-ярмарок на підтримку України",
+        "desc": "Місцеві художники й майстри продають свої роботи; виторг підтримує зимовий збір для українських військових.",
+        "when": "субота, 19 грудня, 11:00–17:00",
+        "where": "Plan B, al. Wyzwolenia 18",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Зімовы арт-кірмаш у падтрымку Украіны",
+        "desc": "Мясцовыя мастакі і майстры прадаюць свае работы; выручка падтрымлівае зімовы збор для ўкраінскіх вайскоўцаў.",
+        "when": "субота, 19 снежня, 11:00–17:00",
+        "where": "Plan B, al. Wyzwolenia 18",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Winterlicher Kunstmarkt für die Ukraine",
+        "desc": "Lokale Künstler und Kunsthandwerker verkaufen ihre Arbeiten; der Erlös unterstützt eine Winter-Spendenaktion für ukrainische Soldaten.",
+        "when": "Samstag, 19. Dezember, 11:00–17:00",
+        "where": "Plan B, al. Wyzwolenia 18",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🎤",
+      "paid": true,
+      "ru": {
+        "title": "kmitansambl: презентация альбома",
+        "desc": "Беларуская группа играет новый альбом «сонца над пастарункам» в полном электрическом составе, на разогреве Lubber Louie.",
+        "when": "пятница, 18 декабря, 18:00",
+        "where": "Beer Station Żurawia, ul. Żurawia 22",
+        "price": "50 zł"
+      },
+      "en": {
+        "title": "kmitansambl: album launch",
+        "desc": "The Belarusian band plays its new album \"sonca nad pastarunkam\" as a full electric line-up, with Lubber Louie opening.",
+        "when": "Friday, 18 December, 18:00",
+        "where": "Beer Station Żurawia, ul. Żurawia 22",
+        "price": "50 zł"
+      },
+      "pl": {
+        "title": "kmitansambl: premiera albumu",
+        "desc": "Białoruski zespół gra nowy album „sonca nad pastarunkam” w pełnym elektrycznym składzie, przed nimi Lubber Louie.",
+        "when": "piątek, 18 grudnia, 18:00",
+        "where": "Beer Station Żurawia, ul. Żurawia 22",
+        "price": "50 zł"
+      },
+      "uk": {
+        "title": "kmitansambl: презентація альбому",
+        "desc": "Білоруський гурт грає новий альбом «сонца над пастарункам» у повному електричному складі, на розігріві Lubber Louie.",
+        "when": "п'ятниця, 18 грудня, 18:00",
+        "where": "Beer Station Żurawia, ul. Żurawia 22",
+        "price": "50 zł"
+      },
+      "be": {
+        "title": "kmitansambl: прэзентацыя альбома",
+        "desc": "Беларускі гурт грае новы альбом «сонца над пастарункам» у поўным электрычным складзе, на разагрэве Lubber Louie.",
+        "when": "пятніца, 18 снежня, 18:00",
+        "where": "Beer Station Żurawia, ul. Żurawia 22",
+        "price": "50 zł"
+      },
+      "de": {
+        "title": "kmitansambl: Albumpräsentation",
+        "desc": "Die belarussische Band spielt ihr neues Album „sonca nad pastarunkam“ in voller elektrischer Besetzung, Vorband Lubber Louie.",
+        "when": "Freitag, 18. Dezember, 18:00",
+        "where": "Beer Station Żurawia, ul. Żurawia 22",
+        "price": "50 zł"
+      }
+    },
+    {
+      "emoji": "🎬",
+      "paid": false,
+      "ru": {
+        "title": "Премьера фильма TVARY",
+        "desc": "Документальное интервью с беларуским музыкантом и поэтом Уладзе Ланкевичем о литературе, музыке и жизни.",
+        "when": "суббота, 19 декабря, 15:00",
+        "where": "Klubojadalnia Młodsza Siostra, ul. Dobra 14/16",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "TVARY film premiere",
+        "desc": "A documentary interview with Belarusian musician and poet Uladzia Lankevich about literature, music and life.",
+        "when": "Saturday, 19 December, 15:00",
+        "where": "Klubojadalnia Młodsza Siostra, ul. Dobra 14/16",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Premiera filmu TVARY",
+        "desc": "Dokumentalny wywiad z białoruskim muzykiem i poetą Uładzią Łankiewiczem o literaturze, muzyce i życiu.",
+        "when": "sobota, 19 grudnia, 15:00",
+        "where": "Klubojadalnia Młodsza Siostra, ul. Dobra 14/16",
+        "price": "wstęp wolny"
+      },
+      "uk": {
+        "title": "Прем'єра фільму TVARY",
+        "desc": "Документальне інтерв'ю з білоруським музикантом і поетом Уладзею Ланкевичем про літературу, музику й життя.",
+        "when": "субота, 19 грудня, 15:00",
+        "where": "Klubojadalnia Młodsza Siostra, ul. Dobra 14/16",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Прэм'ера фільма TVARY",
+        "desc": "Дакументальнае інтэрв'ю з беларускім музыкам і паэтам Уладзем Ланкевічам пра літаратуру, музыку і жыццё.",
+        "when": "субота, 19 снежня, 15:00",
+        "where": "Klubojadalnia Młodsza Siostra, ul. Dobra 14/16",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Filmpremiere TVARY",
+        "desc": "Ein dokumentarisches Interview mit dem belarussischen Musiker und Dichter Uladzia Lankewitsch über Literatur, Musik und Leben.",
+        "when": "Samstag, 19. Dezember, 15:00",
+        "where": "Klubojadalnia Młodsza Siostra, ul. Dobra 14/16",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🎆",
+      "paid": false,
+      "ru": {
+        "title": "Город раздаёт деревянные ёлочные игрушки",
+        "desc": "21 тысяча бесплатных подвесок с Сиренкой и Королевским замком разложена на афишных тумбах по всему городу.",
+        "when": "суббота и воскресенье, с 10:00",
+        "where": "афишные тумбы: Jerozolimskie/Pankiewicza, Marszałkowska/Wspólna, pl. Wilsona, rondo Waszyngtona и др.",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "The city gives away wooden Christmas ornaments",
+        "desc": "21,000 free ornaments with the Mermaid and the Royal Castle are left on advertising columns across the city.",
+        "when": "Saturday and Sunday, from 10:00",
+        "where": "advertising columns: Jerozolimskie/Pankiewicza, Marszałkowska/Wspólna, pl. Wilsona, rondo Waszyngtona and more",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Miasto rozdaje drewniane bombki",
+        "desc": "21 tysięcy darmowych zawieszek z Syrenką i Zamkiem Królewskim czeka na słupach ogłoszeniowych w całym mieście.",
+        "when": "sobota i niedziela, od 10:00",
+        "where": "słupy ogłoszeniowe: Jerozolimskie/Pankiewicza, Marszałkowska/Wspólna, pl. Wilsona, rondo Waszyngtona i inne",
+        "price": "za darmo"
+      },
+      "uk": {
+        "title": "Місто роздає дерев'яні ялинкові іграшки",
+        "desc": "21 тисяча безкоштовних підвісок із Сиренкою та Королівським замком лежить на афішних тумбах по всьому місту.",
+        "when": "субота й неділя, з 10:00",
+        "where": "афішні тумби: Jerozolimskie/Pankiewicza, Marszałkowska/Wspólna, pl. Wilsona, rondo Waszyngtona та інші",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Горад раздае драўляныя ялінкавыя цацкі",
+        "desc": "21 тысяча бясплатных падвесак з Сірэнкай і Каралеўскім замкам ляжыць на афішных тумбах па ўсім горадзе.",
+        "when": "субота і нядзеля, з 10:00",
+        "where": "афішныя тумбы: Jerozolimskie/Pankiewicza, Marszałkowska/Wspólna, pl. Wilsona, rondo Waszyngtona і іншыя",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Die Stadt verschenkt Christbaumschmuck aus Holz",
+        "desc": "21.000 kostenlose Anhänger mit Meerjungfrau und Königsschloss liegen an Litfaßsäulen in der ganzen Stadt.",
+        "when": "Samstag und Sonntag, ab 10:00",
+        "where": "Litfaßsäulen: Jerozolimskie/Pankiewicza, Marszałkowska/Wspólna, pl. Wilsona, rondo Waszyngtona u. a.",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🛍",
+      "paid": true,
+      "ru": {
+        "title": "Świąteczne Targi Wzory",
+        "desc": "Больше 240 мастеров со всей Польши: керамика, стекло, украшения, одежда, иллюстрации, свечи и деликатесы; для детей бесплатная творческая зона.",
+        "when": "суббота 11:00–19:00, воскресенье 11:00–18:00",
+        "where": "Pałac Kultury i Nauki, pl. Defilad 1",
+        "price": "20 zł, до 15 лет бесплатно"
+      },
+      "en": {
+        "title": "Świąteczne Targi Wzory",
+        "desc": "Over 240 makers from all over Poland: ceramics, glass, jewellery, clothing, illustrations, candles and delicacies; a free creative zone for kids.",
+        "when": "Saturday 11:00–19:00, Sunday 11:00–18:00",
+        "where": "Pałac Kultury i Nauki, pl. Defilad 1",
+        "price": "20 zł, under 15 free"
+      },
+      "pl": {
+        "title": "Świąteczne Targi Wzory",
+        "desc": "Ponad 240 twórców z całej Polski: ceramika, szkło, biżuteria, odzież, ilustracje, świece i przysmaki; bezpłatna strefa kreatywna dla dzieci.",
+        "when": "sobota 11:00–19:00, niedziela 11:00–18:00",
+        "where": "Pałac Kultury i Nauki, pl. Defilad 1",
+        "price": "20 zł, do 15 lat za darmo"
+      },
+      "uk": {
+        "title": "Świąteczne Targi Wzory",
+        "desc": "Понад 240 майстрів з усієї Польщі: кераміка, скло, прикраси, одяг, ілюстрації, свічки й делікатеси; для дітей безкоштовна творча зона.",
+        "when": "субота 11:00–19:00, неділя 11:00–18:00",
+        "where": "Pałac Kultury i Nauki, pl. Defilad 1",
+        "price": "20 zł, до 15 років безкоштовно"
+      },
+      "be": {
+        "title": "Świąteczne Targi Wzory",
+        "desc": "Больш за 240 майстроў з усёй Польшчы: кераміка, шкло, упрыгажэнні, адзенне, ілюстрацыі, свечкі і дэлікатэсы; для дзяцей бясплатная творчая зона.",
+        "when": "субота 11:00–19:00, нядзеля 11:00–18:00",
+        "where": "Pałac Kultury i Nauki, pl. Defilad 1",
+        "price": "20 zł, да 15 гадоў бясплатна"
+      },
+      "de": {
+        "title": "Świąteczne Targi Wzory",
+        "desc": "Über 240 Kunsthandwerker aus ganz Polen: Keramik, Glas, Schmuck, Kleidung, Illustrationen, Kerzen und Delikatessen; kostenlose Kreativzone für Kinder.",
+        "when": "Samstag 11:00–19:00, Sonntag 11:00–18:00",
+        "where": "Pałac Kultury i Nauki, pl. Defilad 1",
+        "price": "20 zł, unter 15 Jahren frei"
+      }
+    },
+    {
+      "emoji": "🛍",
+      "paid": false,
+      "ru": {
+        "title": "Świąteczne Targi Sploty",
+        "desc": "Локальные марки и винтажные бутики: ручная работа, дизайн и секонд-хенд. Можно с собакой.",
+        "when": "17–20 декабря, 10:00–20:00",
+        "where": "Fabryka Norblina, ul. Żelazna 51/53",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Świąteczne Targi Sploty",
+        "desc": "Local brands and vintage boutiques: handmade goods, design and second-hand. Dogs welcome.",
+        "when": "17–20 December, 10:00–20:00",
+        "where": "Fabryka Norblina, ul. Żelazna 51/53",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Świąteczne Targi Sploty",
+        "desc": "Lokalne marki i butiki vintage: rękodzieło, design i second-hand. Psy mile widziane.",
+        "when": "17–20 grudnia, 10:00–20:00",
+        "where": "Fabryka Norblina, ul. Żelazna 51/53",
+        "price": "wstęp wolny"
+      },
+      "uk": {
+        "title": "Świąteczne Targi Sploty",
+        "desc": "Локальні марки й вінтажні бутики: ручна робота, дизайн і секонд-хенд. Можна із собакою.",
+        "when": "17–20 грудня, 10:00–20:00",
+        "where": "Fabryka Norblina, ul. Żelazna 51/53",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Świąteczne Targi Sploty",
+        "desc": "Лакальныя маркі і вінтажныя буцікі: ручная праца, дызайн і секанд-хэнд. Можна з сабакам.",
+        "when": "17–20 снежня, 10:00–20:00",
+        "where": "Fabryka Norblina, ul. Żelazna 51/53",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Świąteczne Targi Sploty",
+        "desc": "Lokale Marken und Vintage-Boutiquen: Handgemachtes, Design und Secondhand. Hunde willkommen.",
+        "when": "17.–20. Dezember, 10:00–20:00",
+        "where": "Fabryka Norblina, ul. Żelazna 51/53",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🎠",
+      "paid": false,
+      "ru": {
+        "title": "Детский спектакль «Калядныя цуды Максіма Багдановіча»",
+        "desc": "Сказка-игра по стихам Богдановича о волшебной стране Короля Ужей, для детей от 3 лет.",
+        "when": "воскресенье, 20 декабря, 11:00",
+        "where": "беларуская крама «Вырай», al. Armii Ludowej 12",
+        "price": "бесплатно, донаты приветствуются"
+      },
+      "en": {
+        "title": "Kids' play \"Kalyadnyya tsudy Maksima Bahdanovicha\"",
+        "desc": "An interactive fairy tale based on Bahdanovich's poems about the magical land of the Snake King, for children aged 3+.",
+        "when": "Sunday, 20 December, 11:00",
+        "where": "Belarusian shop \"Vyray\", al. Armii Ludowej 12",
+        "price": "free, donations welcome"
+      },
+      "pl": {
+        "title": "Spektakl dla dzieci „Kaladnyja cudy Maksima Bahdanowicza”",
+        "desc": "Bajka-zabawa na motywach wierszy Bahdanowicza o czarodziejskiej krainie Króla Węży, dla dzieci od 3 lat.",
+        "when": "niedziela, 20 grudnia, 11:00",
+        "where": "białoruski sklep „Wyraj”, al. Armii Ludowej 12",
+        "price": "wstęp wolny, datki mile widziane"
+      },
+      "uk": {
+        "title": "Дитяча вистава «Калядныя цуды Максіма Багдановіча»",
+        "desc": "Казка-гра за віршами Богдановича про чарівну країну Короля Вужів, для дітей від 3 років.",
+        "when": "неділя, 20 грудня, 11:00",
+        "where": "білоруська крамниця «Вирай», al. Armii Ludowej 12",
+        "price": "безкоштовно, донати вітаються"
+      },
+      "be": {
+        "title": "Дзіцячы спектакль «Калядныя цуды Максіма Багдановіча»",
+        "desc": "Казка-гульня паводле вершаў Багдановіча пра чароўную краіну Караля Вужоў, для дзяцей ад 3 гадоў.",
+        "when": "нядзеля, 20 снежня, 11:00",
+        "where": "беларуская крама «Вырай», al. Armii Ludowej 12",
+        "price": "бясплатна, данаты вітаюцца"
+      },
+      "de": {
+        "title": "Kinderstück „Kaljadnyja cudy Maksima Bahdanowitscha“",
+        "desc": "Ein Mitmach-Märchen nach Gedichten von Bahdanowitsch über das Zauberland des Schlangenkönigs, für Kinder ab 3 Jahren.",
+        "when": "Sonntag, 20. Dezember, 11:00",
+        "where": "belarussischer Laden „Wyraj“, al. Armii Ludowej 12",
+        "price": "Eintritt frei, Spenden willkommen"
+      }
+    },
+    {
+      "emoji": "🎨",
+      "paid": false,
+      "ru": {
+        "title": "Вечер настольных игр в Украинском доме",
+        "desc": "Можно прийти одному: организаторка поможет выбрать игру и объяснит правила, от Dixit до «Каркасона».",
+        "when": "суббота, 19 декабря, 17:30",
+        "where": "Украинский дом, ul. Zamenhofa 1",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Board game night at the Ukrainian House",
+        "desc": "You can come alone: the host helps choose a game and explains the rules, from Dixit to Carcassonne.",
+        "when": "Saturday, 19 December, 17:30",
+        "where": "Ukrainian House, ul. Zamenhofa 1",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Wieczór gier planszowych w Domu Ukraińskim",
+        "desc": "Można przyjść samemu: prowadząca pomoże wybrać grę i wytłumaczy zasady, od Dixit po Carcassonne.",
+        "when": "sobota, 19 grudnia, 17:30",
+        "where": "Dom Ukraiński, ul. Zamenhofa 1",
+        "price": "wstęp wolny"
+      },
+      "uk": {
+        "title": "Вечір настільних ігор в Українському домі",
+        "desc": "Можна прийти самому: організаторка допоможе вибрати гру й пояснить правила, від Dixit до «Каркасона».",
+        "when": "субота, 19 грудня, 17:30",
+        "where": "Український дім, ul. Zamenhofa 1",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Вечар настольных гульняў ва Украінскім доме",
+        "desc": "Можна прыйсці аднаму: арганізатарка дапаможа выбраць гульню і растлумачыць правілы, ад Dixit да «Каркасона».",
+        "when": "субота, 19 снежня, 17:30",
+        "where": "Украінскі дом, ul. Zamenhofa 1",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Brettspielabend im Ukrainischen Haus",
+        "desc": "Man kann allein kommen: Die Gastgeberin hilft bei der Spielwahl und erklärt die Regeln, von Dixit bis Carcassonne.",
+        "when": "Samstag, 19. Dezember, 17:30",
+        "where": "Ukrainisches Haus, ul. Zamenhofa 1",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🎤",
+      "paid": true,
+      "ru": {
+        "title": "Kuba Badach: Jazzy Christmas",
+        "desc": "Джазовые версии рождественских песен, польских и англоязычных, с приглашёнными музыкантами.",
+        "when": "пятница, 18 декабря, 20:30",
+        "where": "COS Torwar, ul. Łazienkowska 6a",
+        "price": "от 180 zł"
+      },
+      "en": {
+        "title": "Kuba Badach: Jazzy Christmas",
+        "desc": "Jazz versions of Christmas songs, Polish and English, with guest musicians.",
+        "when": "Friday, 18 December, 20:30",
+        "where": "COS Torwar, ul. Łazienkowska 6a",
+        "price": "from 180 zł"
+      },
+      "pl": {
+        "title": "Kuba Badach: Jazzy Christmas",
+        "desc": "Jazzowe wersje świątecznych piosenek, polskich i anglojęzycznych, z gościnnymi muzykami.",
+        "when": "piątek, 18 grudnia, 20:30",
+        "where": "COS Torwar, ul. Łazienkowska 6a",
+        "price": "od 180 zł"
+      },
+      "uk": {
+        "title": "Kuba Badach: Jazzy Christmas",
+        "desc": "Джазові версії різдвяних пісень, польських і англомовних, із запрошеними музикантами.",
+        "when": "п'ятниця, 18 грудня, 20:30",
+        "where": "COS Torwar, ul. Łazienkowska 6a",
+        "price": "від 180 zł"
+      },
+      "be": {
+        "title": "Kuba Badach: Jazzy Christmas",
+        "desc": "Джазавыя версіі калядных песень, польскіх і англамоўных, з запрошанымі музыкамі.",
+        "when": "пятніца, 18 снежня, 20:30",
+        "where": "COS Torwar, ul. Łazienkowska 6a",
+        "price": "ад 180 zł"
+      },
+      "de": {
+        "title": "Kuba Badach: Jazzy Christmas",
+        "desc": "Jazzversionen polnischer und englischer Weihnachtslieder mit Gastmusikern.",
+        "when": "Freitag, 18. Dezember, 20:30",
+        "where": "COS Torwar, ul. Łazienkowska 6a",
+        "price": "ab 180 zł"
+      }
+    },
+    {
+      "emoji": "🎨",
+      "paid": false,
+      "ru": {
+        "title": "Пряничные мастерские Piernikowa Kraina",
+        "desc": "Украшение рождественских пряников с аниматорами; готовый пряник можно забрать.",
+        "when": "пятница 17:00–20:00, суббота и воскресенье 14:00–20:00",
+        "where": "Plac Centralny",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Piernikowa Kraina gingerbread workshops",
+        "desc": "Decorate Christmas gingerbread with animators and take it home.",
+        "when": "Friday 17:00–20:00, Saturday and Sunday 14:00–20:00",
+        "where": "Plac Centralny",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Warsztaty Piernikowa Kraina",
+        "desc": "Dekorowanie świątecznych pierników z animatorami; gotowy piernik można zabrać.",
+        "when": "piątek 17:00–20:00, sobota i niedziela 14:00–20:00",
+        "where": "Plac Centralny",
+        "price": "wstęp wolny"
+      },
+      "uk": {
+        "title": "Пряникові майстерні Piernikowa Kraina",
+        "desc": "Прикрашання різдвяних пряників з аніматорами; готовий пряник можна забрати.",
+        "when": "п'ятниця 17:00–20:00, субота й неділя 14:00–20:00",
+        "where": "Plac Centralny",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Пернікавыя майстэрні Piernikowa Kraina",
+        "desc": "Упрыгожванне калядных пернікаў з аніматарамі; гатовы пернік можна забраць.",
+        "when": "пятніца 17:00–20:00, субота і нядзеля 14:00–20:00",
+        "where": "Plac Centralny",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Lebkuchenwerkstatt Piernikowa Kraina",
+        "desc": "Weihnachtslebkuchen mit Animateuren verzieren und mit nach Hause nehmen.",
+        "when": "Freitag 17:00–20:00, Samstag und Sonntag 14:00–20:00",
+        "where": "Plac Centralny",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🍕",
+      "paid": false,
+      "ru": {
+        "title": "Wielki Targ Świąteczny",
+        "desc": "Большая предпраздничная ярмарка: продукты для праздничного стола, готовые блюда к Вигилии и сезонные мастера.",
+        "when": "воскресенье, 20 декабря, с 9:00",
+        "where": "Forteca Kręgliccy, ul. Zakroczymska 12",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Wielki Targ Świąteczny",
+        "desc": "A big pre-holiday market: produce for the festive table, ready Wigilia dishes and seasonal makers.",
+        "when": "Sunday, 20 December, from 9:00",
+        "where": "Forteca Kręgliccy, ul. Zakroczymska 12",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Wielki Targ Świąteczny",
+        "desc": "Duży przedświąteczny targ: produkty na świąteczny stół, gotowe dania wigilijne i sezonowi wystawcy.",
+        "when": "niedziela, 20 grudnia, od 9:00",
+        "where": "Forteca Kręgliccy, ul. Zakroczymska 12",
+        "price": "wstęp wolny"
+      },
+      "uk": {
+        "title": "Wielki Targ Świąteczny",
+        "desc": "Великий передсвятковий ярмарок: продукти для святкового столу, готові страви на Вігілію та сезонні майстри.",
+        "when": "неділя, 20 грудня, з 9:00",
+        "where": "Forteca Kręgliccy, ul. Zakroczymska 12",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Wielki Targ Świąteczny",
+        "desc": "Вялікі перадсвяточны кірмаш: прадукты для святочнага стала, гатовыя стравы на Вігілію і сезонныя майстры.",
+        "when": "нядзеля, 20 снежня, з 9:00",
+        "where": "Forteca Kręgliccy, ul. Zakroczymska 12",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Wielki Targ Świąteczny",
+        "desc": "Großer Vorweihnachtsmarkt: Zutaten für die Festtafel, fertige Gerichte für Heiligabend und saisonale Anbieter.",
+        "when": "Sonntag, 20. Dezember, ab 9:00",
+        "where": "Forteca Kręgliccy, ul. Zakroczymska 12",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "✨",
+      "paid": false,
+      "ru": {
+        "title": "Winter WOWderland на крыше NYX",
+        "desc": "Зимняя терраса на 19-м этаже с ёлками, огоньками, диджеями, горячими напитками и видом на город.",
+        "when": "18–20 декабря, 17:00–21:00",
+        "where": "Ether Rooftop Bar, NYX Hotel, ul. Chmielna 71",
+        "price": "вход бесплатный, бар платный"
+      },
+      "en": {
+        "title": "Winter WOWderland on the NYX rooftop",
+        "desc": "A winter terrace on the 19th floor with trees, lights, DJs, hot drinks and a view of the city.",
+        "when": "18–20 December, 17:00–21:00",
+        "where": "Ether Rooftop Bar, NYX Hotel, ul. Chmielna 71",
+        "price": "free entry, paid bar"
+      },
+      "pl": {
+        "title": "Winter WOWderland na dachu NYX",
+        "desc": "Zimowy taras na 19. piętrze z choinkami, lampkami, DJ-ami, ciepłymi napojami i widokiem na miasto.",
+        "when": "18–20 grudnia, 17:00–21:00",
+        "where": "Ether Rooftop Bar, NYX Hotel, ul. Chmielna 71",
+        "price": "wstęp wolny, bar płatny"
+      },
+      "uk": {
+        "title": "Winter WOWderland на даху NYX",
+        "desc": "Зимова тераса на 19-му поверсі з ялинками, вогниками, діджеями, гарячими напоями й видом на місто.",
+        "when": "18–20 грудня, 17:00–21:00",
+        "where": "Ether Rooftop Bar, NYX Hotel, ul. Chmielna 71",
+        "price": "вхід безкоштовний, бар платний"
+      },
+      "be": {
+        "title": "Winter WOWderland на даху NYX",
+        "desc": "Зімовая тэраса на 19-м паверсе з ялінкамі, агеньчыкамі, дыджэямі, гарачымі напоямі і відам на горад.",
+        "when": "18–20 снежня, 17:00–21:00",
+        "where": "Ether Rooftop Bar, NYX Hotel, ul. Chmielna 71",
+        "price": "уваход бясплатны, бар платны"
+      },
+      "de": {
+        "title": "Winter WOWderland auf dem NYX-Dach",
+        "desc": "Winterterrasse im 19. Stock mit Tannen, Lichtern, DJs, heißen Getränken und Blick über die Stadt.",
+        "when": "18.–20. Dezember, 17:00–21:00",
+        "where": "Ether Rooftop Bar, NYX Hotel, ul. Chmielna 71",
+        "price": "Eintritt frei, Bar kostenpflichtig"
+      }
+    },
+    {
+      "emoji": "🍕",
+      "paid": false,
+      "ru": {
+        "title": "«Вигилия под Пражским небом»",
+        "desc": "Соседская встреча на Праге: колбасы, сыры, выпечка и украшения от местных мастеров, около 14:00 общий оплатек и угощение.",
+        "when": "воскресенье, 20 декабря, с 9:00",
+        "where": "ul. Kawęczyńska 53",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "\"Wigilia under the Praga sky\"",
+        "desc": "A neighbourhood gathering in Praga: sausages, cheeses, pastries and decorations from local makers; shared opłatek and food around 14:00.",
+        "when": "Sunday, 20 December, from 9:00",
+        "where": "ul. Kawęczyńska 53",
+        "price": "free"
+      },
+      "pl": {
+        "title": "„Wigilia pod praskim niebem”",
+        "desc": "Sąsiedzkie spotkanie na Pradze: wędliny, sery, wypieki i ozdoby od lokalnych twórców; około 14:00 wspólny opłatek i poczęstunek.",
+        "when": "niedziela, 20 grudnia, od 9:00",
+        "where": "ul. Kawęczyńska 53",
+        "price": "wstęp wolny"
+      },
+      "uk": {
+        "title": "«Вігілія під празьким небом»",
+        "desc": "Сусідська зустріч на Празі: ковбаси, сири, випічка й прикраси від місцевих майстрів; близько 14:00 спільний оплатек і частування.",
+        "when": "неділя, 20 грудня, з 9:00",
+        "where": "ul. Kawęczyńska 53",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "«Вігілія пад Праскім небам»",
+        "desc": "Суседская сустрэча на Празе: каўбасы, сыры, выпечка і ўпрыгажэнні ад мясцовых майстроў; каля 14:00 агульны аплатак і пачастунак.",
+        "when": "нядзеля, 20 снежня, з 9:00",
+        "where": "ul. Kawęczyńska 53",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "„Heiligabend unter dem Prager Himmel“",
+        "desc": "Nachbarschaftstreffen in Praga: Wurst, Käse, Gebäck und Schmuck von lokalen Herstellern; gegen 14:00 gemeinsames Oblatenbrechen und Essen.",
+        "when": "Sonntag, 20. Dezember, ab 9:00",
+        "where": "ul. Kawęczyńska 53",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🎠",
+      "paid": false,
+      "ru": {
+        "title": "Рождественская встреча на pl. Szembeka",
+        "desc": "Праздник для жителей района: мастерские пряников и ароматных мешочков, Миколай для детей, угощение и колядки с хором.",
+        "when": "пятница, 18 декабря, 15:30",
+        "where": "plac Piotra Szembeka",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Christmas gathering on pl. Szembeka",
+        "desc": "A local celebration: gingerbread and scented-sachet workshops, Santa for kids, treats and carols with a choir.",
+        "when": "Friday, 18 December, 15:30",
+        "where": "plac Piotra Szembeka",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Spotkanie świąteczne na pl. Szembeka",
+        "desc": "Święto dla mieszkańców: warsztaty piernikowe i woreczków zapachowych, Mikołaj dla dzieci, poczęstunek i kolędy z chórem.",
+        "when": "piątek, 18 grudnia, 15:30",
+        "where": "plac Piotra Szembeka",
+        "price": "wstęp wolny"
+      },
+      "uk": {
+        "title": "Різдвяна зустріч на pl. Szembeka",
+        "desc": "Свято для мешканців району: майстерні пряників і ароматних мішечків, Миколай для дітей, частування й колядки з хором.",
+        "when": "п'ятниця, 18 грудня, 15:30",
+        "where": "plac Piotra Szembeka",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Калядная сустрэча на pl. Szembeka",
+        "desc": "Свята для жыхароў раёна: майстэрні пернікаў і водарных мяшэчкаў, Мікалай для дзяцей, пачастунак і калядкі з хорам.",
+        "when": "пятніца, 18 снежня, 15:30",
+        "where": "plac Piotra Szembeka",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Weihnachtstreffen am pl. Szembeka",
+        "desc": "Fest für die Anwohner: Lebkuchen- und Duftsäckchen-Workshops, Nikolaus für Kinder, Leckereien und Weihnachtslieder mit Chor.",
+        "when": "Freitag, 18. Dezember, 15:30",
+        "where": "plac Piotra Szembeka",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🛍",
+      "paid": false,
+      "ru": {
+        "title": "Ярмарка Duży Mikołaj на Мокотуве",
+        "desc": "Небольшая ярмарка независимых мастеров: графика, календари, керамика, одежда, ботанические духи, чешские ёлочные шары.",
+        "when": "суббота и воскресенье, 12:00–18:00",
+        "where": "Sala Willowa, ul. Puławska 41",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Duży Mikołaj fair in Mokotów",
+        "desc": "A small fair of independent makers: prints, calendars, ceramics, clothing, botanical perfumes and Czech baubles.",
+        "when": "Saturday and Sunday, 12:00–18:00",
+        "where": "Sala Willowa, ul. Puławska 41",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Jarmark Duży Mikołaj na Mokotowie",
+        "desc": "Kameralny jarmark niezależnych twórców: grafika, kalendarze, ceramika, odzież, botaniczne perfumy i czeskie bombki.",
+        "when": "sobota i niedziela, 12:00–18:00",
+        "where": "Sala Willowa, ul. Puławska 41",
+        "price": "wstęp wolny"
+      },
+      "uk": {
+        "title": "Ярмарок Duży Mikołaj на Мокотові",
+        "desc": "Невеликий ярмарок незалежних майстрів: графіка, календарі, кераміка, одяг, ботанічні парфуми й чеські ялинкові кулі.",
+        "when": "субота й неділя, 12:00–18:00",
+        "where": "Sala Willowa, ul. Puławska 41",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Кірмаш Duży Mikołaj на Макатаве",
+        "desc": "Невялікі кірмаш незалежных майстроў: графіка, календары, кераміка, адзенне, батанічныя духі і чэшскія ялінкавыя шары.",
+        "when": "субота і нядзеля, 12:00–18:00",
+        "where": "Sala Willowa, ul. Puławska 41",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Markt Duży Mikołaj in Mokotów",
+        "desc": "Kleiner Markt unabhängiger Hersteller: Grafik, Kalender, Keramik, Kleidung, botanische Parfums und tschechische Christbaumkugeln.",
+        "when": "Samstag und Sonntag, 12:00–18:00",
+        "where": "Sala Willowa, ul. Puławska 41",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🛍",
+      "paid": false,
+      "ru": {
+        "title": "Przygarnij Krążka: ярмарка винила",
+        "desc": "Пластинки, CD и кассеты: от классики до редких изданий, у главного входа в торговый центр.",
+        "when": "суббота, 19 декабря, 10:00–21:00",
+        "where": "Fort Wola, ul. Połczyńska 4",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Przygarnij Krążka record fair",
+        "desc": "Vinyl, CDs and cassettes, from classics to rare editions, at the mall's main entrance.",
+        "when": "Saturday, 19 December, 10:00–21:00",
+        "where": "Fort Wola, ul. Połczyńska 4",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Przygarnij Krążka: targi płyt",
+        "desc": "Winyle, CD i kasety, od klasyki po rzadkie wydania, przy głównym wejściu do centrum handlowego.",
+        "when": "sobota, 19 grudnia, 10:00–21:00",
+        "where": "Fort Wola, ul. Połczyńska 4",
+        "price": "wstęp wolny"
+      },
+      "uk": {
+        "title": "Przygarnij Krążka: ярмарок вінілу",
+        "desc": "Платівки, CD і касети, від класики до рідкісних видань, біля головного входу до торгового центру.",
+        "when": "субота, 19 грудня, 10:00–21:00",
+        "where": "Fort Wola, ul. Połczyńska 4",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Przygarnij Krążka: кірмаш вінілу",
+        "desc": "Кружэлкі, CD і касеты, ад класікі да рэдкіх выданняў, каля галоўнага ўваходу ў гандлёвы цэнтр.",
+        "when": "субота, 19 снежня, 10:00–21:00",
+        "where": "Fort Wola, ul. Połczyńska 4",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Przygarnij Krążka: Plattenmarkt",
+        "desc": "Vinyl, CDs und Kassetten, von Klassikern bis zu Raritäten, am Haupteingang des Einkaufszentrums.",
+        "when": "Samstag, 19. Dezember, 10:00–21:00",
+        "where": "Fort Wola, ul. Połczyńska 4",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🐾",
+      "paid": false,
+      "ru": {
+        "title": "Targi dla Zwierzaków",
+        "desc": "Праздничная ярмарка нишевых производителей товаров для собак и кошек; приходить можно с питомцами.",
+        "when": "суббота, 19 декабря, 11:00–17:00",
+        "where": "Hala Koszyki, ul. Koszykowa 63",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Targi dla Zwierzaków",
+        "desc": "A festive fair of niche makers of products for dogs and cats; pets are welcome.",
+        "when": "Saturday, 19 December, 11:00–17:00",
+        "where": "Hala Koszyki, ul. Koszykowa 63",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Targi dla Zwierzaków",
+        "desc": "Świąteczne targi niszowych producentów dla psów i kotów; można przyjść z pupilem.",
+        "when": "sobota, 19 grudnia, 11:00–17:00",
+        "where": "Hala Koszyki, ul. Koszykowa 63",
+        "price": "wstęp wolny"
+      },
+      "uk": {
+        "title": "Targi dla Zwierzaków",
+        "desc": "Святковий ярмарок нішевих виробників товарів для собак і котів; можна прийти з улюбленцем.",
+        "when": "субота, 19 грудня, 11:00–17:00",
+        "where": "Hala Koszyki, ul. Koszykowa 63",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Targi dla Zwierzaków",
+        "desc": "Святочны кірмаш нішавых вытворцаў тавараў для сабак і катоў; можна прыйсці з гадаванцам.",
+        "when": "субота, 19 снежня, 11:00–17:00",
+        "where": "Hala Koszyki, ul. Koszykowa 63",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Targi dla Zwierzaków",
+        "desc": "Festlicher Markt kleiner Hersteller von Produkten für Hunde und Katzen; Haustiere willkommen.",
+        "when": "Samstag, 19. Dezember, 11:00–17:00",
+        "where": "Hala Koszyki, ul. Koszykowa 63",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🐾",
+      "paid": false,
+      "ru": {
+        "title": "«Ho, ho, hau!»: собаки из приюта na Paluchu",
+        "desc": "Знакомство с собаками из приюта, рассказ об адопции и выставка портретов; встреча на улице, одевайтесь теплее.",
+        "when": "суббота, 19 декабря, 12:00–16:00",
+        "where": "Domek Sołectwo, Osiedle Jazdów 10/5",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "\"Ho, ho, hau!\": dogs from the na Paluchu shelter",
+        "desc": "Meet shelter dogs, learn about adoption and see a portrait exhibition; it's outdoors, so dress warmly.",
+        "when": "Saturday, 19 December, 12:00–16:00",
+        "where": "Domek Sołectwo, Osiedle Jazdów 10/5",
+        "price": "free"
+      },
+      "pl": {
+        "title": "„Ho, ho, hau!”: psy ze schroniska na Paluchu",
+        "desc": "Poznaj psy ze schroniska, dowiedz się o adopcji i zobacz wystawę portretów; spotkanie na zewnątrz, warto się ciepło ubrać.",
+        "when": "sobota, 19 grudnia, 12:00–16:00",
+        "where": "Domek Sołectwo, Osiedle Jazdów 10/5",
+        "price": "wstęp wolny"
+      },
+      "uk": {
+        "title": "«Ho, ho, hau!»: собаки з притулку na Paluchu",
+        "desc": "Знайомство із собаками з притулку, розповідь про адопцію та виставка портретів; зустріч надворі, вдягайтеся тепліше.",
+        "when": "субота, 19 грудня, 12:00–16:00",
+        "where": "Domek Sołectwo, Osiedle Jazdów 10/5",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "«Ho, ho, hau!»: сабакі з прытулку na Paluchu",
+        "desc": "Знаёмства з сабакамі з прытулку, расповед пра адопцыю і выстава партрэтаў; сустрэча на вуліцы, апранайцеся цяплей.",
+        "when": "субота, 19 снежня, 12:00–16:00",
+        "where": "Domek Sołectwo, Osiedle Jazdów 10/5",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "„Ho, ho, hau!“: Hunde aus dem Tierheim na Paluchu",
+        "desc": "Tierheimhunde kennenlernen, mehr über Adoption erfahren und eine Porträtausstellung sehen; draußen, also warm anziehen.",
+        "when": "Samstag, 19. Dezember, 12:00–16:00",
+        "where": "Domek Sołectwo, Osiedle Jazdów 10/5",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🏊",
+      "paid": false,
+      "ru": {
+        "title": "Школа моржевания на Саской Кемпе",
+        "desc": "Зимнее купание под присмотром инструкторов: разминка, мобильная сауна, костры, горячий чай и суп.",
+        "when": "суббота и воскресенье, с 11:00",
+        "where": "Plaża Saska Kępa",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Winter swimming school at Saska Kępa",
+        "desc": "Cold-water dips supervised by instructors: warm-up, mobile sauna, bonfires, hot tea and soup.",
+        "when": "Saturday and Sunday, from 11:00",
+        "where": "Plaża Saska Kępa",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Szkoła morsowania na Saskiej Kępie",
+        "desc": "Zimowe kąpiele pod okiem instruktorów: rozgrzewka, mobilna sauna, ogniska, gorąca herbata i zupa.",
+        "when": "sobota i niedziela, od 11:00",
+        "where": "Plaża Saska Kępa",
+        "price": "za darmo"
+      },
+      "uk": {
+        "title": "Школа моржування на Саській Кемпі",
+        "desc": "Зимове купання під наглядом інструкторів: розминка, мобільна сауна, вогнища, гарячий чай і суп.",
+        "when": "субота й неділя, з 11:00",
+        "where": "Plaża Saska Kępa",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Школа маржавання на Саскай Кэмпе",
+        "desc": "Зімовае купанне пад наглядам інструктараў: размінка, мабільная сауна, вогнішчы, гарачая гарбата і суп.",
+        "when": "субота і нядзеля, з 11:00",
+        "where": "Plaża Saska Kępa",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Eisbaden-Schule an der Saska Kępa",
+        "desc": "Winterschwimmen unter Aufsicht von Trainern: Aufwärmen, mobile Sauna, Lagerfeuer, heißer Tee und Suppe.",
+        "when": "Samstag und Sonntag, ab 11:00",
+        "where": "Plaża Saska Kępa",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "⛵",
+      "paid": false,
+      "ru": {
+        "title": "Водное поло: матч экстраклассы",
+        "desc": "Варшавская команда принимает ŁSTW из Лодзи; хороший повод впервые увидеть ватерполо вживую.",
+        "when": "воскресенье, 20 декабря, 20:30",
+        "where": "CSR WUM, ul. Trojdena 2c",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Water polo: top-league match",
+        "desc": "The Warsaw team hosts ŁSTW from Łódź; a good chance to see water polo live for the first time.",
+        "when": "Sunday, 20 December, 20:30",
+        "where": "CSR WUM, ul. Trojdena 2c",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Piłka wodna: mecz ekstraklasy",
+        "desc": "Warszawska drużyna podejmuje ŁSTW z Łodzi; dobra okazja, by pierwszy raz zobaczyć waterpolo na żywo.",
+        "when": "niedziela, 20 grudnia, 20:30",
+        "where": "CSR WUM, ul. Trojdena 2c",
+        "price": "wstęp wolny"
+      },
+      "uk": {
+        "title": "Водне поло: матч екстракласу",
+        "desc": "Варшавська команда приймає ŁSTW з Лодзі; добра нагода вперше побачити ватерполо наживо.",
+        "when": "неділя, 20 грудня, 20:30",
+        "where": "CSR WUM, ul. Trojdena 2c",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Воднае пола: матч экстракласа",
+        "desc": "Варшаўская каманда прымае ŁSTW з Лодзі; добрая нагода ўпершыню ўбачыць ватэрпола ўжывую.",
+        "when": "нядзеля, 20 снежня, 20:30",
+        "where": "CSR WUM, ul. Trojdena 2c",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Wasserball: Erstliga-Spiel",
+        "desc": "Das Warschauer Team empfängt ŁSTW aus Łódź; eine gute Gelegenheit, Wasserball zum ersten Mal live zu sehen.",
+        "when": "Sonntag, 20. Dezember, 20:30",
+        "where": "CSR WUM, ul. Trojdena 2c",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🎤",
+      "paid": true,
+      "ru": {
+        "title": "Golec uOrkiestra: рождественский концерт",
+        "desc": "Фолк-поп-группа из Бескидов исполняет польские колядки и пасторалки в своих аранжировках.",
+        "when": "суббота, 19 декабря, 19:00",
+        "where": "Arena Ursynów",
+        "price": "от 179 zł"
+      },
+      "en": {
+        "title": "Golec uOrkiestra: Christmas concert",
+        "desc": "The folk-pop band from the Beskids plays Polish carols and pastorales in their own arrangements.",
+        "when": "Saturday, 19 December, 19:00",
+        "where": "Arena Ursynów",
+        "price": "from 179 zł"
+      },
+      "pl": {
+        "title": "Golec uOrkiestra: koncert świąteczny",
+        "desc": "Folk-popowy zespół z Beskidów gra polskie kolędy i pastorałki we własnych aranżacjach.",
+        "when": "sobota, 19 grudnia, 19:00",
+        "where": "Arena Ursynów",
+        "price": "od 179 zł"
+      },
+      "uk": {
+        "title": "Golec uOrkiestra: різдвяний концерт",
+        "desc": "Фолк-поп-гурт із Бескидів виконує польські колядки й пасторалі у власних аранжуваннях.",
+        "when": "субота, 19 грудня, 19:00",
+        "where": "Arena Ursynów",
+        "price": "від 179 zł"
+      },
+      "be": {
+        "title": "Golec uOrkiestra: калядны канцэрт",
+        "desc": "Фолк-поп-гурт з Бескідаў выконвае польскія калядкі і пастаралі ва ўласных аранжыроўках.",
+        "when": "субота, 19 снежня, 19:00",
+        "where": "Arena Ursynów",
+        "price": "ад 179 zł"
+      },
+      "de": {
+        "title": "Golec uOrkiestra: Weihnachtskonzert",
+        "desc": "Die Folk-Pop-Band aus den Beskiden spielt polnische Weihnachtslieder und Pastoralen in eigenen Arrangements.",
+        "when": "Samstag, 19. Dezember, 19:00",
+        "where": "Arena Ursynów",
+        "price": "ab 179 zł"
+      }
+    },
+    {
+      "emoji": "🖼",
+      "paid": true,
+      "ru": {
+        "title": "Выставка «Tilda Swinton – Ongoing»",
+        "desc": "Фильмы, фотографии и инсталляции, созданные актрисой вместе с режиссёрами и художниками, в бывшей типографии PAP.",
+        "when": "до 17 января 2027",
+        "where": "Instytut Przemysłów Kreatywnych, ul. Mińska 65",
+        "price": "от 89 zł"
+      },
+      "en": {
+        "title": "\"Tilda Swinton – Ongoing\" exhibition",
+        "desc": "Films, photos and installations the actress created with directors and artists, in the former PAP printing house.",
+        "when": "until 17 January 2027",
+        "where": "Instytut Przemysłów Kreatywnych, ul. Mińska 65",
+        "price": "from 89 zł"
+      },
+      "pl": {
+        "title": "Wystawa „Tilda Swinton – Ongoing”",
+        "desc": "Filmy, zdjęcia i instalacje stworzone przez aktorkę z reżyserami i artystami, w dawnej drukarni PAP.",
+        "when": "do 17 stycznia 2027",
+        "where": "Instytut Przemysłów Kreatywnych, ul. Mińska 65",
+        "price": "od 89 zł"
+      },
+      "uk": {
+        "title": "Виставка «Tilda Swinton – Ongoing»",
+        "desc": "Фільми, фотографії та інсталяції, створені акторкою разом із режисерами й художниками, у колишній друкарні PAP.",
+        "when": "до 17 січня 2027",
+        "where": "Instytut Przemysłów Kreatywnych, ul. Mińska 65",
+        "price": "від 89 zł"
+      },
+      "be": {
+        "title": "Выстава «Tilda Swinton – Ongoing»",
+        "desc": "Фільмы, фатаграфіі і інсталяцыі, створаныя акторкай разам з рэжысёрамі і мастакамі, у былой друкарні PAP.",
+        "when": "да 17 студзеня 2027",
+        "where": "Instytut Przemysłów Kreatywnych, ul. Mińska 65",
+        "price": "ад 89 zł"
+      },
+      "de": {
+        "title": "Ausstellung „Tilda Swinton – Ongoing“",
+        "desc": "Filme, Fotos und Installationen, die die Schauspielerin mit Regisseuren und Künstlern geschaffen hat, in der ehemaligen PAP-Druckerei.",
+        "when": "bis 17. Januar 2027",
+        "where": "Instytut Przemysłów Kreatywnych, ul. Mińska 65",
+        "price": "ab 89 zł"
+      }
+    },
+    {
+      "emoji": "🛍",
+      "paid": false,
+      "ru": {
+        "title": "Vintage Market на Ружицком",
+        "desc": "Базар секонд-хенда: одежда, аксессуары, ручная работа и искусство местных авторов.",
+        "when": "суббота и воскресенье, 12:00–17:00",
+        "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Vintage Market at Różycki",
+        "desc": "A second-hand bazaar: clothing, accessories, handmade goods and art by local creators.",
+        "when": "Saturday and Sunday, 12:00–17:00",
+        "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Vintage Market na Różyckiego",
+        "desc": "Bazar second-hand: odzież, dodatki, rękodzieło i sztuka lokalnych twórców.",
+        "when": "sobota i niedziela, 12:00–17:00",
+        "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
+        "price": "wstęp wolny"
+      },
+      "uk": {
+        "title": "Vintage Market на Ружицького",
+        "desc": "Базар секонд-хенду: одяг, аксесуари, ручна робота й мистецтво місцевих авторів.",
+        "when": "субота й неділя, 12:00–17:00",
+        "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Vintage Market на Ружыцкага",
+        "desc": "Базар секанд-хэнду: адзенне, аксесуары, ручная праца і мастацтва мясцовых аўтараў.",
+        "when": "субота і нядзеля, 12:00–17:00",
+        "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Vintage Market am Różycki-Basar",
+        "desc": "Secondhand-Basar: Kleidung, Accessoires, Handgemachtes und Kunst lokaler Kreativer.",
+        "when": "Samstag und Sonntag, 12:00–17:00",
+        "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🧠",
+      "paid": true,
+      "ru": {
+        "title": "Выставка BODY WORLDS – PULSE",
+        "desc": "Анатомическая выставка о том, как движение, еда, стресс и отношения влияют на здоровье. Продлена до 17 января.",
+        "when": "вторник–воскресенье, 10:00–20:00",
+        "where": "SOHO Art Center, ul. Mińska 63",
+        "price": "в выходные 80 zł, льготный 70 zł, семейный 210 zł"
+      },
+      "en": {
+        "title": "BODY WORLDS – PULSE exhibition",
+        "desc": "An anatomy exhibition on how movement, food, stress and relationships affect health. Extended until 17 January.",
+        "when": "Tuesday–Sunday, 10:00–20:00",
+        "where": "SOHO Art Center, ul. Mińska 63",
+        "price": "weekends 80 zł, reduced 70 zł, family 210 zł"
+      },
+      "pl": {
+        "title": "Wystawa BODY WORLDS – PULSE",
+        "desc": "Wystawa anatomiczna o tym, jak ruch, jedzenie, stres i relacje wpływają na zdrowie. Przedłużona do 17 stycznia.",
+        "when": "wtorek–niedziela, 10:00–20:00",
+        "where": "SOHO Art Center, ul. Mińska 63",
+        "price": "w weekend 80 zł, ulgowy 70 zł, rodzinny 210 zł"
+      },
+      "uk": {
+        "title": "Виставка BODY WORLDS – PULSE",
+        "desc": "Анатомічна виставка про те, як рух, їжа, стрес і стосунки впливають на здоров'я. Подовжена до 17 січня.",
+        "when": "вівторок–неділя, 10:00–20:00",
+        "where": "SOHO Art Center, ul. Mińska 63",
+        "price": "у вихідні 80 zł, пільговий 70 zł, сімейний 210 zł"
+      },
+      "be": {
+        "title": "Выстава BODY WORLDS – PULSE",
+        "desc": "Анатамічная выстава пра тое, як рух, ежа, стрэс і адносіны ўплываюць на здароўе. Падоўжана да 17 студзеня.",
+        "when": "аўторак–нядзеля, 10:00–20:00",
+        "where": "SOHO Art Center, ul. Mińska 63",
+        "price": "у выхадныя 80 zł, льготны 70 zł, сямейны 210 zł"
+      },
+      "de": {
+        "title": "Ausstellung BODY WORLDS – PULSE",
+        "desc": "Anatomie-Ausstellung darüber, wie Bewegung, Ernährung, Stress und Beziehungen die Gesundheit beeinflussen. Verlängert bis 17. Januar.",
+        "when": "Dienstag–Sonntag, 10:00–20:00",
+        "where": "SOHO Art Center, ul. Mińska 63",
+        "price": "am Wochenende 80 zł, ermäßigt 70 zł, Familie 210 zł"
+      }
+    },
+    {
+      "emoji": "⛵",
+      "paid": false,
+      "ru": {
+        "title": "Бесплатная теннисная стенка",
+        "desc": "Круглый год открытая стенка для отработки ударов в центре города.",
+        "when": "в выходные 8:00–19:30",
+        "where": "Ośrodek Solec, ul. Solec 71",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Free tennis wall",
+        "desc": "A year-round practice wall for working on your strokes in the city centre.",
+        "when": "weekends 8:00–19:30",
+        "where": "Ośrodek Solec, ul. Solec 71",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Bezpłatna ścianka tenisowa",
+        "desc": "Całoroczna ścianka do ćwiczenia uderzeń w centrum miasta.",
+        "when": "w weekend 8:00–19:30",
+        "where": "Ośrodek Solec, ul. Solec 71",
+        "price": "za darmo"
+      },
+      "uk": {
+        "title": "Безкоштовна тенісна стінка",
+        "desc": "Цілорічна стінка для відпрацювання ударів у центрі міста.",
+        "when": "у вихідні 8:00–19:30",
+        "where": "Ośrodek Solec, ul. Solec 71",
+        "price": "безкоштовно"
+      },
+      "be": {
+        "title": "Бясплатная тэнісная сценка",
+        "desc": "Круглагадовая сценка для адпрацоўкі ўдараў у цэнтры горада.",
+        "when": "у выхадныя 8:00–19:30",
+        "where": "Ośrodek Solec, ul. Solec 71",
+        "price": "бясплатна"
+      },
+      "de": {
+        "title": "Kostenlose Tenniswand",
+        "desc": "Ganzjährig offene Übungswand für Schläge mitten in der Stadt.",
+        "when": "am Wochenende 8:00–19:30",
+        "where": "Ośrodek Solec, ul. Solec 71",
+        "price": "kostenlos"
+      }
+    }
+  ]
+}
