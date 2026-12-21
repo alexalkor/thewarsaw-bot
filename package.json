@@ -1,6 +1,7 @@
 {
   "name": "warsaw-events-worker",
   "private": true,
+  "type": "module",
   "description": "Cloudflare Worker: Warsaw weekend events Telegram bot (6 languages, KV + GitHub-backed cache)",
   "scripts": {
     "dev": "wrangler dev",
