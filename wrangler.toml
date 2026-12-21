@@ -4,6 +4,10 @@ compatibility_date = "2026-08-15"  # matches what was live before v3.1
 workers_dev = true
 preview_urls = false
 
+# Keep variables set in the Cloudflare dashboard (e.g. MYMEMORY_EMAIL) on deploy;
+# without this, every deploy from GitHub would delete them. Secrets are always kept.
+keep_vars = true
+
 # KV namespace id: see `wrangler kv namespace list` or the dashboard
 # (Storage & Databases → KV). The binding name (EVENTS_KV) must match
 # what worker.js expects — do not rename it without updating worker.js too.
