@@ -1,0 +1,1866 @@
+{
+  "feed": "warsaw",
+  "weekend": "2026-12-26",
+  "date_range": {
+    "ru": "24–27 декабря",
+    "en": "December 24–27",
+    "pl": "24–27 grudnia",
+    "be": "24–27 снежня",
+    "uk": "24–27 грудня",
+    "de": "24.–27. Dezember"
+  },
+  "source": {
+    "url": "https://www.the-warsaw.pl/196168/chem-zanjatsja-na-jetih-vyhodnyh-v-varshave-24-27-dekabrja/",
+    "title": "Чем заняться в Варшаве (24–27 декабря): бесплатные катки, рождественские трамваи и концерты",
+    "collected_at": "2026-12-24T17:00:00Z"
+  },
+  "events": [
+    {
+      "emoji": "🖼",
+      "paid": true,
+      "ru": {
+        "title": "Музеи, открытые на Рождество",
+        "desc": "Часть музеев и выставок принимает гостей даже в праздники; с 26 декабря открываются Королевский замок, POLIN, Национальный музей и музей шоколада E.Wedel.",
+        "when": "24–26 декабря, часы зависят от музея",
+        "where": "Разные музеи Варшавы",
+        "price": "зависит от музея"
+      },
+      "en": {
+        "title": "Museums open over Christmas",
+        "desc": "Some museums and exhibitions welcome visitors even during the holidays; the Royal Castle, POLIN, the National Museum and the E.Wedel chocolate museum open from 26 December.",
+        "when": "24–26 December, hours vary by museum",
+        "where": "Various Warsaw museums",
+        "price": "depends on the museum"
+      },
+      "pl": {
+        "title": "Muzea otwarte w święta",
+        "desc": "Część muzeów i wystaw przyjmuje gości nawet w święta; od 26 grudnia otwarte są Zamek Królewski, POLIN, Muzeum Narodowe i muzeum czekolady E.Wedel.",
+        "when": "24–26 grudnia, godziny zależą od muzeum",
+        "where": "Różne muzea w Warszawie",
+        "price": "zależy od muzeum"
+      },
+      "be": {
+        "title": "Музеі, адкрытыя на Каляды",
+        "desc": "Частка музеяў і выстаў прымае гасцей нават у святы; з 26 снежня адчыняюцца Каралеўскі замак, POLIN, Нацыянальны музей і музей шакаладу E.Wedel.",
+        "when": "24–26 снежня, гадзіны залежаць ад музея",
+        "where": "Розныя музеі Варшавы",
+        "price": "залежыць ад музея"
+      },
+      "uk": {
+        "title": "Музеї, відчинені на Різдво",
+        "desc": "Частина музеїв і виставок приймає гостей навіть у свята; з 26 грудня відчиняються Королівський замок, POLIN, Національний музей і музей шоколаду E.Wedel.",
+        "when": "24–26 грудня, години залежать від музею",
+        "where": "Різні музеї Варшави",
+        "price": "залежить від музею"
+      },
+      "de": {
+        "title": "Museen an Weihnachten geöffnet",
+        "desc": "Einige Museen und Ausstellungen empfangen auch an den Feiertagen Gäste; ab 26. Dezember öffnen Königsschloss, POLIN, Nationalmuseum und das Schokoladenmuseum E.Wedel.",
+        "when": "24.–26. Dezember, Zeiten je nach Museum",
+        "where": "Verschiedene Museen in Warschau",
+        "price": "je nach Museum"
+      }
+    },
+    {
+      "emoji": "🎤",
+      "paid": true,
+      "ru": {
+        "title": "Стендап-концерт Димы Нарышкина",
+        "desc": "Финальный в этом году концерт комика: лучшие шутки сезона, новый материал и вопросы из зала.",
+        "when": "27 декабря, воскресенье, 18:00",
+        "where": "Beer Station Żurawia, Żurawia 22",
+        "price": "70 злотых, 130 злотых за двоих (dimanaryshkin.com)"
+      },
+      "en": {
+        "title": "Dima Naryshkin stand-up show",
+        "desc": "The comedian's last show of the year: the season's best jokes, new material and questions from the audience.",
+        "when": "Sunday 27 December, 18:00",
+        "where": "Beer Station Żurawia, Żurawia 22",
+        "price": "70 PLN, 130 PLN for two (dimanaryshkin.com)"
+      },
+      "pl": {
+        "title": "Stand-up Dimy Naryszkina",
+        "desc": "Ostatni w tym roku występ komika (po rosyjsku): najlepsze żarty sezonu, nowy materiał i pytania z sali.",
+        "when": "niedziela 27 grudnia, 18:00",
+        "where": "Beer Station Żurawia, Żurawia 22",
+        "price": "70 zł, 130 zł za dwie osoby (dimanaryshkin.com)"
+      },
+      "be": {
+        "title": "Стэндап-канцэрт Дзімы Нарышкіна",
+        "desc": "Апошні ў гэтым годзе канцэрт коміка: лепшыя жарты сезона, новы матэрыял і пытанні з залы.",
+        "when": "27 снежня, нядзеля, 18:00",
+        "where": "Beer Station Żurawia, Żurawia 22",
+        "price": "70 злотых, 130 злотых за дваіх (dimanaryshkin.com)"
+      },
+      "uk": {
+        "title": "Стендап-концерт Діми Наришкіна",
+        "desc": "Останній цього року концерт коміка: найкращі жарти сезону, новий матеріал і запитання із зали.",
+        "when": "27 грудня, неділя, 18:00",
+        "where": "Beer Station Żurawia, Żurawia 22",
+        "price": "70 злотих, 130 злотих за двох (dimanaryshkin.com)"
+      },
+      "de": {
+        "title": "Stand-up-Show von Dima Naryschkin",
+        "desc": "Der letzte Auftritt des Comedians in diesem Jahr (auf Russisch): die besten Witze der Saison, neues Material und Fragen aus dem Publikum.",
+        "when": "Sonntag, 27. Dezember, 18:00",
+        "where": "Beer Station Żurawia, Żurawia 22",
+        "price": "70 PLN, 130 PLN für zwei (dimanaryshkin.com)"
+      }
+    },
+    {
+      "emoji": "🎤",
+      "paid": true,
+      "ru": {
+        "title": "Святочный стендап на белорусском",
+        "desc": "Опытные белорусские комики Михась Ильин, Саша Калинкин, Антон Дюбайло и Макс Канавал читают лучшие шутки 2026 года.",
+        "when": "24 декабря, четверг, 19:00–21:00",
+        "where": "Stand Up Lokal, ul. Stanisława Noakowskiego 16",
+        "price": "от 80 злотых (standuplokal.pl)"
+      },
+      "en": {
+        "title": "Holiday stand-up in Belarusian",
+        "desc": "Seasoned Belarusian comedians Mikhas Ilyin, Sasha Kalinkin, Anton Dziubaila and Max Kanaval perform their best jokes of 2026.",
+        "when": "Thursday 24 December, 19:00–21:00",
+        "where": "Stand Up Lokal, ul. Stanisława Noakowskiego 16",
+        "price": "from 80 PLN (standuplokal.pl)"
+      },
+      "pl": {
+        "title": "Świąteczny stand-up po białorusku",
+        "desc": "Doświadczeni białoruscy komicy Michaś Iljin, Sasza Kalinkin, Anton Dziubajła i Max Kanawał prezentują najlepsze żarty 2026 roku.",
+        "when": "czwartek 24 grudnia, 19:00–21:00",
+        "where": "Stand Up Lokal, ul. Stanisława Noakowskiego 16",
+        "price": "od 80 zł (standuplokal.pl)"
+      },
+      "be": {
+        "title": "Святочны стэндап на беларускай мове",
+        "desc": "Дасведчаныя беларускія комікі Міхась Ільін, Саша Калінкін, Антон Дзюбайла і Макс Канавал выступяць са сваімі лепшымі жартамі за 2026 год.",
+        "when": "24 снежня, чацвер, 19:00–21:00",
+        "where": "Stand Up Lokal, ul. Stanisława Noakowskiego 16",
+        "price": "ад 80 злотых (standuplokal.pl)"
+      },
+      "uk": {
+        "title": "Святковий стендап білоруською",
+        "desc": "Досвідчені білоруські коміки Міхась Ільїн, Саша Калінкін, Антон Дзюбайло і Макс Канавал виступлять із найкращими жартами 2026 року.",
+        "when": "24 грудня, четвер, 19:00–21:00",
+        "where": "Stand Up Lokal, ul. Stanisława Noakowskiego 16",
+        "price": "від 80 злотих (standuplokal.pl)"
+      },
+      "de": {
+        "title": "Festliche Stand-up-Show auf Belarussisch",
+        "desc": "Erfahrene belarussische Comedians (Michas Iljin, Sascha Kalinkin, Anton Dsjubaila, Max Kanawal) zeigen ihre besten Witze 2026.",
+        "when": "Donnerstag, 24. Dezember, 19:00–21:00",
+        "where": "Stand Up Lokal, ul. Stanisława Noakowskiego 16",
+        "price": "ab 80 PLN (standuplokal.pl)"
+      }
+    },
+    {
+      "emoji": "✨",
+      "paid": true,
+      "ru": {
+        "title": "Выставка иллюминаций Winter Wonder Warsaw",
+        "desc": "Двухкилометровый световой маршрут: 14 тематических зон и более 300 светящихся фигур, включая динозавров в натуральную величину.",
+        "when": "кроме понедельника, 16:00–22:00",
+        "where": "Fort Wola 22",
+        "price": "онлайн 48 злотых, льготный 36; в кассе 55 и 40; семейные от 119"
+      },
+      "en": {
+        "title": "Winter Wonder Warsaw light show",
+        "desc": "A two-kilometre light trail with 14 themed zones and more than 300 glowing figures, including life-size dinosaurs.",
+        "when": "daily except Monday, 16:00–22:00",
+        "where": "Fort Wola 22",
+        "price": "online 48 PLN, reduced 36; at the desk 55 and 40; family from 119"
+      },
+      "pl": {
+        "title": "Wystawa iluminacji Winter Wonder Warsaw",
+        "desc": "Dwukilometrowa świetlna trasa: 14 stref tematycznych i ponad 300 świecących figur, w tym dinozaury naturalnej wielkości.",
+        "when": "codziennie oprócz poniedziałku, 16:00–22:00",
+        "where": "Fort Wola 22",
+        "price": "online 48 zł, ulgowy 36; w kasie 55 i 40; rodzinne od 119"
+      },
+      "be": {
+        "title": "Выстава ілюмінацый Winter Wonder Warsaw",
+        "desc": "Двухкіламетровы светлавы маршрут: 14 тэматычных зон і больш за 300 святлівых фігур, у тым ліку дыназаўры ў натуральную велічыню.",
+        "when": "акрамя панядзелка, 16:00–22:00",
+        "where": "Fort Wola 22",
+        "price": "анлайн 48 злотых, льготны 36; у касе 55 і 40; сямейныя ад 119"
+      },
+      "uk": {
+        "title": "Виставка ілюмінацій Winter Wonder Warsaw",
+        "desc": "Двокілометровий світловий маршрут: 14 тематичних зон і понад 300 сяйливих фігур, зокрема динозаври в натуральну величину.",
+        "when": "крім понеділка, 16:00–22:00",
+        "where": "Fort Wola 22",
+        "price": "онлайн 48 злотих, пільговий 36; у касі 55 і 40; сімейні від 119"
+      },
+      "de": {
+        "title": "Lichterausstellung Winter Wonder Warsaw",
+        "desc": "Zwei Kilometer Lichtweg mit 14 Themenzonen und über 300 leuchtenden Figuren, darunter lebensgroße Dinosaurier.",
+        "when": "täglich außer Montag, 16:00–22:00",
+        "where": "Fort Wola 22",
+        "price": "online 48 PLN, ermäßigt 36; an der Kasse 55 und 40; Familien ab 119"
+      }
+    },
+    {
+      "emoji": "🎤",
+      "paid": true,
+      "ru": {
+        "title": "Жёсткий стендап без милоты",
+        "desc": "Саша Калинкин, Дима Нарышкин, Егор Анисимов и Антон Дюбайло с самыми острыми шутками. Строго 18+, двери с 18:30.",
+        "when": "26 декабря, суббота, 19:00",
+        "where": "Stand Up Lokal, ul. Stanisława Noakowskiego 16",
+        "price": "от 60 злотых (standuplokal.pl)"
+      },
+      "en": {
+        "title": "Dark stand-up night, no cuteness",
+        "desc": "Sasha Kalinkin, Dima Naryshkin, Egor Anisimov and Anton Dziubaila with their edgiest material. Strictly 18+, doors 18:30.",
+        "when": "Saturday 26 December, 19:00",
+        "where": "Stand Up Lokal, ul. Stanisława Noakowskiego 16",
+        "price": "from 60 PLN (standuplokal.pl)"
+      },
+      "pl": {
+        "title": "Ostry stand-up bez słodkości",
+        "desc": "Sasza Kalinkin, Dima Naryszkin, Jegor Anisimow i Anton Dziubajło z najostrzejszymi żartami. Tylko 18+, wejście od 18:30.",
+        "when": "sobota 26 grudnia, 19:00",
+        "where": "Stand Up Lokal, ul. Stanisława Noakowskiego 16",
+        "price": "od 60 zł (standuplokal.pl)"
+      },
+      "be": {
+        "title": "Жорсткі стэндап без мімімі",
+        "desc": "Саша Калінкін, Дзіма Нарышкін, Ягор Анісімаў і Антон Дзюбайла з самымі вострымі жартамі. Строга 18+, дзверы з 18:30.",
+        "when": "26 снежня, субота, 19:00",
+        "where": "Stand Up Lokal, ul. Stanisława Noakowskiego 16",
+        "price": "ад 60 злотых (standuplokal.pl)"
+      },
+      "uk": {
+        "title": "Жорсткий стендап без милоти",
+        "desc": "Саша Калінкін, Діма Наришкін, Єгор Анісімов та Антон Дюбайло з найгострішими жартами. Суворо 18+, двері з 18:30.",
+        "when": "26 грудня, субота, 19:00",
+        "where": "Stand Up Lokal, ul. Stanisława Noakowskiego 16",
+        "price": "від 60 злотих (standuplokal.pl)"
+      },
+      "de": {
+        "title": "Derber Stand-up-Abend",
+        "desc": "Sascha Kalinkin, Dima Naryschkin, Jegor Anisimow und Anton Dsjubaila mit ihrem schärfsten Material. Nur ab 18, Einlass 18:30.",
+        "when": "Samstag, 26. Dezember, 19:00",
+        "where": "Stand Up Lokal, ul. Stanisława Noakowskiego 16",
+        "price": "ab 60 PLN (standuplokal.pl)"
+      }
+    },
+    {
+      "emoji": "⛸",
+      "paid": false,
+      "ru": {
+        "title": "Бесплатный крытый каток в Рембертуве",
+        "desc": "Крытый лёд работает даже в сочельник. Коньки бесплатные, за пару берут возвратный залог 10 злотых.",
+        "when": "24.12 9:00–15:00; 25.12 15:00–21:00; 26–27.12 10:00–21:00 (перерыв 15:00–16:00)",
+        "where": "ul. Ziemskiego 22",
+        "price": "бесплатно, залог за коньки 10 злотых"
+      },
+      "en": {
+        "title": "Free indoor ice rink in Rembertów",
+        "desc": "The covered rink is open even on Christmas Eve. Skates are free, with a refundable 10 PLN deposit per pair.",
+        "when": "24 Dec 9:00–15:00; 25 Dec 15:00–21:00; 26–27 Dec 10:00–21:00 (break 15:00–16:00)",
+        "where": "ul. Ziemskiego 22",
+        "price": "free, 10 PLN skate deposit"
+      },
+      "pl": {
+        "title": "Darmowe kryte lodowisko na Rembertowie",
+        "desc": "Kryta tafla działa nawet w Wigilię. Łyżwy są bezpłatne, za parę pobierana jest zwrotna kaucja 10 zł.",
+        "when": "24.12 9:00–15:00; 25.12 15:00–21:00; 26–27.12 10:00–21:00 (przerwa 15:00–16:00)",
+        "where": "ul. Ziemskiego 22",
+        "price": "bezpłatnie, kaucja za łyżwy 10 zł"
+      },
+      "be": {
+        "title": "Бясплатны крыты каток у Рэмбертуве",
+        "desc": "Крыты лёд працуе нават у куццю. Канькі бясплатныя, за пару бяруць зваротны залог 10 злотых.",
+        "when": "24.12 9:00–15:00; 25.12 15:00–21:00; 26–27.12 10:00–21:00 (перапынак 15:00–16:00)",
+        "where": "ul. Ziemskiego 22",
+        "price": "бясплатна, залог за канькі 10 злотых"
+      },
+      "uk": {
+        "title": "Безкоштовна крита ковзанка в Рембертуві",
+        "desc": "Крита крига працює навіть у Святвечір. Ковзани безкоштовні, за пару беруть поворотну заставу 10 злотих.",
+        "when": "24.12 9:00–15:00; 25.12 15:00–21:00; 26–27.12 10:00–21:00 (перерва 15:00–16:00)",
+        "where": "ul. Ziemskiego 22",
+        "price": "безкоштовно, застава за ковзани 10 злотих"
+      },
+      "de": {
+        "title": "Kostenlose Eishalle in Rembertów",
+        "desc": "Die überdachte Eisfläche ist sogar an Heiligabend offen. Schlittschuhe gratis, pro Paar 10 PLN Pfand.",
+        "when": "Do 24.12. 9:00–15:00; Fr 25.12. 15:00–21:00; 26.–27.12. 10:00–21:00 (Pause 15:00–16:00)",
+        "where": "ul. Ziemskiego 22",
+        "price": "kostenlos, 10 PLN Pfand für Schlittschuhe"
+      }
+    },
+    {
+      "emoji": "🎬",
+      "paid": true,
+      "ru": {
+        "title": "Допремьерные показы в кинотеатре Muranów",
+        "desc": "Новый фильм Кристиана Мунджиу «Фьорд» и «Природа любви» Родриго Сорогойена с Хавьером Бардемом.",
+        "when": "25–27 декабря: «Фьорд» в 16:00, «Природа любви» в 19:00",
+        "where": "Kino Muranów, ul. Andersa 5",
+        "price": "33–35 злотых"
+      },
+      "en": {
+        "title": "Preview screenings at Kino Muranów",
+        "desc": "Cristian Mungiu's new film \"Fjord\" and Rodrigo Sorogoyen's \"The Beloved\" with Javier Bardem.",
+        "when": "25–27 December: \"Fjord\" at 16:00, \"The Beloved\" at 19:00",
+        "where": "Kino Muranów, ul. Andersa 5",
+        "price": "33–35 PLN"
+      },
+      "pl": {
+        "title": "Pokazy przedpremierowe w Kinie Muranów",
+        "desc": "Nowy film Cristiana Mungiu „Fiord” oraz film Rodriga Sorogoyena z Javierem Bardemem.",
+        "when": "25–27 grudnia: „Fiord” o 16:00, film Sorogoyena o 19:00",
+        "where": "Kino Muranów, ul. Andersa 5",
+        "price": "33–35 zł"
+      },
+      "be": {
+        "title": "Перадпрэм’ерныя паказы ў кіно Muranów",
+        "desc": "Новы фільм Крысціяна Мунджыу «Фіёрд» і «Прырода кахання» Радрыга Сарагоена з Хаўерам Бардэмам.",
+        "when": "25–27 снежня: «Фіёрд» а 16:00, «Прырода кахання» а 19:00",
+        "where": "Kino Muranów, ul. Andersa 5",
+        "price": "33–35 злотых"
+      },
+      "uk": {
+        "title": "Допрем’єрні покази в кінотеатрі Muranów",
+        "desc": "Новий фільм Крістіана Мунджіу «Фйорд» і «Природа кохання» Родріго Сорогоєна з Хав’єром Бардемом.",
+        "when": "25–27 грудня: «Фйорд» о 16:00, «Природа кохання» о 19:00",
+        "where": "Kino Muranów, ul. Andersa 5",
+        "price": "33–35 злотих"
+      },
+      "de": {
+        "title": "Vorpremieren im Kino Muranów",
+        "desc": "Cristian Mungius neuer Film „Fjord“ und ein Film von Rodrigo Sorogoyen mit Javier Bardem.",
+        "when": "25.–27. Dezember: „Fjord“ um 16:00, Sorogoyens Film um 19:00",
+        "where": "Kino Muranów, ul. Andersa 5",
+        "price": "33–35 PLN"
+      }
+    },
+    {
+      "emoji": "🕺",
+      "paid": true,
+      "ru": {
+        "title": "Техно-вечеринка в сочельник",
+        "desc": "Wigilia na Smolnej: ночь электронной музыки с диджеем vitcat.",
+        "when": "24 декабря с 23:00",
+        "where": "Smolna, ul. Smolna 38",
+        "price": "платный"
+      },
+      "en": {
+        "title": "Christmas Eve techno party",
+        "desc": "Wigilia na Smolnej: a night of electronic music with DJ vitcat.",
+        "when": "24 December from 23:00",
+        "where": "Smolna, ul. Smolna 38",
+        "price": "paid entry"
+      },
+      "pl": {
+        "title": "Wigilijna impreza techno",
+        "desc": "Wigilia na Smolnej: noc z muzyką elektroniczną i DJ-em vitcat.",
+        "when": "24 grudnia od 23:00",
+        "where": "Smolna, ul. Smolna 38",
+        "price": "wstęp płatny"
+      },
+      "be": {
+        "title": "Тэхна-вечарына ў куццю",
+        "desc": "Wigilia na Smolnej: ноч электроннай музыкі з дыджэем vitcat.",
+        "when": "24 снежня з 23:00",
+        "where": "Smolna, ul. Smolna 38",
+        "price": "платны"
+      },
+      "uk": {
+        "title": "Техно-вечірка у Святвечір",
+        "desc": "Wigilia na Smolnej: ніч електронної музики з діджеєм vitcat.",
+        "when": "24 грудня з 23:00",
+        "where": "Smolna, ul. Smolna 38",
+        "price": "платний"
+      },
+      "de": {
+        "title": "Techno-Party an Heiligabend",
+        "desc": "Wigilia na Smolnej: eine Nacht elektronischer Musik mit DJ vitcat.",
+        "when": "Donnerstag, 24. Dezember, ab 23:00",
+        "where": "Smolna, ul. Smolna 38",
+        "price": "kostenpflichtig"
+      }
+    },
+    {
+      "emoji": "🚋",
+      "paid": true,
+      "ru": {
+        "title": "Праздничные ретротрамваи",
+        "desc": "Исторические вагоны выходят на маршрут M через Прагу и центр; там, где нет компостеров, билеты отмечают кондукторы.",
+        "when": "26 декабря, 12:00–17:00",
+        "where": "от Dworzec Wschodni (Kijowska) 01 до Wojnicka 02",
+        "price": "обычные билеты городского транспорта"
+      },
+      "en": {
+        "title": "Holiday vintage trams",
+        "desc": "Historic cars run on line M through Praga and the centre; where there are no validators, conductors mark tickets.",
+        "when": "26 December, 12:00–17:00",
+        "where": "from Dworzec Wschodni (Kijowska) 01 to Wojnicka 02",
+        "price": "regular public transport tickets"
+      },
+      "pl": {
+        "title": "Świąteczne zabytkowe tramwaje",
+        "desc": "Historyczne wagony kursują na linii M przez Pragę i centrum; gdzie nie ma kasowników, bilety oznaczają konduktorzy.",
+        "when": "26 grudnia, 12:00–17:00",
+        "where": "od przystanku Dworzec Wschodni (Kijowska) 01 do Wojnickiej 02",
+        "price": "zwykłe bilety komunikacji miejskiej"
+      },
+      "be": {
+        "title": "Святочныя рэтратрамваі",
+        "desc": "Гістарычныя вагоны курсуюць па маршруце M праз Прагу і цэнтр; там, дзе няма кампосцераў, квіткі адзначаюць кандуктары.",
+        "when": "26 снежня, 12:00–17:00",
+        "where": "ад Dworzec Wschodni (Kijowska) 01 да Wojnicka 02",
+        "price": "звычайныя квіткі гарадскога транспарту"
+      },
+      "uk": {
+        "title": "Святкові ретротрамваї",
+        "desc": "Історичні вагони курсують маршрутом M через Прагу й центр; де немає компостерів, квитки позначають кондуктори.",
+        "when": "26 грудня, 12:00–17:00",
+        "where": "від Dworzec Wschodni (Kijowska) 01 до Wojnicka 02",
+        "price": "звичайні квитки міського транспорту"
+      },
+      "de": {
+        "title": "Historische Weihnachtstrams",
+        "desc": "Oldtimer-Wagen fahren auf der Linie M durch Praga und das Zentrum; ohne Entwerter stempeln Schaffner die Tickets.",
+        "when": "Samstag, 26. Dezember, 12:00–17:00",
+        "where": "ab Dworzec Wschodni (Kijowska) 01 bis Wojnicka 02",
+        "price": "normale ÖPNV-Tickets"
+      }
+    },
+    {
+      "emoji": "🏊",
+      "paid": false,
+      "ru": {
+        "title": "Бесплатные бассейны и спортзалы после праздников",
+        "desc": "Акция «Rusz się, Warszawo, po Świętach!»: один сеанс бесплатно по карте варшавянина в семи городских спортцентрах, например в бассейнах Inflancka, Grzybowska и Polonia.",
+        "when": "27 декабря (акция до 31 декабря)",
+        "where": "7 городских спортцентров, в том числе ul. Inflancka 8, ul. Grzybowska 35A, ul. Konwiktorska 6",
+        "price": "бесплатно по карте варшавянина"
+      },
+      "en": {
+        "title": "Free pools and gyms after Christmas",
+        "desc": "\"Rusz się, Warszawo, po Świętach!\": one free session with the Warsaw city card at seven municipal sports centres, e.g. the Inflancka, Grzybowska and Polonia pools.",
+        "when": "27 December (offer runs to 31 December)",
+        "where": "7 city sports centres, incl. ul. Inflancka 8, ul. Grzybowska 35A, ul. Konwiktorska 6",
+        "price": "free with the Warsaw city card"
+      },
+      "pl": {
+        "title": "Darmowe baseny i siłownie po świętach",
+        "desc": "Akcja „Rusz się, Warszawo, po Świętach!”: jedna darmowa sesja z Kartą warszawiaka w siedmiu miejskich ośrodkach sportowych, m.in. na basenach Inflancka, Grzybowska i Polonia.",
+        "when": "27 grudnia (akcja do 31 grudnia)",
+        "where": "7 miejskich ośrodków, m.in. ul. Inflancka 8, ul. Grzybowska 35A, ul. Konwiktorska 6",
+        "price": "bezpłatnie z Kartą warszawiaka"
+      },
+      "be": {
+        "title": "Бясплатныя басейны і спортзалы пасля святаў",
+        "desc": "Акцыя «Rusz się, Warszawo, po Świętach!»: адзін бясплатны сеанс па карце варшавяніна ў сямі гарадскіх спортцэнтрах, напрыклад у басейнах Inflancka, Grzybowska і Polonia.",
+        "when": "27 снежня (акцыя да 31 снежня)",
+        "where": "7 гарадскіх спортцэнтраў, у тым ліку ul. Inflancka 8, ul. Grzybowska 35A, ul. Konwiktorska 6",
+        "price": "бясплатна па карце варшавяніна"
+      },
+      "uk": {
+        "title": "Безкоштовні басейни й спортзали після свят",
+        "desc": "Акція «Rusz się, Warszawo, po Świętach!»: один безкоштовний сеанс за карткою варшав’янина у семи міських спортцентрах, зокрема в басейнах Inflancka, Grzybowska та Polonia.",
+        "when": "27 грудня (акція до 31 грудня)",
+        "where": "7 міських спортцентрів, зокрема ul. Inflancka 8, ul. Grzybowska 35A, ul. Konwiktorska 6",
+        "price": "безкоштовно за карткою варшав’янина"
+      },
+      "de": {
+        "title": "Gratis Schwimmbäder und Sporthallen nach den Feiertagen",
+        "desc": "Aktion „Rusz się, Warszawo, po Świętach!“: eine Gratiseinheit mit der Warschauer Stadtkarte in sieben städtischen Sportzentren, z. B. in den Bädern Inflancka, Grzybowska und Polonia.",
+        "when": "Sonntag, 27. Dezember (Aktion bis 31. Dezember)",
+        "where": "7 städtische Sportzentren, u. a. ul. Inflancka 8, ul. Grzybowska 35A, ul. Konwiktorska 6",
+        "price": "kostenlos mit Stadtkarte"
+      }
+    },
+    {
+      "emoji": "🎄",
+      "paid": false,
+      "ru": {
+        "title": "Рождественский городок Flora Point бесплатно",
+        "desc": "Кабинет Миколая, мышиная деревня, заснеженный альпийский курорт и украшенные ёлки в отапливаемом помещении. 24–26 декабря закрыто.",
+        "when": "27 декабря, 9:00–16:00",
+        "where": "Flora Point, ul. Mrówcza 212",
+        "price": "свободный"
+      },
+      "en": {
+        "title": "Flora Point Christmas village, now free",
+        "desc": "Santa's office, a mouse village, a snowy alpine resort and decorated trees in a heated hall. Closed 24–26 December.",
+        "when": "27 December, 9:00–16:00",
+        "where": "Flora Point, ul. Mrówcza 212",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Świąteczne miasteczko Flora Point za darmo",
+        "desc": "Gabinet Mikołaja, mysia wioska, ośnieżony alpejski kurort i udekorowane choinki w ogrzewanej hali. 24–26 grudnia zamknięte.",
+        "when": "27 grudnia, 9:00–16:00",
+        "where": "Flora Point, ul. Mrówcza 212",
+        "price": "wstęp wolny"
+      },
+      "be": {
+        "title": "Калядны гарадок Flora Point бясплатна",
+        "desc": "Кабінет Мікалая, мышыная вёска, заснежаны альпійскі курорт і ўпрыгожаныя елкі ў ацяпляным памяшканні. 24–26 снежня зачынена.",
+        "when": "27 снежня, 9:00–16:00",
+        "where": "Flora Point, ul. Mrówcza 212",
+        "price": "свабодны"
+      },
+      "uk": {
+        "title": "Різдвяне містечко Flora Point безкоштовно",
+        "desc": "Кабінет Миколая, мишаче село, засніжений альпійський курорт і прикрашені ялинки в опалюваному приміщенні. 24–26 грудня зачинено.",
+        "when": "27 грудня, 9:00–16:00",
+        "where": "Flora Point, ul. Mrówcza 212",
+        "price": "вільний"
+      },
+      "de": {
+        "title": "Weihnachtsdorf Flora Point jetzt gratis",
+        "desc": "Nikolaus-Büro, Mäusedorf, verschneiter Alpenort und geschmückte Bäume in einer beheizten Halle. 24.–26. Dezember geschlossen.",
+        "when": "Sonntag, 27. Dezember, 9:00–16:00",
+        "where": "Flora Point, ul. Mrówcza 212",
+        "price": "frei"
+      }
+    },
+    {
+      "emoji": "🎠",
+      "paid": false,
+      "ru": {
+        "title": "Танцевальный марафон и электромотоциклы для детей",
+        "desc": "Семейное воскресенье в Hulakula: марафон Just Dance, затем катание на электромотоциклах для детей 6–14 лет (рост 100–160 см, до 65 кг, умеющих ездить на велосипеде).",
+        "when": "27 декабря: 12:00 танцы, 15:00 мотоциклы",
+        "where": "Hulakula, ul. Jagiellońska 82B",
+        "price": "свободный"
+      },
+      "en": {
+        "title": "Dance marathon and electric motorbikes for kids",
+        "desc": "Family Sunday at Hulakula: a Just Dance marathon, then electric motorbike rides for ages 6–14 (100–160 cm, up to 65 kg, able to ride a bicycle).",
+        "when": "27 December: dancing 12:00, motorbikes 15:00",
+        "where": "Hulakula, ul. Jagiellońska 82B",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Maraton taneczny i elektryczne motocykle dla dzieci",
+        "desc": "Rodzinna niedziela w Hulakula: maraton Just Dance, potem przejażdżki na elektrycznych motocyklach dla dzieci 6–14 lat (100–160 cm, do 65 kg, umiejących jeździć na rowerze).",
+        "when": "27 grudnia: tańce 12:00, motocykle 15:00",
+        "where": "Hulakula, ul. Jagiellońska 82B",
+        "price": "wstęp wolny"
+      },
+      "be": {
+        "title": "Танцавальны марафон і электраматацыклы для дзяцей",
+        "desc": "Сямейная нядзеля ў Hulakula: марафон Just Dance, потым катанне на электраматацыклах для дзяцей 6–14 гадоў (рост 100–160 см, да 65 кг, хто ўмее ездзіць на ровары).",
+        "when": "27 снежня: 12:00 танцы, 15:00 матацыклы",
+        "where": "Hulakula, ul. Jagiellońska 82B",
+        "price": "свабодны"
+      },
+      "uk": {
+        "title": "Танцювальний марафон і електромотоцикли для дітей",
+        "desc": "Сімейна неділя в Hulakula: марафон Just Dance, потім катання на електромотоциклах для дітей 6–14 років (зріст 100–160 см, до 65 кг, які вміють їздити на велосипеді).",
+        "when": "27 грудня: 12:00 танці, 15:00 мотоцикли",
+        "where": "Hulakula, ul. Jagiellońska 82B",
+        "price": "вільний"
+      },
+      "de": {
+        "title": "Tanzmarathon und E-Motorräder für Kinder",
+        "desc": "Familiensonntag bei Hulakula: Just-Dance-Marathon, dann E-Motorrad-Fahrten für Kinder von 6 bis 14 (100–160 cm, bis 65 kg, die Rad fahren können).",
+        "when": "Sonntag, 27. Dezember: Tanz 12:00, Motorräder 15:00",
+        "where": "Hulakula, ul. Jagiellońska 82B",
+        "price": "frei"
+      }
+    },
+    {
+      "emoji": "🎶",
+      "paid": false,
+      "ru": {
+        "title": "Концерт украинских колядок «От тьмы к свету»",
+        "desc": "Живая музыка, колядки и подарки для тех, кто встречает Рождество вдали от дома. Нужна регистрация на каждого гостя.",
+        "when": "27 декабря, воскресенье, 10:30",
+        "where": "Церковь SVITLO, Al. Jerozolimskie 133A",
+        "price": "свободный, по регистрации"
+      },
+      "en": {
+        "title": "\"From Darkness to Light\" Ukrainian carol concert",
+        "desc": "Live music, carols and gifts for people spending Christmas far from home. Each guest must register.",
+        "when": "Sunday 27 December, 10:30",
+        "where": "SVITLO church, Al. Jerozolimskie 133A",
+        "price": "free, registration required"
+      },
+      "pl": {
+        "title": "Koncert ukraińskich kolęd „Od ciemności do światła”",
+        "desc": "Muzyka na żywo, kolędy i upominki dla tych, którzy spędzają święta daleko od domu. Każdy gość musi się zapisać.",
+        "when": "niedziela 27 grudnia, 10:30",
+        "where": "Kościół SVITLO, Al. Jerozolimskie 133A",
+        "price": "bezpłatnie, z rejestracją"
+      },
+      "be": {
+        "title": "Канцэрт украінскіх калядак «Ад цемры да святла»",
+        "desc": "Жывая музыка, калядкі і падарункі для тых, хто сустракае Каляды далёка ад дому. Патрэбна рэгістрацыя кожнага госця.",
+        "when": "27 снежня, нядзеля, 10:30",
+        "where": "Царква SVITLO, Al. Jerozolimskie 133A",
+        "price": "свабодны, праз рэгістрацыю"
+      },
+      "uk": {
+        "title": "Концерт українських колядок «Від темряви до світла»",
+        "desc": "Жива музика, колядки й подарунки для тих, хто зустрічає Різдво далеко від дому. Потрібна реєстрація кожного гостя.",
+        "when": "27 грудня, неділя, 10:30",
+        "where": "Церква SVITLO, Al. Jerozolimskie 133A",
+        "price": "вільний, за реєстрацією"
+      },
+      "de": {
+        "title": "Ukrainisches Weihnachtskonzert „Vom Dunkel zum Licht“",
+        "desc": "Livemusik, Lieder und Geschenke für alle, die Weihnachten fern von zu Hause feiern. Jeder Gast muss sich anmelden.",
+        "when": "Sonntag, 27. Dezember, 10:30",
+        "where": "SVITLO-Kirche, Al. Jerozolimskie 133A",
+        "price": "frei, mit Anmeldung"
+      }
+    },
+    {
+      "emoji": "🎠",
+      "paid": false,
+      "ru": {
+        "title": "Рождественский праздник для детей в LOGOS",
+        "desc": "Праздник на украинском для детей 3–14 лет: рождественская история, колядки, весёлый квест и подарки. Нужна регистрация.",
+        "when": "27 декабря, воскресенье, 16:00–17:00",
+        "where": "Евангельская церковь LOGOS (адрес на странице события)",
+        "price": "бесплатно, по регистрации"
+      },
+      "en": {
+        "title": "Children's Christmas party at LOGOS church",
+        "desc": "A Ukrainian-language party for ages 3–14: the Christmas story, carols, a fun quest and gifts. Registration required.",
+        "when": "Sunday 27 December, 16:00–17:00",
+        "where": "LOGOS Evangelical Church (address on the event page)",
+        "price": "free, registration required"
+      },
+      "pl": {
+        "title": "Świąteczna zabawa dla dzieci w kościele LOGOS",
+        "desc": "Impreza po ukraińsku dla dzieci 3–14 lat: historia Bożego Narodzenia, kolędy, wesoła gra terenowa i prezenty. Obowiązują zapisy.",
+        "when": "niedziela 27 grudnia, 16:00–17:00",
+        "where": "Kościół ewangeliczny LOGOS (adres na stronie wydarzenia)",
+        "price": "bezpłatnie, z rejestracją"
+      },
+      "be": {
+        "title": "Каляднае свята для дзяцей у царкве LOGOS",
+        "desc": "Свята на ўкраінскай мове для дзяцей 3–14 гадоў: калядная гісторыя, калядкі, вясёлы квэст і падарункі. Патрэбна рэгістрацыя.",
+        "when": "27 снежня, нядзеля, 16:00–17:00",
+        "where": "Евангельская царква LOGOS (адрас на старонцы падзеі)",
+        "price": "бясплатна, праз рэгістрацыю"
+      },
+      "uk": {
+        "title": "Різдвяне свято для дітей у церкві LOGOS",
+        "desc": "Свято українською для дітей 3–14 років: різдвяна історія, колядки, веселий квест і подарунки. Потрібна реєстрація.",
+        "when": "27 грудня, неділя, 16:00–17:00",
+        "where": "Євангельська церква LOGOS (адреса на сторінці події)",
+        "price": "безкоштовно, за реєстрацією"
+      },
+      "de": {
+        "title": "Kinder-Weihnachtsfest in der LOGOS-Kirche",
+        "desc": "Fest auf Ukrainisch für Kinder von 3 bis 14: Weihnachtsgeschichte, Lieder, Quest und Geschenke. Anmeldung nötig.",
+        "when": "Sonntag, 27. Dezember, 16:00–17:00",
+        "where": "Evangelische Kirche LOGOS (Adresse auf der Veranstaltungsseite)",
+        "price": "kostenlos, mit Anmeldung"
+      }
+    },
+    {
+      "emoji": "🛍",
+      "paid": false,
+      "ru": {
+        "title": "Рождественская ярмарка под Дворцом культуры",
+        "desc": "Крупнейшая ярмарка города: более 200 прилавков с рукоделием и едой, карусели и подсвеченные аллеи. В сочельник закрыта.",
+        "when": "25–26 декабря 12:00–22:00, 27 декабря 11:00–22:00",
+        "where": "plac Defilad и plac Centralny",
+        "price": "вход бесплатный"
+      },
+      "en": {
+        "title": "Christmas market by the Palace of Culture",
+        "desc": "The city's biggest market: over 200 stalls with crafts and food, carousels and lit-up alleys. Closed on Christmas Eve.",
+        "when": "25–26 December 12:00–22:00, 27 December 11:00–22:00",
+        "where": "plac Defilad and plac Centralny",
+        "price": "free entry"
+      },
+      "pl": {
+        "title": "Jarmark świąteczny pod Pałacem Kultury",
+        "desc": "Największy jarmark w mieście: ponad 200 stoisk z rękodziełem i jedzeniem, karuzele i świetlne alejki. W Wigilię zamknięty.",
+        "when": "25–26 grudnia 12:00–22:00, 27 grudnia 11:00–22:00",
+        "where": "plac Defilad i plac Centralny",
+        "price": "wstęp wolny"
+      },
+      "be": {
+        "title": "Калядны кірмаш каля Палаца культуры",
+        "desc": "Самы вялікі кірмаш горада: больш за 200 прылаўкаў з рукадзеллем і ежай, каруселі і падсвечаныя алеі. У куццю зачынены.",
+        "when": "25–26 снежня 12:00–22:00, 27 снежня 11:00–22:00",
+        "where": "plac Defilad і plac Centralny",
+        "price": "уваход бясплатны"
+      },
+      "uk": {
+        "title": "Різдвяний ярмарок під Палацом культури",
+        "desc": "Найбільший ярмарок міста: понад 200 прилавків із рукоділлям та їжею, каруселі й підсвічені алеї. У Святвечір зачинений.",
+        "when": "25–26 грудня 12:00–22:00, 27 грудня 11:00–22:00",
+        "where": "plac Defilad і plac Centralny",
+        "price": "вхід безкоштовний"
+      },
+      "de": {
+        "title": "Weihnachtsmarkt am Kulturpalast",
+        "desc": "Der größte Markt der Stadt: über 200 Stände mit Handwerk und Essen, Karussells und beleuchtete Wege. An Heiligabend geschlossen.",
+        "when": "25.–26. Dezember 12:00–22:00, 27.12. 11:00–22:00",
+        "where": "plac Defilad und plac Centralny",
+        "price": "Eintritt frei"
+      }
+    },
+    {
+      "emoji": "🍲",
+      "paid": false,
+      "ru": {
+        "title": "Общий сочельник в EXPO XXI",
+        "desc": "Фонд Wolne Miejsce накрывает стол для тех, кто не хочет быть один: праздничные блюда, вертеп, облатка и колядки. Без записи, вход с 14:00.",
+        "when": "24 декабря, четверг, 15:00",
+        "where": "EXPO XXI, ul. Prądzyńskiego 12/14",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Shared Christmas Eve dinner at EXPO XXI",
+        "desc": "The Wolne Miejsce foundation sets a table for anyone who does not want to be alone: festive dishes, a nativity scene, opłatek wafer and carols. No sign-up, doors 14:00.",
+        "when": "Thursday 24 December, 15:00",
+        "where": "EXPO XXI, ul. Prądzyńskiego 12/14",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Wigilia dla samotnych w EXPO XXI",
+        "desc": "Fundacja Wolne Miejsce nakrywa wspólny stół dla tych, którzy nie chcą być sami: wigilijne potrawy, szopka, opłatek i kolędy. Bez zapisów, wejście od 14:00.",
+        "when": "czwartek 24 grudnia, 15:00",
+        "where": "EXPO XXI, ul. Prądzyńskiego 12/14",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Агульная куцця ў EXPO XXI",
+        "desc": "Фонд Wolne Miejsce накрывае стол для тых, хто не хоча быць адзін: святочныя стравы, батлейка, аплатка і калядкі. Без запісу, уваход з 14:00.",
+        "when": "24 снежня, чацвер, 15:00",
+        "where": "EXPO XXI, ul. Prądzyńskiego 12/14",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Спільний Святвечір у EXPO XXI",
+        "desc": "Фонд Wolne Miejsce накриває стіл для тих, хто не хоче бути сам: святкові страви, вертеп, облатка й колядки. Без запису, вхід з 14:00.",
+        "when": "24 грудня, четвер, 15:00",
+        "where": "EXPO XXI, ul. Prądzyńskiego 12/14",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Gemeinsamer Heiligabend in der EXPO XXI",
+        "desc": "Die Stiftung Wolne Miejsce deckt den Tisch für alle, die nicht allein sein möchten: Festessen, Krippe, Oblate und Lieder. Ohne Anmeldung, Einlass ab 14:00.",
+        "when": "Donnerstag, 24. Dezember, 15:00",
+        "where": "EXPO XXI, ul. Prądzyńskiego 12/14",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "✨",
+      "paid": false,
+      "ru": {
+        "title": "Праздничная иллюминация и варшавские легенды",
+        "desc": "Светящиеся Базилишк, Каменный Медведь и Золотая Утка, Шопен и Кюри, световой лабиринт для детей; анимация на Pałac Staszica.",
+        "when": "24–27 декабря после заката",
+        "where": "Королевский тракт, Старе и Нове Място, plac Centralny, park Świętokrzyski",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Holiday lights and Warsaw legends",
+        "desc": "Glowing Basilisk, Stone Bear and Golden Duck figures, Chopin and Curie, a light maze for children and projections on the Staszic Palace.",
+        "when": "24–27 December after dusk",
+        "where": "Royal Route, Old and New Town, plac Centralny, Świętokrzyski Park",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Świąteczna iluminacja i warszawskie legendy",
+        "desc": "Świecące figury Bazyliszka, Kamiennego Niedźwiedzia i Złotej Kaczki, Chopin i Curie, świetlny labirynt dla dzieci oraz animacje na Pałacu Staszica.",
+        "when": "24–27 grudnia po zmroku",
+        "where": "Trakt Królewski, Stare i Nowe Miasto, plac Centralny, park Świętokrzyski",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Святочная ілюмінацыя і варшаўскія легенды",
+        "desc": "Святлівыя Васіліск, Каменны Мядзведзь і Залатая Качка, Шапэн і Кюры, светлавы лабірынт для дзяцей і анімацыя на Палацы Сташыца.",
+        "when": "24–27 снежня пасля захаду сонца",
+        "where": "Каралеўскі тракт, Старое і Новае Места, plac Centralny, park Świętokrzyski",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Святкова ілюмінація та варшавські легенди",
+        "desc": "Сяйливі Василіск, Кам’яний Ведмідь і Золота Качка, Шопен і Кюрі, світловий лабіринт для дітей та анімація на Палаці Сташиця.",
+        "when": "24–27 грудня після заходу сонця",
+        "where": "Королівський тракт, Старе й Нове Място, plac Centralny, park Świętokrzyski",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Weihnachtsbeleuchtung und Warschauer Legenden",
+        "desc": "Leuchtende Figuren von Basilisk, Steinbär und Goldener Ente, Chopin und Curie, Lichtlabyrinth für Kinder und Projektionen am Staszic-Palast.",
+        "when": "24.–27. Dezember nach Sonnenuntergang",
+        "where": "Königsweg, Alt- und Neustadt, plac Centralny, Świętokrzyski-Park",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "⛲",
+      "paid": false,
+      "ru": {
+        "title": "Зимнее световое шоу фонтанов",
+        "desc": "Вместо водных спектаклей идут 15-минутные световые показы под музыку, в том числе в сочельник; инсталляция горит до 22:00.",
+        "when": "24–27 декабря в 16:00, 17:00, 18:00, 19:00 и 20:00",
+        "where": "Multimedialny Park Fontann, skwer 1 Dywizji Pancernej WP",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Winter light show at the Fountain Park",
+        "desc": "Instead of water shows, 15-minute light shows set to music, including on Christmas Eve; the installation is lit until 22:00.",
+        "when": "24–27 December at 16:00, 17:00, 18:00, 19:00 and 20:00",
+        "where": "Multimedia Fountain Park, skwer 1 Dywizji Pancernej WP",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Zimowe pokazy w Multimedialnym Parku Fontann",
+        "desc": "Zamiast widowisk wodnych 15-minutowe pokazy świetlne z muzyką, także w Wigilię; instalację można oglądać do 22:00.",
+        "when": "24–27 grudnia o 16:00, 17:00, 18:00, 19:00 i 20:00",
+        "where": "Multimedialny Park Fontann, skwer 1 Dywizji Pancernej WP",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Зімовае светлавое шоу фантанаў",
+        "desc": "Замест водных спектакляў ідуць 15-хвілінныя светлавыя паказы пад музыку, у тым ліку ў куццю; інсталяцыя гарыць да 22:00.",
+        "when": "24–27 снежня а 16:00, 17:00, 18:00, 19:00 і 20:00",
+        "where": "Multimedialny Park Fontann, skwer 1 Dywizji Pancernej WP",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Зимове світлове шоу фонтанів",
+        "desc": "Замість водних вистав тривають 15-хвилинні світлові покази під музику, зокрема у Святвечір; інсталяція світиться до 22:00.",
+        "when": "24–27 грудня о 16:00, 17:00, 18:00, 19:00 і 20:00",
+        "where": "Multimedialny Park Fontann, skwer 1 Dywizji Pancernej WP",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Winterliche Lichtshow im Fontänenpark",
+        "desc": "Statt Wasserspielen 15-minütige Lichtshows mit Musik, auch an Heiligabend; die Installation leuchtet bis 22:00.",
+        "when": "24.–27. Dezember um 16, 17, 18, 19 und 20 Uhr",
+        "where": "Multimedia-Fontänenpark, skwer 1 Dywizji Pancernej WP",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "✨",
+      "paid": false,
+      "ru": {
+        "title": "Интерактивный сад света в park Świętokrzyski",
+        "desc": "Подсвеченные цветы и бабочки и 50-метровая аллея, где анимация реагирует на движения прохожих.",
+        "when": "24–27 декабря после заката",
+        "where": "park Świętokrzyski у Дворца культуры и науки",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Interactive light garden in Świętokrzyski Park",
+        "desc": "Glowing flowers and butterflies and a 50-metre alley where the animations respond to your movements.",
+        "when": "24–27 December after dusk",
+        "where": "Świętokrzyski Park by the Palace of Culture",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Interaktywny ogród świateł w parku Świętokrzyskim",
+        "desc": "Świecące kwiaty i motyle oraz 50-metrowa aleja, na której animacje reagują na ruch przechodniów.",
+        "when": "24–27 grudnia po zmroku",
+        "where": "park Świętokrzyski przy Pałacu Kultury i Nauki",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Інтэрактыўны сад святла ў park Świętokrzyski",
+        "desc": "Падсвечаныя кветкі і матылькі і 50-метровая алея, дзе анімацыя рэагуе на рух мінакоў.",
+        "when": "24–27 снежня пасля захаду сонца",
+        "where": "park Świętokrzyski каля Палаца культуры і навукі",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Інтерактивний сад світла в park Świętokrzyski",
+        "desc": "Підсвічені квіти й метелики та 50-метрова алея, де анімація реагує на рух перехожих.",
+        "when": "24–27 грудня після заходу сонця",
+        "where": "park Świętokrzyski біля Палацу культури і науки",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Interaktiver Lichtgarten im Świętokrzyski-Park",
+        "desc": "Leuchtende Blumen und Schmetterlinge und eine 50 Meter lange Allee, deren Animationen auf Bewegungen reagieren.",
+        "when": "24.–27. Dezember nach Sonnenuntergang",
+        "where": "Świętokrzyski-Park am Kulturpalast",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🖼",
+      "paid": false,
+      "ru": {
+        "title": "Выставка «Kolorowy Albinos» в отеле",
+        "desc": "Более ста работ пяти художников ар-брют и аутсайдерского искусства в лобби, коридорах и ресторане.",
+        "when": "24–27 декабря, ежедневно",
+        "where": "Leonardo Royal Hotel Warsaw, ul. Grzybowska 45",
+        "price": "свободный"
+      },
+      "en": {
+        "title": "\"Kolorowy Albinos\" exhibition in a hotel",
+        "desc": "Over a hundred works by five art brut and outsider artists in the lobby, corridors and restaurant.",
+        "when": "24–27 December, daily",
+        "where": "Leonardo Royal Hotel Warsaw, ul. Grzybowska 45",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Wystawa „Kolorowy Albinos” w hotelu",
+        "desc": "Ponad sto prac pięciu twórców art brut i sztuki outsiderów w lobby, na korytarzach i w restauracji.",
+        "when": "24–27 grudnia, codziennie",
+        "where": "Leonardo Royal Hotel Warsaw, ul. Grzybowska 45",
+        "price": "wstęp wolny"
+      },
+      "be": {
+        "title": "Выстава «Kolorowy Albinos» у гатэлі",
+        "desc": "Больш за сто прац пяці мастакоў ар-брут і аўтсайдарскага мастацтва ў лобі, калідорах і рэстаране.",
+        "when": "24–27 снежня, штодня",
+        "where": "Leonardo Royal Hotel Warsaw, ul. Grzybowska 45",
+        "price": "свабодны"
+      },
+      "uk": {
+        "title": "Виставка «Kolorowy Albinos» у готелі",
+        "desc": "Понад сто робіт п’яти художників ар-брют і мистецтва аутсайдерів у лобі, коридорах і ресторані.",
+        "when": "24–27 грудня, щодня",
+        "where": "Leonardo Royal Hotel Warsaw, ul. Grzybowska 45",
+        "price": "вільний"
+      },
+      "de": {
+        "title": "Ausstellung „Kolorowy Albinos“ im Hotel",
+        "desc": "Über hundert Werke von fünf Art-brut- und Outsider-Künstlern in Lobby, Fluren und Restaurant.",
+        "when": "24.–27. Dezember, täglich",
+        "where": "Leonardo Royal Hotel Warsaw, ul. Grzybowska 45",
+        "price": "frei"
+      }
+    },
+    {
+      "emoji": "⛸",
+      "paid": false,
+      "ru": {
+        "title": "Бесплатный каток у Дворца культуры",
+        "desc": "Открытый лёд рядом с ярмаркой; коньки под возвратный залог, утренние сеансы проходят в тишине.",
+        "when": "24.12 10:00–13:00; 26–27.12 10:00–13:00, 14:00–17:00 и 18:00–21:00",
+        "where": "plac Defilad 1, со стороны ul. Świętokrzyska",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Free ice rink at the Palace of Culture",
+        "desc": "Outdoor ice next to the market; skates for a refundable deposit, morning sessions are quiet hours.",
+        "when": "24 Dec 10:00–13:00; 26–27 Dec 10:00–13:00, 14:00–17:00 and 18:00–21:00",
+        "where": "plac Defilad 1, ul. Świętokrzyska side",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Darmowe lodowisko przy Pałacu Kultury",
+        "desc": "Odkryta tafla obok jarmarku; łyżwy za zwrotną kaucją, poranne sesje to godziny ciszy.",
+        "when": "24.12 10:00–13:00; 26–27.12 10:00–13:00, 14:00–17:00 i 18:00–21:00",
+        "where": "plac Defilad 1, od strony ul. Świętokrzyskiej",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Бясплатны каток каля Палаца культуры",
+        "desc": "Адкрыты лёд побач з кірмашом; канькі пад зваротны залог, ранішнія сеансы праходзяць у цішыні.",
+        "when": "24.12 10:00–13:00; 26–27.12 10:00–13:00, 14:00–17:00 і 18:00–21:00",
+        "where": "plac Defilad 1, з боку ul. Świętokrzyska",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Безкоштовна ковзанка біля Палацу культури",
+        "desc": "Відкрита крига поруч із ярмарком; ковзани під поворотну заставу, ранкові сеанси проходять у тиші.",
+        "when": "24.12 10:00–13:00; 26–27.12 10:00–13:00, 14:00–17:00 і 18:00–21:00",
+        "where": "plac Defilad 1, з боку ul. Świętokrzyska",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Kostenlose Eisbahn am Kulturpalast",
+        "desc": "Eisfläche unter freiem Himmel neben dem Markt; Schlittschuhe gegen Pfand, vormittags stille Stunden.",
+        "when": "Do 24.12. 10:00–13:00; 26.–27.12. 10:00–13:00, 14:00–17:00 und 18:00–21:00",
+        "where": "plac Defilad 1, Seite ul. Świętokrzyska",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "⛸",
+      "paid": false,
+      "ru": {
+        "title": "Бесплатный каток в Вилянуве",
+        "desc": "Лёд под крышей работает и в первый день Рождества, есть бесплатный прокат инвентаря.",
+        "when": "25.12 15:00–21:00; 26–27.12 10:00–21:00",
+        "where": "Plaża Wilanów, ul. Przyczółkowa и al. Wilanowska",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Free ice rink in Wilanów",
+        "desc": "A covered rink open on Christmas Day, with free equipment rental.",
+        "when": "25 Dec 15:00–21:00; 26–27 Dec 10:00–21:00",
+        "where": "Plaża Wilanów, ul. Przyczółkowa and al. Wilanowska",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Darmowe lodowisko w Wilanowie",
+        "desc": "Zadaszona tafla działa także w pierwszy dzień świąt, na miejscu bezpłatna wypożyczalnia.",
+        "when": "25.12 15:00–21:00; 26–27.12 10:00–21:00",
+        "where": "Plaża Wilanów, ul. Przyczółkowa i al. Wilanowska",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Бясплатны каток у Віланове",
+        "desc": "Лёд пад дахам працуе і ў першы дзень Калядаў, ёсць бясплатны пракат інвентару.",
+        "when": "25.12 15:00–21:00; 26–27.12 10:00–21:00",
+        "where": "Plaża Wilanów, ul. Przyczółkowa і al. Wilanowska",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Безкоштовна ковзанка у Вілянові",
+        "desc": "Крита крига працює і в перший день Різдва, є безкоштовний прокат інвентарю.",
+        "when": "25.12 15:00–21:00; 26–27.12 10:00–21:00",
+        "where": "Plaża Wilanów, ul. Przyczółkowa і al. Wilanowska",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Kostenlose Eisbahn in Wilanów",
+        "desc": "Überdachte Eisfläche, auch am ersten Weihnachtstag offen, mit Gratisverleih.",
+        "when": "Fr 25.12. 15:00–21:00; 26.–27.12. 10:00–21:00",
+        "where": "Plaża Wilanów, ul. Przyczółkowa/al. Wilanowska",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🎹",
+      "paid": true,
+      "ru": {
+        "title": "Рождественские концерты Шопена при свечах",
+        "desc": "Камерный вечер в духе XIX века: хрустальные люстры, приглашённые пианисты и бокал шампанского в антракте. Приходите за 15 минут.",
+        "when": "25.12: 15:00, 17:00, 19:00, 21:00; 26.12: 12:30, 15:00, 17:00, 19:00, 21:00",
+        "where": "Sala Koncertowa Fryderyk, ul. Podwale 15",
+        "price": "от 190,8 злотого"
+      },
+      "en": {
+        "title": "Candlelit Christmas Chopin concerts",
+        "desc": "A 19th-century style chamber evening with crystal chandeliers, guest pianists and a glass of champagne at the interval. Come 15 minutes early.",
+        "when": "25 Dec: 15:00, 17:00, 19:00, 21:00; 26 Dec: 12:30, 15:00, 17:00, 19:00, 21:00",
+        "where": "Fryderyk Concert Hall, ul. Podwale 15",
+        "price": "from 190.8 PLN"
+      },
+      "pl": {
+        "title": "Świąteczne koncerty Chopina przy świecach",
+        "desc": "Kameralny wieczór w duchu XIX wieku: kryształowe żyrandole, zaproszeni pianiści i kieliszek szampana w przerwie. Warto przyjść 15 minut wcześniej.",
+        "when": "25.12: 15:00, 17:00, 19:00, 21:00; 26.12: 12:30, 15:00, 17:00, 19:00, 21:00",
+        "where": "Sala Koncertowa Fryderyk, ul. Podwale 15",
+        "price": "od 190,8 zł"
+      },
+      "be": {
+        "title": "Калядныя канцэрты Шапэна пры свечках",
+        "desc": "Камерны вечар у духу XIX стагоддзя: крышталёвыя жырандолі, запрошаныя піяністы і келіх шампанскага ў антракце. Прыходзьце за 15 хвілін.",
+        "when": "25.12: 15:00, 17:00, 19:00, 21:00; 26.12: 12:30, 15:00, 17:00, 19:00, 21:00",
+        "where": "Sala Koncertowa Fryderyk, ul. Podwale 15",
+        "price": "ад 190,8 злотага"
+      },
+      "uk": {
+        "title": "Різдвяні концерти Шопена при свічках",
+        "desc": "Камерний вечір у дусі XIX століття: кришталеві люстри, запрошені піаністи й келих шампанського в антракті. Приходьте за 15 хвилин.",
+        "when": "25.12: 15:00, 17:00, 19:00, 21:00; 26.12: 12:30, 15:00, 17:00, 19:00, 21:00",
+        "where": "Sala Koncertowa Fryderyk, ul. Podwale 15",
+        "price": "від 190,8 злотого"
+      },
+      "de": {
+        "title": "Chopin-Weihnachtskonzerte bei Kerzenschein",
+        "desc": "Kammerabend im Stil des 19. Jahrhunderts mit Kristalllüstern, Gastpianisten und einem Glas Sekt in der Pause. 15 Minuten früher kommen.",
+        "when": "Fr 25.12.: 15, 17, 19, 21 Uhr; Sa 26.12.: 12:30, 15, 17, 19, 21 Uhr",
+        "where": "Konzertsaal Fryderyk, ul. Podwale 15",
+        "price": "ab 190,8 PLN"
+      }
+    },
+    {
+      "emoji": "🎷",
+      "paid": false,
+      "ru": {
+        "title": "Джазовые колядки «Na całej połaci śnieg»",
+        "desc": "Актриса и певица Йоанна Тшепечиньская под фортепиано, контрабас и трубу; часть песен поют вместе с залом.",
+        "when": "26 декабря, суббота, 19:30–21:00",
+        "where": "Kościół Matki Bożej Anielskiej, ul. Modzelewskiego 98A",
+        "price": "свободный"
+      },
+      "en": {
+        "title": "Jazz carols \"Na całej połaci śnieg\"",
+        "desc": "Actress and singer Joanna Trzepiecińska with piano, double bass and trumpet; the audience joins in some songs.",
+        "when": "Saturday 26 December, 19:30–21:00",
+        "where": "Church of Our Lady of the Angels, ul. Modzelewskiego 98A",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Jazzowe kolędy „Na całej połaci śnieg”",
+        "desc": "Aktorka i piosenkarka Joanna Trzepiecińska z fortepianem, kontrabasem i trąbką; część utworów śpiewa się razem z publicznością.",
+        "when": "sobota 26 grudnia, 19:30–21:00",
+        "where": "Kościół Matki Bożej Anielskiej, ul. Modzelewskiego 98A",
+        "price": "wstęp wolny"
+      },
+      "be": {
+        "title": "Джазавыя калядкі «Na całej połaci śnieg»",
+        "desc": "Актрыса і спявачка Ёанна Тшэпяціньская пад фартэпіяна, кантрабас і трубу; частку песень спяваюць разам з залай.",
+        "when": "26 снежня, субота, 19:30–21:00",
+        "where": "Kościół Matki Bożej Anielskiej, ul. Modzelewskiego 98A",
+        "price": "свабодны"
+      },
+      "uk": {
+        "title": "Джазові колядки «Na całej połaci śnieg»",
+        "desc": "Акторка й співачка Йоанна Тшепеціньська під фортепіано, контрабас і трубу; частину пісень співають разом із залом.",
+        "when": "26 грудня, субота, 19:30–21:00",
+        "where": "Kościół Matki Bożej Anielskiej, ul. Modzelewskiego 98A",
+        "price": "вільний"
+      },
+      "de": {
+        "title": "Jazzige Weihnachtslieder „Na całej połaci śnieg“",
+        "desc": "Schauspielerin und Sängerin Joanna Trzepiecińska mit Klavier, Kontrabass und Trompete; das Publikum singt teils mit.",
+        "when": "Samstag, 26. Dezember, 19:30–21:00",
+        "where": "Kirche Matki Bożej Anielskiej, ul. Modzelewskiego 98A",
+        "price": "frei"
+      }
+    },
+    {
+      "emoji": "🕺",
+      "paid": false,
+      "ru": {
+        "title": "Бесплатная вечеринка на Фабрике Норблина",
+        "desc": "Диджей Victor Rayo и вокалистка Aelin: хаус, афрохаус, ню-диско и клубная классика.",
+        "when": "26 декабря, 21:00",
+        "where": "Gimlet Live, Fabryka Norblina, ul. Żelazna 51/53",
+        "price": "свободный"
+      },
+      "en": {
+        "title": "Free party at Fabryka Norblina",
+        "desc": "DJ Victor Rayo and singer Aelin: house, afro house, nu-disco and club classics.",
+        "when": "26 December, 21:00",
+        "where": "Gimlet Live, Fabryka Norblina, ul. Żelazna 51/53",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Darmowa impreza w Fabryce Norblina",
+        "desc": "DJ Victor Rayo i wokalistka Aelin: house, afro house, nu-disco i klubowe klasyki.",
+        "when": "26 grudnia, 21:00",
+        "where": "Gimlet Live, Fabryka Norblina, ul. Żelazna 51/53",
+        "price": "wstęp wolny"
+      },
+      "be": {
+        "title": "Бясплатная вечарына на Фабрыцы Норбліна",
+        "desc": "Дыджэй Victor Rayo і вакалістка Aelin: хаўс, афрахаўс, ню-дыска і клубная класіка.",
+        "when": "26 снежня, 21:00",
+        "where": "Gimlet Live, Fabryka Norblina, ul. Żelazna 51/53",
+        "price": "свабодны"
+      },
+      "uk": {
+        "title": "Безкоштовна вечірка на Фабриці Норбліна",
+        "desc": "Діджей Victor Rayo та вокалістка Aelin: хаус, афрохаус, ню-диско й клубна класика.",
+        "when": "26 грудня, 21:00",
+        "where": "Gimlet Live, Fabryka Norblina, ul. Żelazna 51/53",
+        "price": "вільний"
+      },
+      "de": {
+        "title": "Gratis-Party in der Fabryka Norblina",
+        "desc": "DJ Victor Rayo und Sängerin Aelin: House, Afro House, Nu-Disco und Club-Klassiker.",
+        "when": "Samstag, 26. Dezember, 21:00",
+        "where": "Gimlet Live, Fabryka Norblina, ul. Żelazna 51/53",
+        "price": "frei"
+      }
+    },
+    {
+      "emoji": "🎭",
+      "paid": true,
+      "ru": {
+        "title": "Семейный мюзикл «Гринч»",
+        "desc": "Спектакль Teatr Żelazny о зелёном похитителе Рождества с хореографией и оригинальной музыкой; на польском, от 3 лет.",
+        "when": "27 декабря, воскресенье, 12:30 и 15:00",
+        "where": "Scena Relax, ul. Złota 8",
+        "price": "от 74,34 злотого"
+      },
+      "en": {
+        "title": "\"The Grinch\" family musical",
+        "desc": "Teatr Żelazny's show about the green Christmas thief, with choreography and original music; in Polish, ages 3+.",
+        "when": "Sunday 27 December, 12:30 and 15:00",
+        "where": "Scena Relax, ul. Złota 8",
+        "price": "from 74.34 PLN"
+      },
+      "pl": {
+        "title": "Rodzinny musical „Grinch”",
+        "desc": "Spektakl Teatru Żelaznego o zielonym złodzieju świąt, z choreografią i oryginalną muzyką; od 3 lat.",
+        "when": "niedziela 27 grudnia, 12:30 i 15:00",
+        "where": "Scena Relax, ul. Złota 8",
+        "price": "od 74,34 zł"
+      },
+      "be": {
+        "title": "Сямейны мюзікл «Грынч»",
+        "desc": "Спектакль Teatr Żelazny пра зялёнага выкрадальніка Калядаў з харэаграфіяй і арыгінальнай музыкай; па-польску, ад 3 гадоў.",
+        "when": "27 снежня, нядзеля, 12:30 і 15:00",
+        "where": "Scena Relax, ul. Złota 8",
+        "price": "ад 74,34 злотага"
+      },
+      "uk": {
+        "title": "Сімейний мюзикл «Ґрінч»",
+        "desc": "Вистава Teatr Żelazny про зеленого викрадача Різдва з хореографією та оригінальною музикою; польською, від 3 років.",
+        "when": "27 грудня, неділя, 12:30 і 15:00",
+        "where": "Scena Relax, ul. Złota 8",
+        "price": "від 74,34 злотого"
+      },
+      "de": {
+        "title": "Familienmusical „Der Grinch“",
+        "desc": "Stück des Teatr Żelazny über den grünen Weihnachtsdieb mit Choreografie und eigener Musik; auf Polnisch, ab 3 Jahren.",
+        "when": "Sonntag, 27. Dezember, 12:30 und 15:00",
+        "where": "Scena Relax, ul. Złota 8",
+        "price": "ab 74,34 PLN"
+      }
+    },
+    {
+      "emoji": "🎶",
+      "paid": false,
+      "ru": {
+        "title": "Концерт колядок Лукаша Загробельного",
+        "desc": "Łukasz Zagrobelny с группой поёт польские колядки и рождественские хиты в старинном бернардинском костёле.",
+        "when": "27 декабря, воскресенье, 19:00",
+        "where": "Костёл św. Jana z Dukli, ul. Czerniakowska 2/4 (вход с ul. Bernardyńska)",
+        "price": "свободный"
+      },
+      "en": {
+        "title": "Łukasz Zagrobelny carol concert",
+        "desc": "Łukasz Zagrobelny and band sing Polish carols and Christmas hits in a historic Bernardine church.",
+        "when": "Sunday 27 December, 19:00",
+        "where": "St John of Dukla church, ul. Czerniakowska 2/4 (entrance from ul. Bernardyńska)",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Koncert kolęd Łukasza Zagrobelnego",
+        "desc": "Łukasz Zagrobelny z zespołem śpiewa polskie kolędy i świąteczne przeboje w zabytkowym kościele bernardynów.",
+        "when": "niedziela 27 grudnia, 19:00",
+        "where": "Kościół św. Jana z Dukli, ul. Czerniakowska 2/4 (wejście od ul. Bernardyńskiej)",
+        "price": "wstęp wolny"
+      },
+      "be": {
+        "title": "Канцэрт калядак Лукаша Загробельнага",
+        "desc": "Łukasz Zagrobelny з гуртом спявае польскія калядкі і святочныя хіты ў старадаўнім касцёле бернардзінцаў.",
+        "when": "27 снежня, нядзеля, 19:00",
+        "where": "Касцёл św. Jana z Dukli, ul. Czerniakowska 2/4 (уваход з ul. Bernardyńska)",
+        "price": "свабодны"
+      },
+      "uk": {
+        "title": "Концерт колядок Лукаша Загробельного",
+        "desc": "Łukasz Zagrobelny з гуртом співає польські колядки та різдвяні хіти у старовинному бернардинському костелі.",
+        "when": "27 грудня, неділя, 19:00",
+        "where": "Костел św. Jana z Dukli, ul. Czerniakowska 2/4 (вхід з ul. Bernardyńska)",
+        "price": "вільний"
+      },
+      "de": {
+        "title": "Weihnachtskonzert mit Łukasz Zagrobelny",
+        "desc": "Łukasz Zagrobelny und Band singen polnische Weihnachtslieder und Hits in einer alten Bernhardinerkirche.",
+        "when": "Sonntag, 27. Dezember, 19:00",
+        "where": "Kirche św. Jana z Dukli, ul. Czerniakowska 2/4 (Eingang ul. Bernardyńska)",
+        "price": "frei"
+      }
+    },
+    {
+      "emoji": "🎻",
+      "paid": false,
+      "ru": {
+        "title": "Рождественская оратория Баха",
+        "desc": "Первые три кантаты исполняют ансамбль старинной музыки La Tempesta, хор In Laetitia и солисты под управлением Якуба Бужиньского.",
+        "when": "27 декабря, воскресенье, 19:30",
+        "where": "Костёл Nawiedzenia NMP, ul. Przyrynek 2",
+        "price": "свободный"
+      },
+      "en": {
+        "title": "Bach's Christmas Oratorio",
+        "desc": "The first three cantatas performed by the early-music ensemble La Tempesta, the In Laetitia choir and soloists under Jakub Burzyński.",
+        "when": "Sunday 27 December, 19:30",
+        "where": "Church of the Visitation, ul. Przyrynek 2",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Oratorium na Boże Narodzenie Bacha",
+        "desc": "Trzy pierwsze kantaty w wykonaniu zespołu La Tempesta, chóru In Laetitia i solistów pod dyrekcją Jakuba Burzyńskiego.",
+        "when": "niedziela 27 grudnia, 19:30",
+        "where": "Kościół Nawiedzenia NMP, ul. Przyrynek 2",
+        "price": "wstęp wolny"
+      },
+      "be": {
+        "title": "Калядная араторыя Баха",
+        "desc": "Тры першыя кантаты выконваюць ансамбль старадаўняй музыкі La Tempesta, хор In Laetitia і салісты пад кіраўніцтвам Якуба Бужыньскага.",
+        "when": "27 снежня, нядзеля, 19:30",
+        "where": "Касцёл Nawiedzenia NMP, ul. Przyrynek 2",
+        "price": "свабодны"
+      },
+      "uk": {
+        "title": "Різдвяна ораторія Баха",
+        "desc": "Перші три кантати виконують ансамбль старовинної музики La Tempesta, хор In Laetitia й солісти під орудою Якуба Бужинського.",
+        "when": "27 грудня, неділя, 19:30",
+        "where": "Костел Nawiedzenia NMP, ul. Przyrynek 2",
+        "price": "вільний"
+      },
+      "de": {
+        "title": "Bachs Weihnachtsoratorium",
+        "desc": "Die ersten drei Kantaten mit dem Barockensemble La Tempesta, dem Chor In Laetitia und Solisten unter Jakub Burzyński.",
+        "when": "Sonntag, 27. Dezember, 19:30",
+        "where": "Kirche Nawiedzenia NMP, ul. Przyrynek 2",
+        "price": "frei"
+      }
+    },
+    {
+      "emoji": "🎼",
+      "paid": false,
+      "ru": {
+        "title": "Праздничные хиты с оркестром «Wśród nocnej ciszy»",
+        "desc": "Милена Ланге, Куба Юржик и Моника Урлик с Warsaw Impressione Orchestra: польские колядки и мировые рождественские песни. Мест немного.",
+        "when": "27 декабря, воскресенье, 18:00",
+        "where": "Актовый зал CLXIII LO im. Czesława Niemena, ul. Słowackiego 3",
+        "price": "свободный"
+      },
+      "en": {
+        "title": "Holiday hits with orchestra \"Wśród nocnej ciszy\"",
+        "desc": "Milena Lange, Kuba Jurzyk and Monika Urlik with the Warsaw Impressione Orchestra: Polish carols and international Christmas songs. Limited seats.",
+        "when": "Sunday 27 December, 18:00",
+        "where": "Hall of CLXIII LO im. Czesława Niemena, ul. Słowackiego 3",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Świąteczne przeboje z orkiestrą „Wśród nocnej ciszy”",
+        "desc": "Milena Lange, Kuba Jurzyk i Monika Urlik z Warsaw Impressione Orchestra: polskie kolędy i zagraniczne piosenki świąteczne. Liczba miejsc ograniczona.",
+        "when": "niedziela 27 grudnia, 18:00",
+        "where": "Aula CLXIII LO im. Czesława Niemena, ul. Słowackiego 3",
+        "price": "wstęp wolny"
+      },
+      "be": {
+        "title": "Святочныя хіты з аркестрам «Wśród nocnej ciszy»",
+        "desc": "Мілена Лянге, Куба Южык і Моніка Урлік з Warsaw Impressione Orchestra: польскія калядкі і сусветныя святочныя песні. Месцаў няшмат.",
+        "when": "27 снежня, нядзеля, 18:00",
+        "where": "Актавая зала CLXIII LO im. Czesława Niemena, ul. Słowackiego 3",
+        "price": "свабодны"
+      },
+      "uk": {
+        "title": "Святкові хіти з оркестром «Wśród nocnej ciszy»",
+        "desc": "Мілена Ланге, Куба Южик і Моніка Урлік з Warsaw Impressione Orchestra: польські колядки та світові різдвяні пісні. Місць небагато.",
+        "when": "27 грудня, неділя, 18:00",
+        "where": "Актова зала CLXIII LO im. Czesława Niemena, ul. Słowackiego 3",
+        "price": "вільний"
+      },
+      "de": {
+        "title": "Weihnachtshits mit Orchester „Wśród nocnej ciszy“",
+        "desc": "Milena Lange, Kuba Jurzyk und Monika Urlik mit dem Warsaw Impressione Orchestra: polnische und internationale Weihnachtslieder. Begrenzte Plätze.",
+        "when": "Sonntag, 27. Dezember, 18:00",
+        "where": "Aula CLXIII LO im. Czesława Niemena, ul. Słowackiego 3",
+        "price": "frei"
+      }
+    },
+    {
+      "emoji": "🏃",
+      "paid": false,
+      "ru": {
+        "title": "Рождественский parkrun в парках",
+        "desc": "Пять километров в своём темпе: можно идти, трусить или бежать. Новичкам нужна предварительная регистрация.",
+        "when": "26 декабря, суббота, 9:00",
+        "where": "Park Skaryszewski, Pole Mokotowskie, Park Bródnowski, park Przy Bażantarni, Fort V Włochy и другие",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Christmas parkrun in the parks",
+        "desc": "Five kilometres at your own pace: walk, jog or run. First-timers register in advance.",
+        "when": "Saturday 26 December, 9:00",
+        "where": "Skaryszewski Park, Pole Mokotowskie, Bródno Park, Przy Bażantarni park, Fort V Włochy and others",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Świąteczny parkrun w parkach",
+        "desc": "Pięć kilometrów we własnym tempie: marsz, trucht lub bieg. Nowi uczestnicy rejestrują się wcześniej.",
+        "when": "sobota 26 grudnia, 9:00",
+        "where": "Park Skaryszewski, Pole Mokotowskie, Park Bródnowski, park Przy Bażantarni, Fort V Włochy i inne",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Калядны parkrun у парках",
+        "desc": "Пяць кіламетраў у сваім тэмпе: можна ісці, трушком ці бегчы. Навічкам трэба загадзя зарэгістравацца.",
+        "when": "26 снежня, субота, 9:00",
+        "where": "Park Skaryszewski, Pole Mokotowskie, Park Bródnowski, park Przy Bażantarni, Fort V Włochy і іншыя",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Різдвяний parkrun у парках",
+        "desc": "П’ять кілометрів у власному темпі: можна йти, трюхикати або бігти. Новачкам потрібна попередня реєстрація.",
+        "when": "26 грудня, субота, 9:00",
+        "where": "Park Skaryszewski, Pole Mokotowskie, Park Bródnowski, park Przy Bażantarni, Fort V Włochy та інші",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Weihnachts-Parkrun in den Parks",
+        "desc": "Fünf Kilometer im eigenen Tempo: gehen, joggen oder laufen. Neulinge registrieren sich vorab.",
+        "when": "Samstag, 26. Dezember, 9:00",
+        "where": "Park Skaryszewski, Pole Mokotowskie, Park Bródnowski, Park Przy Bażantarni, Fort V Włochy u. a.",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "📚",
+      "paid": false,
+      "ru": {
+        "title": "Сокровища Национальной библиотеки",
+        "desc": "Редкие рукописи и старопечатные книги в барочном дворце и временная выставка «Zwierzęta wszystkich światów».",
+        "when": "27 декабря, воскресенье, 11:00–19:00 (вход до 18:45)",
+        "where": "Pałac Rzeczypospolitej, plac Krasińskich 3/5",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Treasures of the National Library",
+        "desc": "Rare manuscripts and early printed books in a Baroque palace, plus the temporary show \"Zwierzęta wszystkich światów\".",
+        "when": "Sunday 27 December, 11:00–19:00 (last entry 18:45)",
+        "where": "Palace of the Commonwealth, plac Krasińskich 3/5",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Skarby Biblioteki Narodowej",
+        "desc": "Cenne rękopisy i starodruki w barokowym pałacu oraz wystawa czasowa „Zwierzęta wszystkich światów”.",
+        "when": "niedziela 27 grudnia, 11:00–19:00 (ostatnie wejście 18:45)",
+        "where": "Pałac Rzeczypospolitej, plac Krasińskich 3/5",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Скарбы Нацыянальнай бібліятэкі",
+        "desc": "Рэдкія рукапісы і старадрукі ў барочным палацы і часовая выстава «Zwierzęta wszystkich światów».",
+        "when": "27 снежня, нядзеля, 11:00–19:00 (уваход да 18:45)",
+        "where": "Pałac Rzeczypospolitej, plac Krasińskich 3/5",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Скарби Національної бібліотеки",
+        "desc": "Рідкісні рукописи й стародруки в бароковому палаці та тимчасова виставка «Zwierzęta wszystkich światów».",
+        "when": "27 грудня, неділя, 11:00–19:00 (вхід до 18:45)",
+        "where": "Pałac Rzeczypospolitej, plac Krasińskich 3/5",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Schätze der Nationalbibliothek",
+        "desc": "Seltene Handschriften und alte Drucke in einem Barockpalast, dazu die Sonderschau „Zwierzęta wszystkich światów“.",
+        "when": "Sonntag, 27. Dezember, 11:00–19:00 (letzter Einlass 18:45)",
+        "where": "Pałac Rzeczypospolitej, plac Krasińskich 3/5",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🖼",
+      "paid": false,
+      "ru": {
+        "title": "Довоенные ёлочные игрушки в Kordegarda",
+        "desc": "Выставка «Choinka w polskim stroju 1909–1939»: украшения из бумаги, соломы, выдувных яиц и перьев.",
+        "when": "27 декабря, воскресенье, 11:00–19:00",
+        "where": "Galeria Kordegarda, Krakowskie Przedmieście 15",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Pre-war Christmas ornaments at Kordegarda",
+        "desc": "\"Choinka w polskim stroju 1909–1939\": decorations made of paper, straw, blown eggs and feathers.",
+        "when": "Sunday 27 December, 11:00–19:00",
+        "where": "Kordegarda Gallery, Krakowskie Przedmieście 15",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Przedwojenne ozdoby choinkowe w Kordegardzie",
+        "desc": "Wystawa „Choinka w polskim stroju 1909–1939”: ozdoby z papieru, słomy, wydmuszek i piór.",
+        "when": "niedziela 27 grudnia, 11:00–19:00",
+        "where": "Galeria Kordegarda, Krakowskie Przedmieście 15",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Даваенныя елачныя цацкі ў Kordegarda",
+        "desc": "Выстава «Choinka w polskim stroju 1909–1939»: упрыгажэнні з паперы, саломы, выдзьмутых яек і пёраў.",
+        "when": "27 снежня, нядзеля, 11:00–19:00",
+        "where": "Galeria Kordegarda, Krakowskie Przedmieście 15",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Довоєнні ялинкові прикраси в Kordegarda",
+        "desc": "Виставка «Choinka w polskim stroju 1909–1939»: прикраси з паперу, соломи, видутих яєць і пір’я.",
+        "when": "27 грудня, неділя, 11:00–19:00",
+        "where": "Galeria Kordegarda, Krakowskie Przedmieście 15",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Christbaumschmuck der Vorkriegszeit in der Kordegarda",
+        "desc": "Ausstellung „Choinka w polskim stroju 1909–1939“: Schmuck aus Papier, Stroh, ausgeblasenen Eiern und Federn.",
+        "when": "Sonntag, 27. Dezember, 11:00–19:00",
+        "where": "Galerie Kordegarda, Krakowskie Przedmieście 15",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🌿",
+      "paid": false,
+      "ru": {
+        "title": "Зимняя прогулка по Лазенкам",
+        "desc": "Аллеи у Дворца на острове и исторические сады открыты и в праздники.",
+        "when": "24–27 декабря, 6:00–21:00",
+        "where": "Łazienki Królewskie, ul. Agrykola 1",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Winter walk in Łazienki Park",
+        "desc": "The alleys around the Palace on the Isle and the historic gardens stay open over the holidays.",
+        "when": "24–27 December, 6:00–21:00",
+        "where": "Royal Łazienki, ul. Agrykola 1",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Zimowy spacer po Łazienkach",
+        "desc": "Alejki wokół Pałacu na Wyspie i historyczne ogrody są otwarte także w święta.",
+        "when": "24–27 grudnia, 6:00–21:00",
+        "where": "Łazienki Królewskie, ul. Agrykola 1",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Зімовая прагулка па Лазенках",
+        "desc": "Алеі вакол Палаца на востраве і гістарычныя сады адкрыты і ў святы.",
+        "when": "24–27 снежня, 6:00–21:00",
+        "where": "Łazienki Królewskie, ul. Agrykola 1",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Зимова прогулянка Лазенками",
+        "desc": "Алеї біля Палацу на острові та історичні сади відчинені й у свята.",
+        "when": "24–27 грудня, 6:00–21:00",
+        "where": "Łazienki Królewskie, ul. Agrykola 1",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Winterspaziergang im Łazienki-Park",
+        "desc": "Die Wege rund um den Palast auf der Insel und die historischen Gärten sind auch an den Feiertagen offen.",
+        "when": "24.–27. Dezember, 6:00–21:00",
+        "where": "Łazienki Królewskie, ul. Agrykola 1",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🎄",
+      "paid": false,
+      "ru": {
+        "title": "Вертеп в Белянском лесу",
+        "desc": "У старинного камедульского костёла стоят деревянные фигуры Юзефа Вильконя и его карусель со зверями.",
+        "when": "24–27 декабря, под открытым небом",
+        "where": "ul. Dewajtis 3",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Nativity scene in Bielany Forest",
+        "desc": "Wooden figures by Józef Wilkoń and his animal carousel stand by the old Camaldolese church.",
+        "when": "24–27 December, outdoors",
+        "where": "ul. Dewajtis 3",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Szopka w Lesie Bielańskim",
+        "desc": "Przy zabytkowym kościele kamedulskim stoją drewniane figury Józefa Wilkonia i jego karuzela ze zwierzętami.",
+        "when": "24–27 grudnia, pod gołym niebem",
+        "where": "ul. Dewajtis 3",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Батлейка ў Бялянскім лесе",
+        "desc": "Каля старадаўняга камедульскага касцёла стаяць драўляныя фігуры Юзафа Вільканя і яго карусель са звярамі.",
+        "when": "24–27 снежня, пад адкрытым небам",
+        "where": "ul. Dewajtis 3",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Вертеп у Білянському лісі",
+        "desc": "Біля старовинного камедульського костелу стоять дерев’яні фігури Юзефа Вільконя та його карусель зі звірами.",
+        "when": "24–27 грудня, просто неба",
+        "where": "ul. Dewajtis 3",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Krippe im Bielany-Wald",
+        "desc": "Holzfiguren von Józef Wilkoń und sein Tierkarussell stehen an der alten Kamaldulenserkirche.",
+        "when": "24.–27. Dezember, im Freien",
+        "where": "ul. Dewajtis 3",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🎄",
+      "paid": false,
+      "ru": {
+        "title": "Вертеп у Президентского дворца",
+        "desc": "Рождественский вертеп работы художников из Свентокшиского региона на Краковском предместье.",
+        "when": "с 21 декабря",
+        "where": "Krakowskie Przedmieście 46/48",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Nativity scene at the Presidential Palace",
+        "desc": "A nativity scene by artists from the Świętokrzyskie region on Krakowskie Przedmieście.",
+        "when": "from 21 December",
+        "where": "Krakowskie Przedmieście 46/48",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Szopka przed Pałacem Prezydenckim",
+        "desc": "Bożonarodzeniowa szopka autorstwa artystów z regionu świętokrzyskiego na Krakowskim Przedmieściu.",
+        "when": "od 21 grudnia",
+        "where": "Krakowskie Przedmieście 46/48",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Батлейка каля Прэзідэнцкага палаца",
+        "desc": "Калядная батлейка мастакоў са Свентакшыскага рэгіёна на Кракаўскім прадмесці.",
+        "when": "з 21 снежня",
+        "where": "Krakowskie Przedmieście 46/48",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Вертеп біля Президентського палацу",
+        "desc": "Різдвяний вертеп роботи митців зі Свентокшиського регіону на Краківському передмісті.",
+        "when": "з 21 грудня",
+        "where": "Krakowskie Przedmieście 46/48",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Krippe vor dem Präsidentenpalast",
+        "desc": "Weihnachtskrippe von Künstlern aus der Region Świętokrzyskie an der Krakowskie Przedmieście.",
+        "when": "ab 21. Dezember",
+        "where": "Krakowskie Przedmieście 46/48",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🖼",
+      "paid": false,
+      "ru": {
+        "title": "Выставка «Meluzyny z wielkiej płyty»",
+        "desc": "Мода и сценические образы шести польских певиц 1980-х, среди них Кора и Малгожата Островская. Можно с собаками.",
+        "when": "до 21 февраля 2027, 10:00–20:00",
+        "where": "Dom Spotkań z Historią, ul. Karowa 20",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "\"Meluzyny z wielkiej płyty\" exhibition",
+        "desc": "Fashion and stage looks of six Polish singers of the 1980s, including Kora and Małgorzata Ostrowska. Dogs welcome.",
+        "when": "until 21 February 2027, 10:00–20:00",
+        "where": "History Meeting House, ul. Karowa 20",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Wystawa „Meluzyny z wielkiej płyty”",
+        "desc": "Moda i sceniczne wizerunki sześciu polskich piosenkarek lat 80., m.in. Kory i Małgorzaty Ostrowskiej. Można przyjść z psem.",
+        "when": "do 21 lutego 2027, 10:00–20:00",
+        "where": "Dom Spotkań z Historią, ul. Karowa 20",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Выстава «Meluzyny z wielkiej płyty»",
+        "desc": "Мода і сцэнічныя вобразы шасці польскіх спявачак 1980-х, сярод іх Кора і Малгажата Астроўская. Можна з сабакамі.",
+        "when": "да 21 лютага 2027, 10:00–20:00",
+        "where": "Dom Spotkań z Historią, ul. Karowa 20",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Виставка «Meluzyny z wielkiej płyty»",
+        "desc": "Мода й сценічні образи шести польських співачок 1980-х, серед них Кора та Малгожата Островська. Можна з собаками.",
+        "when": "до 21 лютого 2027, 10:00–20:00",
+        "where": "Dom Spotkań z Historią, ul. Karowa 20",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Ausstellung „Meluzyny z wielkiej płyty“",
+        "desc": "Mode und Bühnenlooks von sechs polnischen Sängerinnen der 1980er, darunter Kora und Małgorzata Ostrowska. Hunde willkommen.",
+        "when": "bis 21. Februar 2027, 10:00–20:00",
+        "where": "Dom Spotkań z Historią, ul. Karowa 20",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🖼",
+      "paid": true,
+      "ru": {
+        "title": "Выставка «Tilda Swinton – Ongoing»",
+        "desc": "Фильмы, фотографии и инсталляции о творческих союзах актрисы с режиссёрами и художниками.",
+        "when": "до 17 января 2027",
+        "where": "Instytut Przemysłów Kreatywnych, ul. Mińska 65",
+        "price": "от 89 злотых"
+      },
+      "en": {
+        "title": "\"Tilda Swinton – Ongoing\" exhibition",
+        "desc": "Films, photographs and installations on the actress's collaborations with directors and artists.",
+        "when": "until 17 January 2027",
+        "where": "Creative Industries Institute, ul. Mińska 65",
+        "price": "from 89 PLN"
+      },
+      "pl": {
+        "title": "Wystawa „Tilda Swinton – Ongoing”",
+        "desc": "Filmy, fotografie i instalacje o twórczych współpracach aktorki z reżyserami i artystami.",
+        "when": "do 17 stycznia 2027",
+        "where": "Instytut Przemysłów Kreatywnych, ul. Mińska 65",
+        "price": "od 89 zł"
+      },
+      "be": {
+        "title": "Выстава «Tilda Swinton – Ongoing»",
+        "desc": "Фільмы, фатаграфіі і інсталяцыі пра творчыя саюзы актрысы з рэжысёрамі і мастакамі.",
+        "when": "да 17 студзеня 2027",
+        "where": "Instytut Przemysłów Kreatywnych, ul. Mińska 65",
+        "price": "ад 89 злотых"
+      },
+      "uk": {
+        "title": "Виставка «Tilda Swinton – Ongoing»",
+        "desc": "Фільми, фотографії та інсталяції про творчі союзи акторки з режисерами й художниками.",
+        "when": "до 17 січня 2027",
+        "where": "Instytut Przemysłów Kreatywnych, ul. Mińska 65",
+        "price": "від 89 злотих"
+      },
+      "de": {
+        "title": "Ausstellung „Tilda Swinton – Ongoing“",
+        "desc": "Filme, Fotos und Installationen über die Kooperationen der Schauspielerin mit Regisseuren und Künstlern.",
+        "when": "bis 17. Januar 2027",
+        "where": "Instytut Przemysłów Kreatywnych, ul. Mińska 65",
+        "price": "ab 89 PLN"
+      }
+    },
+    {
+      "emoji": "🛍",
+      "paid": false,
+      "ru": {
+        "title": "Винтажный маркет на Праге",
+        "desc": "Одежда и аксессуары second-hand, винтаж, хендмейд и работы местных авторов в дружеской атмосфере.",
+        "when": "суббота и воскресенье, 12:00–17:00",
+        "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
+        "price": "свободный"
+      },
+      "en": {
+        "title": "Vintage Market in Praga",
+        "desc": "Second-hand clothes and accessories, vintage, handmade goods and local art in a friendly atmosphere.",
+        "when": "Saturday and Sunday, 12:00–17:00",
+        "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Vintage Market na Pradze",
+        "desc": "Odzież i dodatki z drugiej ręki, vintage, rękodzieło i prace lokalnych twórców w przyjaznej atmosferze.",
+        "when": "sobota i niedziela, 12:00–17:00",
+        "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
+        "price": "wstęp wolny"
+      },
+      "be": {
+        "title": "Вінтажны маркет на Празе",
+        "desc": "Адзенне і аксэсуары second-hand, вінтаж, хэндмэйд і працы мясцовых аўтараў у сяброўскай атмасферы.",
+        "when": "субота і нядзеля, 12:00–17:00",
+        "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
+        "price": "свабодны"
+      },
+      "uk": {
+        "title": "Вінтажний маркет на Празі",
+        "desc": "Одяг і аксесуари second-hand, вінтаж, хендмейд і роботи місцевих авторів у дружній атмосфері.",
+        "when": "субота й неділя, 12:00–17:00",
+        "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
+        "price": "вільний"
+      },
+      "de": {
+        "title": "Vintage-Markt in Praga",
+        "desc": "Secondhand-Kleidung und Accessoires, Vintage, Handgemachtes und Kunst von hier in lockerer Atmosphäre.",
+        "when": "Samstag und Sonntag, 12:00–17:00",
+        "where": "Nowy Bazar Różyckiego, ul. Targowa 54",
+        "price": "frei"
+      }
+    },
+    {
+      "emoji": "🧠",
+      "paid": true,
+      "ru": {
+        "title": "Выставка BODY WORLDS – PULSE",
+        "desc": "Расширенная версия знаменитой выставки о том, как привычки, движение, питание и стресс влияют на здоровье.",
+        "when": "до 17 января 2027, вт–вс 10:00–20:00",
+        "where": "SOHO Art Center, ul. Mińska 63",
+        "price": "80 злотых в праздники и выходные, льготный 70, школьный 60, семейный 210"
+      },
+      "en": {
+        "title": "BODY WORLDS – PULSE exhibition",
+        "desc": "An expanded version of the famous show on how habits, movement, food and stress affect health.",
+        "when": "until 17 January 2027, Tue–Sun 10:00–20:00",
+        "where": "SOHO Art Center, ul. Mińska 63",
+        "price": "80 PLN on weekends and holidays, reduced 70, school 60, family 210"
+      },
+      "pl": {
+        "title": "Wystawa BODY WORLDS – PULSE",
+        "desc": "Rozszerzona wersja słynnej wystawy o wpływie nawyków, ruchu, diety i stresu na zdrowie.",
+        "when": "do 17 stycznia 2027, wt–nd 10:00–20:00",
+        "where": "SOHO Art Center, ul. Mińska 63",
+        "price": "80 zł w weekendy i święta, ulgowy 70, szkolny 60, rodzinny 210"
+      },
+      "be": {
+        "title": "Выстава BODY WORLDS – PULSE",
+        "desc": "Пашыраная версія знакамітай выставы пра тое, як звычкі, рух, харчаванне і стрэс уплываюць на здароўе.",
+        "when": "да 17 студзеня 2027, аўт–нд 10:00–20:00",
+        "where": "SOHO Art Center, ul. Mińska 63",
+        "price": "80 злотых у святы і выхадныя, льготны 70, школьны 60, сямейны 210"
+      },
+      "uk": {
+        "title": "Виставка BODY WORLDS – PULSE",
+        "desc": "Розширена версія відомої виставки про те, як звички, рух, харчування та стрес впливають на здоров’я.",
+        "when": "до 17 січня 2027, вт–нд 10:00–20:00",
+        "where": "SOHO Art Center, ul. Mińska 63",
+        "price": "80 злотих у свята й вихідні, пільговий 70, шкільний 60, сімейний 210"
+      },
+      "de": {
+        "title": "Ausstellung BODY WORLDS – PULSE",
+        "desc": "Erweiterte Fassung der berühmten Schau über den Einfluss von Gewohnheiten, Bewegung, Ernährung und Stress auf die Gesundheit.",
+        "when": "bis 17. Januar 2027, Di–So 10:00–20:00",
+        "where": "SOHO Art Center, ul. Mińska 63",
+        "price": "80 PLN an Wochenenden und Feiertagen, ermäßigt 70, Schüler 60, Familie 210"
+      }
+    },
+    {
+      "emoji": "🎾",
+      "paid": false,
+      "ru": {
+        "title": "Бесплатная теннисная стенка",
+        "desc": "Тренировочная стенка в центре города доступна круглый год: удобно отработать удары.",
+        "when": "суббота и воскресенье, 8:00–19:30",
+        "where": "Ośrodek Solec Aktywna Warszawa, ul. Solec 71",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Free tennis practice wall",
+        "desc": "A year-round practice wall in the city centre, handy for working on your strokes.",
+        "when": "Saturday and Sunday, 8:00–19:30",
+        "where": "Solec Aktywna Warszawa sports centre, ul. Solec 71",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Darmowa ścianka tenisowa",
+        "desc": "Całoroczna ścianka treningowa w centrum: dobra okazja, by poćwiczyć uderzenia.",
+        "when": "sobota i niedziela, 8:00–19:30",
+        "where": "Ośrodek Solec Aktywna Warszawa, ul. Solec 71",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Бясплатная тэнісная сценка",
+        "desc": "Трэніровачная сценка ў цэнтры горада даступная круглы год: зручна адпрацаваць удары.",
+        "when": "субота і нядзеля, 8:00–19:30",
+        "where": "Ośrodek Solec Aktywna Warszawa, ul. Solec 71",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Безкоштовна тенісна стінка",
+        "desc": "Тренувальна стінка в центрі міста доступна цілий рік: зручно відпрацювати удари.",
+        "when": "субота й неділя, 8:00–19:30",
+        "where": "Ośrodek Solec Aktywna Warszawa, ul. Solec 71",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Kostenlose Tennis-Übungswand",
+        "desc": "Ganzjährig nutzbare Übungswand im Zentrum, ideal zum Schlagtraining.",
+        "when": "Samstag und Sonntag, 8:00–19:30",
+        "where": "Sportzentrum Solec Aktywna Warszawa, ul. Solec 71",
+        "price": "kostenlos"
+      }
+    }
+  ],
+  "published": {
+    "at": "2026-12-24T17:01:01.480Z",
+    "event_id": 30,
+    "ru_count": 40,
+    "verified": true,
+    "still_bad": []
+  }
+}
