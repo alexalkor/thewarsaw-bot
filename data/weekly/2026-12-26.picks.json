@@ -1,0 +1,684 @@
+{
+  "feed": "picks",
+  "weekend": "2026-12-26",
+  "date_range": {
+    "ru": "24–27 декабря",
+    "en": "December 24–27",
+    "pl": "24–27 grudnia",
+    "be": "24–27 снежня",
+    "uk": "24–27 грудня",
+    "de": "24.–27. Dezember"
+  },
+  "sources": [
+    "https://www.waw4free.pl/warszawa-wydarzenia-2026-12-25",
+    "https://www.waw4free.pl/warszawa-wydarzenia-2026-12-26",
+    "https://www.waw4free.pl/warszawa-wydarzenia-2026-12-27"
+  ],
+  "events": [
+    {
+      "emoji": "🎤",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-163250-koncert-bozonarodzeniowy-na-ursynowie-gwiazda-wieczoru-piotr-cugowski",
+      "ru": {
+        "title": "Рождественский концерт с Петром Цуговским",
+        "desc": "Один из самых узнаваемых польских вокалистов поёт с группой праздничную программу в костёле на Урсынуве.",
+        "when": "26 декабря, суббота, 19:00",
+        "where": "Костёл бл. Владислава из Гельнёва, ul. Przy Bażantarni 3",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Christmas concert with Piotr Cugowski",
+        "desc": "One of Poland's best-known singers performs a festive programme with his band in an Ursynów church.",
+        "when": "Saturday 26 December, 19:00",
+        "where": "Church of Blessed Ladislas of Gielniów, ul. Przy Bażantarni 3",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Koncert bożonarodzeniowy z Piotrem Cugowskim",
+        "desc": "Jeden z najbardziej rozpoznawalnych polskich wokalistów z zespołem w świątecznym programie w kościele na Ursynowie.",
+        "when": "sobota 26 grudnia, 19:00",
+        "where": "Kościół bł. Władysława z Gielniowa, ul. Przy Bażantarni 3",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Калядны канцэрт з Пётрам Цугоўскім",
+        "desc": "Адзін з самых вядомых польскіх вакалістаў спявае з гуртом святочную праграму ў касцёле на Урсынове.",
+        "when": "26 снежня, субота, 19:00",
+        "where": "Касцёл бл. Уладзіслава з Гельнёва, ul. Przy Bażantarni 3",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Різдвяний концерт із Пйотром Цуговським",
+        "desc": "Один із найвідоміших польських вокалістів співає з гуртом святкову програму в костелі на Урсинуві.",
+        "when": "26 грудня, субота, 19:00",
+        "where": "Костел бл. Владислава з Гельньова, ul. Przy Bażantarni 3",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Weihnachtskonzert mit Piotr Cugowski",
+        "desc": "Einer der bekanntesten Sänger Polens mit Band und Festprogramm in einer Kirche in Ursynów.",
+        "when": "Samstag, 26. Dezember, 19:00",
+        "where": "Kirche des sel. Ladislaus von Gielniów, ul. Przy Bażantarni 3",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🎶",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-163327-koncert-anny-rusowicz-retronarodzenie",
+      "ru": {
+        "title": "Анна Русович: «Retronarodzenie»",
+        "desc": "Авторские пасторалки и польские колядки в духе 60–70-х в старинном костёле Белянского леса.",
+        "when": "27 декабря, воскресенье, 12:00",
+        "where": "Podziemia Kamedulskie, ul. Dewajtis 3",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Anna Rusowicz: \"Retronarodzenie\"",
+        "desc": "Original pastorals and Polish carols with a 1960s–70s sound in the old church in Bielany Forest.",
+        "when": "Sunday 27 December, 12:00",
+        "where": "Podziemia Kamedulskie, ul. Dewajtis 3",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Anna Rusowicz: „Retronarodzenie”",
+        "desc": "Autorskie pastorałki i polskie kolędy w brzmieniu lat 60. i 70. w zabytkowym kościele w Lesie Bielańskim.",
+        "when": "niedziela 27 grudnia, 12:00",
+        "where": "Podziemia Kamedulskie, ul. Dewajtis 3",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Ганна Русовіч: «Retronarodzenie»",
+        "desc": "Аўтарскія пастаралкі і польскія калядкі ў духу 60–70-х у старадаўнім касцёле Бялянскага лесу.",
+        "when": "27 снежня, нядзеля, 12:00",
+        "where": "Podziemia Kamedulskie, ul. Dewajtis 3",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Анна Русович: «Retronarodzenie»",
+        "desc": "Авторські пасторалки та польські колядки в дусі 60–70-х у старовинному костелі Білянського лісу.",
+        "when": "27 грудня, неділя, 12:00",
+        "where": "Podziemia Kamedulskie, ul. Dewajtis 3",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Anna Rusowicz: „Retronarodzenie“",
+        "desc": "Eigene Pastoralen und polnische Weihnachtslieder im Sound der 60er und 70er in der alten Kirche im Bielany-Wald.",
+        "when": "Sonntag, 27. Dezember, 12:00",
+        "where": "Podziemia Kamedulskie, ul. Dewajtis 3",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "✨",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162450-winter-wowderland-zimowy-instaspot",
+      "ru": {
+        "title": "Зимняя сказка на крыше Winter WOWderland",
+        "desc": "Бар Ether на 19-м этаже: сотни огней, живые ёлки, диджей-сеты и панорама Варшавы.",
+        "when": "24–27 декабря, с 17:00",
+        "where": "Ether Rooftop Bar, ul. Chmielna 71",
+        "price": "вход свободный, заказ в баре платный"
+      },
+      "en": {
+        "title": "Winter WOWderland on a rooftop",
+        "desc": "Ether bar on the 19th floor: hundreds of lights, real trees, DJ sets and a Warsaw panorama.",
+        "when": "24–27 December from 17:00",
+        "where": "Ether Rooftop Bar, ul. Chmielna 71",
+        "price": "free entry, food and drinks paid"
+      },
+      "pl": {
+        "title": "Winter WOWderland na dachu",
+        "desc": "Bar Ether na 19. piętrze: setki światełek, żywe choinki, sety DJ-skie i panorama Warszawy.",
+        "when": "24–27 grudnia od 17:00",
+        "where": "Ether Rooftop Bar, ul. Chmielna 71",
+        "price": "wstęp wolny, zamówienia płatne"
+      },
+      "be": {
+        "title": "Зімовая казка на даху Winter WOWderland",
+        "desc": "Бар Ether на 19-м паверсе: сотні агеньчыкаў, жывыя елкі, дыджэй-сэты і панарама Варшавы.",
+        "when": "24–27 снежня з 17:00",
+        "where": "Ether Rooftop Bar, ul. Chmielna 71",
+        "price": "уваход свабодны, заказ платны"
+      },
+      "uk": {
+        "title": "Зимова казка на даху Winter WOWderland",
+        "desc": "Бар Ether на 19-му поверсі: сотні вогників, живі ялинки, діджей-сети та панорама Варшави.",
+        "when": "24–27 грудня з 17:00",
+        "where": "Ether Rooftop Bar, ul. Chmielna 71",
+        "price": "вхід вільний, замовлення платні"
+      },
+      "de": {
+        "title": "Winter WOWderland auf dem Dach",
+        "desc": "Ether-Bar im 19. Stock: Hunderte Lichter, echte Tannen, DJ-Sets und Blick über Warschau.",
+        "when": "24.–27. Dezember ab 17:00",
+        "where": "Ether Rooftop Bar, ul. Chmielna 71",
+        "price": "Eintritt frei, Verzehr kostenpflichtig"
+      }
+    },
+    {
+      "emoji": "🛷",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-163336-snow-tubing-pontonowe-szalenstwo",
+      "ru": {
+        "title": "Снежный тюбинг в Вавере",
+        "desc": "Спуски на надувных «ватрушках» по подготовленной горке для детей и взрослых на объекте OSiR «Syrenka».",
+        "when": "27–29 декабря, 12:00–18:00",
+        "where": "Obiekt Sportowy Syrenka, ul. Starego Doktora 1",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Snow tubing in Wawer",
+        "desc": "Rides on inflatable tubes down a prepared run for children and adults at the OSiR \"Syrenka\" grounds.",
+        "when": "27–29 December, 12:00–18:00",
+        "where": "Syrenka sports ground, ul. Starego Doktora 1",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Snow tubing w Wawrze",
+        "desc": "Zjazdy na pontonach po przygotowanym torze dla dzieci i dorosłych na obiekcie OSiR „Syrenka”.",
+        "when": "27–29 grudnia, 12:00–18:00",
+        "where": "Obiekt Sportowy Syrenka, ul. Starego Doktora 1",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Снежны цюбінг у Ваверы",
+        "desc": "Спускі на надзьмутых «ватрушках» па падрыхтаванай горцы для дзяцей і дарослых на аб’екце OSiR «Syrenka».",
+        "when": "27–29 снежня, 12:00–18:00",
+        "where": "Obiekt Sportowy Syrenka, ul. Starego Doktora 1",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Сніговий тюбінг у Вавері",
+        "desc": "Спуски на надувних «ватрушках» підготовленою гіркою для дітей і дорослих на об’єкті OSiR «Syrenka».",
+        "when": "27–29 грудня, 12:00–18:00",
+        "where": "Obiekt Sportowy Syrenka, ul. Starego Doktora 1",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Snowtubing in Wawer",
+        "desc": "Rutschpartien auf Reifen über eine präparierte Bahn für Kinder und Erwachsene auf dem OSiR-Gelände „Syrenka“.",
+        "when": "27.–29. Dezember, 12:00–18:00",
+        "where": "Sportgelände Syrenka, ul. Starego Doktora 1",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🎄",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-163334-wspolne-koledowanie-przy-ognisku-w-parku-aktywnosci-rodzinnej-2026",
+      "ru": {
+        "title": "Колядки у костра в Вавере",
+        "desc": "Польские колядки вместе с Мартой Залевской и Павлом Издебским у костра в семейном парке.",
+        "when": "27 декабря, воскресенье, 16:00",
+        "where": "Park Aktywności Rodzinnej, ul. Węglarska 41A",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Bonfire carol singing in Wawer",
+        "desc": "Sing Polish carols with Marta Zalewska and Paweł Izdebski around a bonfire in a family park.",
+        "when": "Sunday 27 December, 16:00",
+        "where": "Family Activity Park, ul. Węglarska 41A",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Kolędowanie przy ognisku w Wawrze",
+        "desc": "Wspólne śpiewanie kolęd z Martą Zalewską i Pawłem Izdebskim przy ognisku w parku rodzinnym.",
+        "when": "niedziela 27 grudnia, 16:00",
+        "where": "Park Aktywności Rodzinnej, ul. Węglarska 41A",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Калядкі каля вогнішча ў Ваверы",
+        "desc": "Польскія калядкі разам з Мартай Залеўскай і Паўлам Іздэбскім каля вогнішча ў сямейным парку.",
+        "when": "27 снежня, нядзеля, 16:00",
+        "where": "Park Aktywności Rodzinnej, ul. Węglarska 41A",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Колядки біля вогнища у Вавері",
+        "desc": "Польські колядки разом із Мартою Залевською та Павлом Іздебським біля вогнища в сімейному парку.",
+        "when": "27 грудня, неділя, 16:00",
+        "where": "Park Aktywności Rodzinnej, ul. Węglarska 41A",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Weihnachtslieder am Lagerfeuer in Wawer",
+        "desc": "Polnische Lieder mit Marta Zalewska und Paweł Izdebski am Feuer im Familienpark.",
+        "when": "Sonntag, 27. Dezember, 16:00",
+        "where": "Familienpark, ul. Węglarska 41A",
+        "price": "kostenlos"
+      }
+    },
+    {
+      "emoji": "🚶",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-162852-legendy-warszawskie-spacer-rodzinny-z-prezentami-dla-dzieci",
+      "ru": {
+        "title": "Семейная прогулка «Варшавские легенды»",
+        "desc": "Прогулка по Старому и Новому городу с легендами о Василиске и других героях; детям дарят светящиеся тату.",
+        "when": "27 декабря, воскресенье, 12:00",
+        "where": "Plac Zamkowy",
+        "price": "добровольный взнос"
+      },
+      "en": {
+        "title": "Warsaw Legends family walk",
+        "desc": "A walk through the Old and New Town with tales of the Basilisk and others; children get glow-in-the-dark tattoos.",
+        "when": "Sunday 27 December, 12:00",
+        "where": "plac Zamkowy",
+        "price": "voluntary contribution"
+      },
+      "pl": {
+        "title": "Rodzinny spacer z legendami warszawskimi",
+        "desc": "Spacer po Starym i Nowym Mieście z opowieściami o Bazyliszku i nie tylko; dzieci dostają świecące tatuaże (po polsku).",
+        "when": "niedziela 27 grudnia, 12:00",
+        "where": "plac Zamkowy",
+        "price": "dobrowolna zrzutka"
+      },
+      "be": {
+        "title": "Сямейная прагулка «Варшаўскія легенды»",
+        "desc": "Прагулка па Старым і Новым горадзе з легендамі пра Васіліска і іншых; дзецям дораць святлівыя тату.",
+        "when": "27 снежня, нядзеля, 12:00",
+        "where": "plac Zamkowy",
+        "price": "добраахвотны ўзнос"
+      },
+      "uk": {
+        "title": "Сімейна прогулянка «Варшавські легенди»",
+        "desc": "Прогулянка Старим і Новим містом із легендами про Василіска та інших; дітям дарують тату, що світяться.",
+        "when": "27 грудня, неділя, 12:00",
+        "where": "plac Zamkowy",
+        "price": "добровільний внесок"
+      },
+      "de": {
+        "title": "Familienspaziergang „Warschauer Legenden“",
+        "desc": "Rundgang durch Alt- und Neustadt mit Sagen vom Basilisken und mehr; Kinder bekommen leuchtende Tattoos (auf Polnisch).",
+        "when": "Sonntag, 27. Dezember, 12:00",
+        "where": "plac Zamkowy",
+        "price": "freiwilliger Beitrag"
+      }
+    },
+    {
+      "emoji": "✨",
+      "paid": true,
+      "link": "https://www.waw4free.pl/wydarzenie-163360-swiateczna-starowka-w-blasku-iluminacji",
+      "ru": {
+        "title": "Экскурсия по Старому городу в огнях",
+        "desc": "Прогулка с гидом на польском: праздничная иллюминация, легенды и малоизвестные уголки Старого Места.",
+        "when": "26 декабря, суббота, 17:00",
+        "where": "Колонна Сигизмунда",
+        "price": "до 20 злотых"
+      },
+      "en": {
+        "title": "Old Town lights walking tour",
+        "desc": "A guided walk in Polish past the festive lights, legends and little-known corners of the Old Town.",
+        "when": "Saturday 26 December, 17:00",
+        "where": "Sigismund's Column",
+        "price": "up to 20 PLN"
+      },
+      "pl": {
+        "title": "Świąteczna Starówka w blasku iluminacji",
+        "desc": "Spacer z przewodnikiem: świąteczne światła, legendy i mało znane zakątki Starego Miasta.",
+        "when": "sobota 26 grudnia, 17:00",
+        "where": "Kolumna Zygmunta",
+        "price": "do 20 zł"
+      },
+      "be": {
+        "title": "Экскурсія па Старым горадзе ў агнях",
+        "desc": "Прагулка з гідам па-польску: святочная ілюмінацыя, легенды і малавядомыя куткі Старога Места.",
+        "when": "26 снежня, субота, 17:00",
+        "where": "Калона Жыгімонта",
+        "price": "да 20 злотых"
+      },
+      "uk": {
+        "title": "Екскурсія Старим містом у вогнях",
+        "desc": "Прогулянка з гідом польською: святкова ілюмінація, легенди й маловідомі куточки Старого Міста.",
+        "when": "26 грудня, субота, 17:00",
+        "where": "Колона Сигізмунда",
+        "price": "до 20 злотих"
+      },
+      "de": {
+        "title": "Altstadt im Lichterglanz",
+        "desc": "Führung auf Polnisch zu Weihnachtslichtern, Legenden und wenig bekannten Ecken der Altstadt.",
+        "when": "Samstag, 26. Dezember, 17:00",
+        "where": "Sigismundsäule",
+        "price": "bis 20 PLN"
+      }
+    },
+    {
+      "emoji": "🎓",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-163366-za-brama-uniwersytetu-swiatecznie-spacer-z-przewodnikiem-uw",
+      "ru": {
+        "title": "Праздничный кампус университета",
+        "desc": "Прогулка с гидом по подсвеченному кампусу Варшавского университета: история, Шопен и много баек.",
+        "when": "26 декабря, суббота, 16:30",
+        "where": "Krakowskie Przedmieście 26/28",
+        "price": "добровольный взнос"
+      },
+      "en": {
+        "title": "Festive University campus walk",
+        "desc": "A guided walk around the lit-up University of Warsaw campus: history, Chopin and plenty of anecdotes.",
+        "when": "Saturday 26 December, 16:30",
+        "where": "Krakowskie Przedmieście 26/28",
+        "price": "voluntary contribution"
+      },
+      "pl": {
+        "title": "Świąteczny spacer po kampusie UW",
+        "desc": "Spacer z przewodnikiem po oświetlonym kampusie: historia, Chopin i mnóstwo anegdot.",
+        "when": "sobota 26 grudnia, 16:30",
+        "where": "Krakowskie Przedmieście 26/28",
+        "price": "dobrowolna zrzutka"
+      },
+      "be": {
+        "title": "Святочны кампус універсітэта",
+        "desc": "Прагулка з гідам па падсвечаным кампусе Варшаўскага ўніверсітэта: гісторыя, Шапэн і шмат баек.",
+        "when": "26 снежня, субота, 16:30",
+        "where": "Krakowskie Przedmieście 26/28",
+        "price": "добраахвотны ўзнос"
+      },
+      "uk": {
+        "title": "Святковий кампус університету",
+        "desc": "Прогулянка з гідом підсвіченим кампусом Варшавського університету: історія, Шопен і багато анекдотів.",
+        "when": "26 грудня, субота, 16:30",
+        "where": "Krakowskie Przedmieście 26/28",
+        "price": "добровільний внесок"
+      },
+      "de": {
+        "title": "Festlicher Uni-Campus",
+        "desc": "Führung (auf Polnisch) über den beleuchteten Campus der Universität Warschau: Geschichte, Chopin und Anekdoten.",
+        "when": "Samstag, 26. Dezember, 16:30",
+        "where": "Krakowskie Przedmieście 26/28",
+        "price": "freiwilliger Beitrag"
+      }
+    },
+    {
+      "emoji": "🏮",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-163367-lazienki-krolewskie-i-170-lat-latarni-gazowych-spacer-z-przewodnikiem-pttk",
+      "ru": {
+        "title": "Лазенки и 170 лет газовых фонарей",
+        "desc": "Прогулка с гидом вдоль старинных фонарей на Агриколе и по парку с историями и любопытными фактами.",
+        "when": "26 декабря, суббота, 13:00",
+        "where": "Al. Ujazdowskie 6",
+        "price": "добровольный взнос"
+      },
+      "en": {
+        "title": "Łazienki and 170 years of gas lamps",
+        "desc": "A guided walk past the historic lamps on Agrykola and through the park, full of stories and trivia.",
+        "when": "Saturday 26 December, 13:00",
+        "where": "Al. Ujazdowskie 6",
+        "price": "voluntary contribution"
+      },
+      "pl": {
+        "title": "Łazienki i 170 lat latarni gazowych",
+        "desc": "Spacer z przewodnikiem PTTK wzdłuż zabytkowych latarni na Agrykoli i po parku, pełen ciekawostek.",
+        "when": "sobota 26 grudnia, 13:00",
+        "where": "Al. Ujazdowskie 6",
+        "price": "dobrowolna zrzutka"
+      },
+      "be": {
+        "title": "Лазенкі і 170 гадоў газавых ліхтароў",
+        "desc": "Прагулка з гідам уздоўж старадаўніх ліхтароў на Агрыколі і па парку з гісторыямі і цікавосткамі.",
+        "when": "26 снежня, субота, 13:00",
+        "where": "Al. Ujazdowskie 6",
+        "price": "добраахвотны ўзнос"
+      },
+      "uk": {
+        "title": "Лазенки та 170 років газових ліхтарів",
+        "desc": "Прогулянка з гідом уздовж старовинних ліхтарів на Агриколі та парком з історіями й цікавинками.",
+        "when": "26 грудня, субота, 13:00",
+        "where": "Al. Ujazdowskie 6",
+        "price": "добровільний внесок"
+      },
+      "de": {
+        "title": "Łazienki und 170 Jahre Gaslaternen",
+        "desc": "Führung (auf Polnisch) entlang alter Laternen an der Agrykola und durch den Park mit vielen Geschichten.",
+        "when": "Samstag, 26. Dezember, 13:00",
+        "where": "Al. Ujazdowskie 6",
+        "price": "freiwilliger Beitrag"
+      }
+    },
+    {
+      "emoji": "🚶",
+      "paid": true,
+      "link": "https://www.waw4free.pl/wydarzenie-163361-szlakiem-iluminacji-wokol-nowego-centrum-warszawy",
+      "ru": {
+        "title": "Огни нового центра Варшавы",
+        "desc": "Прогулка с гидом от park Świętokrzyski по иллюминации и дворам Средместья с историями о домах и улицах.",
+        "when": "27 декабря, воскресенье, 17:00",
+        "where": "угол Świętokrzyska и Emilii Plater",
+        "price": "до 20 злотых"
+      },
+      "en": {
+        "title": "Lights of the new city centre",
+        "desc": "A guided walk from Świętokrzyski Park past the illuminations and Śródmieście courtyards, with stories of its buildings.",
+        "when": "Sunday 27 December, 17:00",
+        "where": "corner of Świętokrzyska and Emilii Plater",
+        "price": "up to 20 PLN"
+      },
+      "pl": {
+        "title": "Szlakiem iluminacji wokół nowego centrum",
+        "desc": "Spacer z przewodnikiem od parku Świętokrzyskiego: iluminacje, śródmiejskie podwórka i historie budynków.",
+        "when": "niedziela 27 grudnia, 17:00",
+        "where": "róg Świętokrzyskiej i Emilii Plater",
+        "price": "do 20 zł"
+      },
+      "be": {
+        "title": "Агні новага цэнтра Варшавы",
+        "desc": "Прагулка з гідам ад park Świętokrzyski па ілюмінацыі і дварах Сярэдмесця з гісторыямі пра дамы і вуліцы.",
+        "when": "27 снежня, нядзеля, 17:00",
+        "where": "рог Świętokrzyska і Emilii Plater",
+        "price": "да 20 злотых"
+      },
+      "uk": {
+        "title": "Вогні нового центру Варшави",
+        "desc": "Прогулянка з гідом від park Świętokrzyski ілюмінацією та дворами Середмістя з історіями про будинки й вулиці.",
+        "when": "27 грудня, неділя, 17:00",
+        "where": "ріг Świętokrzyska та Emilii Plater",
+        "price": "до 20 злотих"
+      },
+      "de": {
+        "title": "Lichter der neuen City",
+        "desc": "Führung (auf Polnisch) ab dem Świętokrzyski-Park zu Illuminationen und Hinterhöfen der Innenstadt.",
+        "when": "Sonntag, 27. Dezember, 17:00",
+        "where": "Ecke Świętokrzyska/Emilii Plater",
+        "price": "bis 20 PLN"
+      }
+    },
+    {
+      "emoji": "🏮",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-163118-sadyba-szlakiem-latarni-gazowych-spacer-z-przewodnikiem-pttk",
+      "ru": {
+        "title": "Газовые фонари Садыбы",
+        "desc": "Вечерняя прогулка по улочкам, где до сих пор горят более 120 газовых фонарей.",
+        "when": "27 декабря, воскресенье, 16:00",
+        "where": "ul. Jodłowa 21",
+        "price": "добровольный взнос"
+      },
+      "en": {
+        "title": "The gas lamps of Sadyba",
+        "desc": "An evening walk through lanes still lit by more than 120 gas lamps.",
+        "when": "Sunday 27 December, 16:00",
+        "where": "ul. Jodłowa 21",
+        "price": "voluntary contribution"
+      },
+      "pl": {
+        "title": "Sadyba szlakiem latarni gazowych",
+        "desc": "Wieczorny spacer uliczkami, na których wciąż świeci ponad 120 latarni gazowych.",
+        "when": "niedziela 27 grudnia, 16:00",
+        "where": "ul. Jodłowa 21",
+        "price": "dobrowolna zrzutka"
+      },
+      "be": {
+        "title": "Газавыя ліхтары Садыбы",
+        "desc": "Вячэрняя прагулка па вулачках, дзе дагэтуль гараць больш за 120 газавых ліхтароў.",
+        "when": "27 снежня, нядзеля, 16:00",
+        "where": "ul. Jodłowa 21",
+        "price": "добраахвотны ўзнос"
+      },
+      "uk": {
+        "title": "Газові ліхтарі Садиби",
+        "desc": "Вечірня прогулянка вуличками, де досі горить понад 120 газових ліхтарів.",
+        "when": "27 грудня, неділя, 16:00",
+        "where": "ul. Jodłowa 21",
+        "price": "добровільний внесок"
+      },
+      "de": {
+        "title": "Die Gaslaternen von Sadyba",
+        "desc": "Abendspaziergang durch Gassen, in denen noch über 120 Gaslaternen brennen.",
+        "when": "Sonntag, 27. Dezember, 16:00",
+        "where": "ul. Jodłowa 21",
+        "price": "freiwilliger Beitrag"
+      }
+    },
+    {
+      "emoji": "🌿",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-163299-bagatelle-ogrody-krolewskiego-malarza-spacer-z-przewodnikiem",
+      "ru": {
+        "title": "Bagatelle: сады королевского художника",
+        "desc": "Прогулка с гидом о земле, подаренной королём портретисту: дворец, сады, ресторан и несостоявшийся зоопарк.",
+        "when": "27 декабря, воскресенье, 12:00",
+        "where": "памятник Пилсудскому у Бельведера",
+        "price": "добровольный взнос"
+      },
+      "en": {
+        "title": "Bagatelle: the royal painter's gardens",
+        "desc": "A guided walk about land the king gave his portraitist: a palace, gardens, a restaurant and zoo plans.",
+        "when": "Sunday 27 December, 12:00",
+        "where": "Piłsudski monument by the Belweder",
+        "price": "voluntary contribution"
+      },
+      "pl": {
+        "title": "Bagatela: ogrody królewskiego malarza",
+        "desc": "Spacer z przewodnikiem o ziemi podarowanej portreciście przez króla: pałac, ogrody, restauracja i pomysł na zoo.",
+        "when": "niedziela 27 grudnia, 12:00",
+        "where": "pomnik Piłsudskiego przy Belwederze",
+        "price": "dobrowolna zrzutka"
+      },
+      "be": {
+        "title": "Bagatelle: сады каралеўскага мастака",
+        "desc": "Прагулка з гідам пра зямлю, якую кароль падараваў партрэтысту: палац, сады, рэстаран і задума заапарка.",
+        "when": "27 снежня, нядзеля, 12:00",
+        "where": "помнік Пілсудскаму каля Бельведэра",
+        "price": "добраахвотны ўзнос"
+      },
+      "uk": {
+        "title": "Bagatelle: сади королівського художника",
+        "desc": "Прогулянка з гідом про землю, подаровану королем портретисту: палац, сади, ресторан і задум зоопарку.",
+        "when": "27 грудня, неділя, 12:00",
+        "where": "пам’ятник Пілсудському біля Бельведеру",
+        "price": "добровільний внесок"
+      },
+      "de": {
+        "title": "Bagatelle: Gärten des Hofmalers",
+        "desc": "Führung (auf Polnisch) über das Land, das der König seinem Porträtisten schenkte: Palais, Gärten, Restaurant, Zoopläne.",
+        "when": "Sonntag, 27. Dezember, 12:00",
+        "where": "Piłsudski-Denkmal am Belweder",
+        "price": "freiwilliger Beitrag"
+      }
+    },
+    {
+      "emoji": "🎤",
+      "paid": true,
+      "link": "https://www.waw4free.pl/wydarzenie-163147-warsaw-2-0-comedy-show",
+      "ru": {
+        "title": "Warsaw 2.0 Comedy Show на английском",
+        "desc": "Воскресный вечер стендапа и музыкальной импровизации с подсказками из зала.",
+        "when": "27 декабря, воскресенье, 20:00",
+        "where": "Południk Zero, ul. Wilcza 25",
+        "price": "до 30 злотых"
+      },
+      "en": {
+        "title": "Warsaw 2.0 Comedy Show",
+        "desc": "A Sunday night of English-language stand-up and musical improv built on audience suggestions.",
+        "when": "Sunday 27 December, 20:00",
+        "where": "Południk Zero, ul. Wilcza 25",
+        "price": "up to 30 PLN"
+      },
+      "pl": {
+        "title": "Warsaw 2.0 Comedy Show po angielsku",
+        "desc": "Niedzielny wieczór stand-upu i muzycznej improwizacji z podpowiedziami widzów.",
+        "when": "niedziela 27 grudnia, 20:00",
+        "where": "Południk Zero, ul. Wilcza 25",
+        "price": "do 30 zł"
+      },
+      "be": {
+        "title": "Warsaw 2.0 Comedy Show на англійскай",
+        "desc": "Нядзельны вечар стэндапу і музычнай імправізацыі з падказкамі з залы.",
+        "when": "27 снежня, нядзеля, 20:00",
+        "where": "Południk Zero, ul. Wilcza 25",
+        "price": "да 30 злотых"
+      },
+      "uk": {
+        "title": "Warsaw 2.0 Comedy Show англійською",
+        "desc": "Недільний вечір стендапу та музичної імпровізації з підказками із зали.",
+        "when": "27 грудня, неділя, 20:00",
+        "where": "Południk Zero, ul. Wilcza 25",
+        "price": "до 30 злотих"
+      },
+      "de": {
+        "title": "Warsaw 2.0 Comedy Show auf Englisch",
+        "desc": "Sonntagabend mit Stand-up und Musik-Improvisation nach Zurufen aus dem Publikum.",
+        "when": "Sonntag, 27. Dezember, 20:00",
+        "where": "Południk Zero, ul. Wilcza 25",
+        "price": "bis 30 PLN"
+      }
+    },
+    {
+      "emoji": "🎾",
+      "paid": false,
+      "link": "https://www.waw4free.pl/wydarzenie-163335-aktywnie-na-kortach-w-falenicy-po-swietach",
+      "ru": {
+        "title": "Бесплатный теннис после праздников",
+        "desc": "Групповые занятия для детей и взрослых, в том числе новичков, по акции «Rusz się, Warszawo, po Świętach!».",
+        "when": "27–30 декабря, с 9:00",
+        "where": "Korty Falenica, ul. Lokalna 33",
+        "price": "бесплатно"
+      },
+      "en": {
+        "title": "Free tennis after Christmas",
+        "desc": "Group sessions for children and adults, beginners included, part of \"Rusz się, Warszawo, po Świętach!\".",
+        "when": "27–30 December from 9:00",
+        "where": "Falenica courts, ul. Lokalna 33",
+        "price": "free"
+      },
+      "pl": {
+        "title": "Darmowy tenis po świętach",
+        "desc": "Zajęcia grupowe dla dzieci i dorosłych, także początkujących, w akcji „Rusz się, Warszawo, po Świętach!”.",
+        "when": "27–30 grudnia od 9:00",
+        "where": "Korty Falenica, ul. Lokalna 33",
+        "price": "bezpłatnie"
+      },
+      "be": {
+        "title": "Бясплатны тэніс пасля святаў",
+        "desc": "Групавыя заняткі для дзяцей і дарослых, у тым ліку пачаткоўцаў, па акцыі «Rusz się, Warszawo, po Świętach!».",
+        "when": "27–30 снежня з 9:00",
+        "where": "Korty Falenica, ul. Lokalna 33",
+        "price": "бясплатна"
+      },
+      "uk": {
+        "title": "Безкоштовний теніс після свят",
+        "desc": "Групові заняття для дітей і дорослих, зокрема початківців, за акцією «Rusz się, Warszawo, po Świętach!».",
+        "when": "27–30 грудня з 9:00",
+        "where": "Korty Falenica, ul. Lokalna 33",
+        "price": "безкоштовно"
+      },
+      "de": {
+        "title": "Gratis-Tennis nach den Feiertagen",
+        "desc": "Gruppentraining für Kinder und Erwachsene, auch Anfänger, im Rahmen von „Rusz się, Warszawo, po Świętach!“.",
+        "when": "27.–30. Dezember ab 9:00",
+        "where": "Tennisplätze Falenica, ul. Lokalna 33",
+        "price": "kostenlos"
+      }
+    }
+  ],
+  "published": {
+    "at": "2026-12-24T17:03:52.407Z",
+    "event_id": 8,
+    "ru_count": 14,
+    "verified": true,
+    "still_bad": []
+  }
+}
