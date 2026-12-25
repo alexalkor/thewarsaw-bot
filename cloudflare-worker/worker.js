@@ -24,7 +24,7 @@ const DEFAULT_CHANNEL    = 'thewarsawevents';
 const ITEMS_PER_MSG      = 10;
 const TG_MAX_CHARS       = 3900;
 const SOURCE_LANG        = 'ru';
-const VERSION            = 'v3.5-cloudflare';
+const VERSION            = 'v3.6-cloudflare';
 // Set from env.MYMEMORY_EMAIL on every request (optional; see translateChunk).
 let MYMEMORY_EMAIL_FROM_ENV = '';
 
@@ -138,6 +138,14 @@ function parseEvents(text) {
   }
   const items = body.split(/\n+(?=\d+\.\s)/).map(i => i.replace(/\n\n/g, '\n').trim()).filter(Boolean);
   return { dateRange, items };
+}
+
+// One event as a list entry: its title line and, if present, its date line
+// without the "When:" label.
+function summary(item) {
+  const [title, ...rest] = item.split('\n');
+  const when = rest.find(l => l.startsWith('🕐'));
+  return when ? `${title}\n      🕐 ${when.replace(/^🕐\s*([^:\d]+:)?\s*/u, '')}` : title;
 }
 
 // ── Emoji assignment (union of all rules used historically) ────────────────
@@ -352,11 +360,12 @@ async function handleUpdate(update, env, ctx) {
     }
     if (data === 'menu:lang') { await send(token, chatId, '🌐 Choose your language:', { reply_markup: langKeyboard() }); return; }
     if (data === 'menu:stop') { await send(token, chatId, tr(lang, 'stopped')); return; }
-    // A list is one message with up to 10 events. The arrows rewrite that same
-    // message, so the chat stays where it is. "page:<feed>:<page>:<event_id>".
+    // A list is one short message: 10 titles with dates. A number button opens
+    // that event and the arrows turn the page, both by rewriting the same message,
+    // so nobody scrolls back. "page|item:<feed>:<number>:<event_id>".
     const [kind, name, pageArg, idArg] = data.split(':');
     const menuFeed = data === 'menu:picks' ? 'picks' : data === 'menu:events' ? 'warsaw' : null;
-    const feed = kind === 'page' ? feedOf(name) : menuFeed;
+    const feed = kind === 'page' || kind === 'item' ? feedOf(name) : menuFeed;
     if (feed) {
       const event = await getEvent(kv, feed);
       if (!event) { await send(token, chatId, tr(lang, feed === 'picks' ? 'no_picks' : 'no_events'), { reply_markup: menuKeyboard(lang) }); return; }
@@ -385,20 +394,35 @@ async function handleUpdate(update, env, ctx) {
       const title = tr(lang, feed === 'picks' ? 'picks_header' : 'header');
       const header = dateRange ? (title + '\n' + escapeHtml(dateRange)) : title;
       const footer = tr(lang, 'footer');
-      const pages = buildChunks(items.map(escapeHtml), TG_MAX_CHARS, ITEMS_PER_MSG);
-      // A button from an older list (or a bad page number) starts the list over.
-      let n = kind === 'page' && Number(idArg) === event.event_id ? Number(pageArg) : 0;
+      // Text without numbered events (a free-form admin post) has no titles: page it whole.
+      const numbered = items.length > 0 && items.every(i => /^\d+\.\s/.test(i));
+      const pages = numbered
+        ? Array.from({ length: Math.ceil(items.length / ITEMS_PER_MSG) }, (_, p) => items.slice(p * ITEMS_PER_MSG, (p + 1) * ITEMS_PER_MSG).map(i => escapeHtml(summary(i))).join('\n'))
+        : buildChunks(items.map(escapeHtml), TG_MAX_CHARS, ITEMS_PER_MSG);
+      // A button from an older list (or a bad number) starts the list over.
+      const arg = kind !== 'menu' && Number(idArg) === event.event_id ? Number(pageArg) : 0;
+      const item = kind === 'item' && Number(idArg) === event.event_id && numbered ? items[arg] : null;
+      let n = item ? Math.floor(arg / ITEMS_PER_MSG) : kind === 'item' ? 0 : arg;
       if (!(n >= 0 && n < pages.length)) n = 0;
       const last = n >= pages.length - 1;
-      const text = [n === 0 && header, pages[n], last && footer].filter(Boolean).join('\n\n');
+      const text = item ? escapeHtml(item) : [n === 0 && header, pages[n], last && footer].filter(Boolean).join('\n\n');
       const kb = { reply_markup: menuKeyboard(lang) };
-      const button = (label, to) => ({ text: label, callback_data: `page:${feed}:${to}:${event.event_id}` });
-      if (pages.length > 1) kb.reply_markup.inline_keyboard.unshift([
-        ...(n > 0 ? [button('◀️', n - 1)] : []),
-        { text: `${n + 1}/${pages.length}`, callback_data: 'noop' },
-        ...(!last ? [button('▶️', n + 1)] : []),
-      ]);
-      if (kind === 'page') {
+      const button = (label, to, type = 'page') => ({ text: label, callback_data: `${type}:${feed}:${to}:${event.event_id}` });
+      const rows = [];
+      if (item) rows.push([button(`↩️ ${n + 1}/${pages.length}`, n)]);
+      else {
+        if (numbered) {
+          const numbers = items.slice(n * ITEMS_PER_MSG, (n + 1) * ITEMS_PER_MSG).map((i, k) => button(i.match(/^\d+/)[0], n * ITEMS_PER_MSG + k, 'item'));
+          for (let k = 0; k < numbers.length; k += 5) rows.push(numbers.slice(k, k + 5));
+        }
+        if (pages.length > 1) rows.push([
+          ...(n > 0 ? [button('◀️', n - 1)] : []),
+          { text: `${n + 1}/${pages.length}`, callback_data: 'noop' },
+          ...(!last ? [button('▶️', n + 1)] : []),
+        ]);
+      }
+      kb.reply_markup.inline_keyboard.unshift(...rows);
+      if (kind !== 'menu') {
         const res = await tg(token, 'editMessageText', { chat_id: chatId, message_id: cb.message.message_id, text, parse_mode: 'HTML', ...NO_PREVIEW, ...kb });
         // A double tap asks for the page already shown; any other refusal sends it as a new message.
         if (res.ok || res.description?.includes('not modified')) return;
