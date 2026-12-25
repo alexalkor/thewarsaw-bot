@@ -85,6 +85,27 @@ test('picks feed is stored, translated and shown separately', async () => {
   }
 });
 
+test('a long list comes one page per press, top picks button first', async () => {
+  const t = setup();
+  const list = Array.from({ length: 25 }, (_, i) => `${i + 1}. 🎤 Event\nText`).join('\n\n');
+  await t.call('POST', '/events', { text: list, date_range: 'x' }, { 'X-Secret': 's' });
+  const open = async (data) => {
+    t.sent.length = 0;
+    await t.press(data);
+    const msgs = t.sent.filter((m) => m.method === 'sendMessage');
+    assert.equal(msgs.length, 1, 'one message per press');
+    return { text: msgs[0].body.text, keys: msgs[0].body.reply_markup.inline_keyboard.flat().map((b) => b.callback_data) };
+  };
+  const p1 = await open('menu:events');
+  assert.deepEqual(p1.keys.slice(0, 3), ['more:warsaw:1:1', 'menu:picks', 'menu:events']);
+  assert.match(p1.text, /^📅[\s\S]*\n10\. /);
+  assert.doesNotMatch(p1.text, /\n11\. /);
+  const p3 = await open('more:warsaw:2:1');
+  assert.match(p3.text, /^21\. [\s\S]*25\. [\s\S]*🌟/);
+  assert.equal(p3.keys[0], 'menu:picks');
+  assert.match((await open('more:warsaw:2:99')).text, /^📅/, 'a button from an older list starts over');
+});
+
 test('unknown feed is rejected; empty picks shows a friendly message', async () => {
   const t = setup();
   assert.equal((await t.call('POST', '/events', { feed: 'nope', text: RU }, { 'X-Secret': 's' })).status, 400);
