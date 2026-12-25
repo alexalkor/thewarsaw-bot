@@ -26,9 +26,10 @@ bot.
 4. **Translation**: the weekly task posts all 5 translations; MyMemory (free)
    is only a fallback, called on demand and cached.
 5. **Delivery**: after choosing a language the user sees "📋 The-Warsaw weekend
-   list" (feed `warsaw`) and "⭐ Top picks this weekend" (feed `picks`). The bot
-   sends the list in chunks (Telegram's ~4096-char limit) and re-attaches the
-   menu.
+   list" (feed `warsaw`) below "⭐ Top picks this weekend" (feed `picks`). Alex's
+   rule for both lists: a press never scrolls the reader past the start. So each
+   list is one message with up to 10 events, and ◀️ ▶️ buttons rewrite that same
+   message (a bot cannot set the scroll position itself).
 
 ## The live system: the Cloudflare Worker
 `cloudflare-worker/worker.js` is the live bot (`/health` shows the version).

@@ -85,6 +85,30 @@ test('picks feed is stored, translated and shown separately', async () => {
   }
 });
 
+test('a long list is one message whose arrows rewrite it; top picks button first', async () => {
+  const t = setup();
+  const list = Array.from({ length: 25 }, (_, i) => `${i + 1}. 🎤 Event\nText`).join('\n\n');
+  await t.call('POST', '/events', { text: list, date_range: 'x' }, { 'X-Secret': 's' });
+  const open = async (data, method) => {
+    t.sent.length = 0;
+    await t.press(data);
+    const msgs = t.sent.filter((m) => m.method !== 'answerCallbackQuery');
+    assert.deepEqual(msgs.map((m) => m.method), [method]);
+    return { text: msgs[0].body.text, keys: msgs[0].body.reply_markup.inline_keyboard.flat().map((b) => b.callback_data) };
+  };
+  const p1 = await open('menu:events', 'sendMessage');
+  assert.deepEqual(p1.keys.slice(0, 4), ['noop', 'page:warsaw:1:1', 'menu:picks', 'menu:events']);
+  assert.match(p1.text, /^📅[\s\S]*\n10\. /);
+  assert.doesNotMatch(p1.text, /\n11\. /);
+  const p3 = await open('page:warsaw:2:1', 'editMessageText');
+  assert.match(p3.text, /^21\. [\s\S]*25\. [\s\S]*🌟/);
+  assert.deepEqual(p3.keys.slice(0, 3), ['page:warsaw:1:1', 'noop', 'menu:picks']);
+  assert.match((await open('page:warsaw:2:99', 'editMessageText')).text, /^📅/, 'a button from an older list starts over');
+  t.sent.length = 0;
+  await t.press('noop');
+  assert.deepEqual(t.sent.map((m) => m.method), ['answerCallbackQuery']);
+});
+
 test('unknown feed is rejected; empty picks shows a friendly message', async () => {
   const t = setup();
   assert.equal((await t.call('POST', '/events', { feed: 'nope', text: RU }, { 'X-Secret': 's' })).status, 400);

@@ -24,7 +24,7 @@ const DEFAULT_CHANNEL    = 'thewarsawevents';
 const ITEMS_PER_MSG      = 10;
 const TG_MAX_CHARS       = 3900;
 const SOURCE_LANG        = 'ru';
-const VERSION            = 'v3.4-cloudflare';
+const VERSION            = 'v3.5-cloudflare';
 // Set from env.MYMEMORY_EMAIL on every request (optional; see translateChunk).
 let MYMEMORY_EMAIL_FROM_ENV = '';
 
@@ -54,8 +54,8 @@ function langKeyboard() {
 }
 function menuKeyboard(lang) {
   return { inline_keyboard: [
-    [{ text: tr(lang,'btn_events'), callback_data:'menu:events' }],
     [{ text: tr(lang,'btn_picks'), callback_data:'menu:picks' }],
+    [{ text: tr(lang,'btn_events'), callback_data:'menu:events' }],
     [{ text: tr(lang,'btn_lang'), callback_data:'menu:lang' }, { text: tr(lang,'btn_stop'), callback_data:'menu:stop' }],
   ] };
 }
@@ -352,8 +352,12 @@ async function handleUpdate(update, env, ctx) {
     }
     if (data === 'menu:lang') { await send(token, chatId, '🌐 Choose your language:', { reply_markup: langKeyboard() }); return; }
     if (data === 'menu:stop') { await send(token, chatId, tr(lang, 'stopped')); return; }
-    if (data === 'menu:events' || data === 'menu:picks') {
-      const feed = data === 'menu:picks' ? 'picks' : 'warsaw';
+    // A list is one message with up to 10 events. The arrows rewrite that same
+    // message, so the chat stays where it is. "page:<feed>:<page>:<event_id>".
+    const [kind, name, pageArg, idArg] = data.split(':');
+    const menuFeed = data === 'menu:picks' ? 'picks' : data === 'menu:events' ? 'warsaw' : null;
+    const feed = kind === 'page' ? feedOf(name) : menuFeed;
+    if (feed) {
       const event = await getEvent(kv, feed);
       if (!event) { await send(token, chatId, tr(lang, feed === 'picks' ? 'no_picks' : 'no_events'), { reply_markup: menuKeyboard(lang) }); return; }
 
@@ -381,17 +385,31 @@ async function handleUpdate(update, env, ctx) {
       const title = tr(lang, feed === 'picks' ? 'picks_header' : 'header');
       const header = dateRange ? (title + '\n' + escapeHtml(dateRange)) : title;
       const footer = tr(lang, 'footer');
-      const blocks = [header].concat(items.map(escapeHtml)).concat([footer]);
-      const chunks = buildChunks(blocks, TG_MAX_CHARS, ITEMS_PER_MSG + 1);
+      const pages = buildChunks(items.map(escapeHtml), TG_MAX_CHARS, ITEMS_PER_MSG);
+      // A button from an older list (or a bad page number) starts the list over.
+      let n = kind === 'page' && Number(idArg) === event.event_id ? Number(pageArg) : 0;
+      if (!(n >= 0 && n < pages.length)) n = 0;
+      const last = n >= pages.length - 1;
+      const text = [n === 0 && header, pages[n], last && footer].filter(Boolean).join('\n\n');
       const kb = { reply_markup: menuKeyboard(lang) };
-      let kbSent = false;
-      for (let i = 0; i < chunks.length; i++) {
-        const last = i === chunks.length - 1;
-        const res = await sendSafe(token, chatId, chunks[i], last ? kb : {});
-        if (last && res?.ok) kbSent = true;
-        if (!last) await sleep(150);
+      const button = (label, to) => ({ text: label, callback_data: `page:${feed}:${to}:${event.event_id}` });
+      if (pages.length > 1) kb.reply_markup.inline_keyboard.unshift([
+        ...(n > 0 ? [button('◀️', n - 1)] : []),
+        { text: `${n + 1}/${pages.length}`, callback_data: 'noop' },
+        ...(!last ? [button('▶️', n + 1)] : []),
+      ]);
+      if (kind === 'page') {
+        const res = await tg(token, 'editMessageText', { chat_id: chatId, message_id: cb.message.message_id, text, parse_mode: 'HTML', ...NO_PREVIEW, ...kb });
+        // A double tap asks for the page already shown; any other refusal sends it as a new message.
+        if (res.ok || res.description?.includes('not modified')) return;
       }
-      if (!kbSent) await sendSafe(token, chatId, tr(lang, 'choose_action'), kb);
+      const chunks = splitBlock(text, TG_MAX_CHARS + 190); // more than one only for unusually long text
+      let res;
+      for (let i = 0; i < chunks.length; i++) {
+        res = await sendSafe(token, chatId, chunks[i], i === chunks.length - 1 ? kb : {});
+        if (i < chunks.length - 1) await sleep(150);
+      }
+      if (!res?.ok) await sendSafe(token, chatId, tr(lang, 'choose_action'), kb);
     }
   }
 }
