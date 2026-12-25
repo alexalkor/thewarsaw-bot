@@ -85,9 +85,9 @@ test('picks feed is stored, translated and shown separately', async () => {
   }
 });
 
-test('a long list shows 10 titles; numbers open an event in the same message; top picks first', async () => {
+test('a long list is one message whose arrows rewrite it; top picks button first', async () => {
   const t = setup();
-  const list = Array.from({ length: 25 }, (_, i) => `${i + 1}. 🎤 Event${i + 1}\nAbout\n🕐 When: Sat ${i + 1}, 19:00\n📍 Where: Club`).join('\n\n');
+  const list = Array.from({ length: 25 }, (_, i) => `${i + 1}. 🎤 Event\nText`).join('\n\n');
   await t.call('POST', '/events', { text: list, date_range: 'x' }, { 'X-Secret': 's' });
   const open = async (data, method) => {
     t.sent.length = 0;
@@ -97,17 +97,13 @@ test('a long list shows 10 titles; numbers open an event in the same message; to
     return { text: msgs[0].body.text, keys: msgs[0].body.reply_markup.inline_keyboard.flat().map((b) => b.callback_data) };
   };
   const p1 = await open('menu:events', 'sendMessage');
-  assert.deepEqual(p1.keys.slice(0, 2), ['item:warsaw:0:1', 'item:warsaw:1:1']);
-  assert.deepEqual(p1.keys.slice(10, 14), ['noop', 'page:warsaw:1:1', 'menu:picks', 'menu:events']);
-  assert.match(p1.text, /1\. 🎤 Event1\n      🕐 Sat 1, 19:00\n2\./);
-  assert.doesNotMatch(p1.text, /About|Club|11\. /);
-  const one = await open('item:warsaw:12:1', 'editMessageText');
-  assert.match(one.text, /^13\. 🎤 Event13\nAbout\n🕐 When: Sat 13/);
-  assert.equal(one.keys[0], 'page:warsaw:1:1', 'back returns to the page it came from');
+  assert.deepEqual(p1.keys.slice(0, 4), ['noop', 'page:warsaw:1:1', 'menu:picks', 'menu:events']);
+  assert.match(p1.text, /^📅[\s\S]*\n10\. /);
+  assert.doesNotMatch(p1.text, /\n11\. /);
   const p3 = await open('page:warsaw:2:1', 'editMessageText');
   assert.match(p3.text, /^21\. [\s\S]*25\. [\s\S]*🌟/);
-  assert.deepEqual(p3.keys.slice(0, 8), ['item:warsaw:20:1', 'item:warsaw:21:1', 'item:warsaw:22:1', 'item:warsaw:23:1', 'item:warsaw:24:1', 'page:warsaw:1:1', 'noop', 'menu:picks']);
-  assert.match((await open('item:warsaw:2:99', 'editMessageText')).text, /^📅/, 'a button from an older list starts over');
+  assert.deepEqual(p3.keys.slice(0, 3), ['page:warsaw:1:1', 'noop', 'menu:picks']);
+  assert.match((await open('page:warsaw:2:99', 'editMessageText')).text, /^📅/, 'a button from an older list starts over');
   t.sent.length = 0;
   await t.press('noop');
   assert.deepEqual(t.sent.map((m) => m.method), ['answerCallbackQuery']);
