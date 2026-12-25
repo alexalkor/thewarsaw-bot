@@ -74,6 +74,8 @@ reports a conflict, so overlapping saves don't lose translations.
 ## Deploying
 
 Any deploy replaces the live bot, so it needs the owner's go-ahead first.
+**Merging to `main` deploys by itself** (Cloudflare Workers Builds), so get the
+go-ahead before merging. A manual deploy is only needed if that build fails.
 From the repo root: `npm install`, then `npm run deploy` (wrangler). Secrets
 set in the dashboard are kept. Earlier versions stay in Cloudflare's
 deployment history for a one-click rollback (dashboard → the Worker →

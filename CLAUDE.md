@@ -76,6 +76,9 @@ or a new bot token, the admin sends `/securewebhook` to the bot once.
   backups stop, it needs renewing (Contents read/write, this repo only).
 
 ## Git: merge automatically (Alex's rule for all repos)
+**Merging to `main` deploys the live bot**: Cloudflare Workers Builds builds
+every push to `main` (checked 2026-12-25). So a change to `cloudflare-worker/`
+or `wrangler.toml` needs Alex's go-ahead before the merge, not after it.
 When a change is finished and its checks pass, push it and merge it into
 `main` without asking, then tell Alex what was merged. Ask first only when the
 change would affect something live right away: deploying, changing passwords,
